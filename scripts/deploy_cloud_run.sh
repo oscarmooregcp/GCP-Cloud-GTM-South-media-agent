@@ -11,6 +11,10 @@ SERVICE_NAME="${SERVICE_NAME:-cloud-media-studio}"
 STAGING_BUCKET="${GCS_STAGING_BUCKET:-gs://olbm-demo-media-studio-staging}"
 GEMINI_API_KEY="${GEMINI_API_KEY:-}"
 
+if [ -z "${GEMINI_API_KEY}" ] && [ -f .env ]; then
+    GEMINI_API_KEY=$(grep -E "^(GEMINI_API_KEY|GOOGLE_API_KEY)=" .env | cut -d '=' -f2- | tr -d '"' | tr -d "'" | tr -d '\r' | head -n 1 || true)
+fi
+
 echo "================================================================="
 echo " Deploying Google Cloud Media Studio to Cloud Run"
 echo "================================================================="
@@ -22,6 +26,9 @@ echo "================================================================="
 
 # Set active GCP Project
 gcloud config set project "${PROJECT_ID}" --quiet
+
+# Ensure staging bucket exists
+gcloud storage buckets create "${STAGING_BUCKET}" --location="${REGION}" --project="${PROJECT_ID}" 2>/dev/null || true
 
 # Enable required GCP APIs
 echo "Enabling Cloud Run, Artifact Registry, and Cloud Build APIs..."
