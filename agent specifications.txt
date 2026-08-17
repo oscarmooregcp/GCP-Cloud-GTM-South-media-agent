@@ -1,0 +1,90 @@
+Agent Prototype:
+Previous Testing Figma: https://www.figma.com/board/KNVUVzkaCoaTFHNJ48SxMx/AI-Dream-Team---Image-Generation?node-id=0-1&t=boOqkfEOHZRjr9et-1
+
+
+Prototype focus:
+Term Life Insurance
+Target Audience:
+Age: 20s–60s (leaning more into 50s-60s)
+Household: Families of varying sizes
+Demographics: Diverse ethnic backgrounds (including African American, Asian American, Caucasian, Hispanic, and mixed-race)
+Current Prompt Framework:
+Subject & Composition
+Image Type: [Shot type, e.g., A spontaneous, intimate close-up candid portrait]
+Subject(s): [Demographic/Age/Description, e.g., of an Asian couple in their 40s]
+Action & Interaction: [What they are doing, e.g., raking leaves in their yard, playfully tossing a handful of golden leaves into the air]
+Expression & Gaze: [Emotion and where they are looking, e.g., with a spontaneous smile, looking up... not looking at the camera]
+Focus Point: [What should be sharpest, e.g., The dynamic, smiling faces are sharp, central focus]
+Background Environment: [Setting and depth of field, e.g., deeply dissolved shallow depth-of-field blur (creamy bokeh) of a suburban front yard...]
+Lighting & Atmosphere
+Lighting Quality & Source: [Light type and direction, e.g., Filtered, warm golden-hour sunlight filters through the sprawling branches...]
+Mood/Vibe: [Adjectives describing the feeling, e.g., visceral, warm, celebratory, raw, and intimate]
+Color Palette: [Dominant colors and accents, e.g., intense, vibrant, bright orange, rich teal, and earthy browns...]
+Technical Details
+Medium & Resolution: [Quality descriptors, e.g., High-resolution, high-micro-contrast photography]
+Camera/Lens Specs: [Focal length and aperture, e.g., 50mm f/1.4 lens to create an extremely shallow depth of field]
+Texture Prompts: [Specific micro-details to render, e.g., hyper-realistic textures (individual hair strands, fabric knit detail, pores, dirt, glistening sweat)]
+Styling & Exposure: [Overall cinematic aesthetic, e.g., cinematic and intimate, using slightly underexposed shadows and enhanced tonal separation...]
+Post-Processing FX: [Visual finish, e.g., Soft highlights and moderate film grain create a distinct, high-end editorial feel]
+Formatting: [Aspect Ratio, e.g., Aspect Ratio 16:9]
+Brand & style guidelines document
+SelectQuote-Brand Playbook.pdf
+Aspect Ratios
+1:1
+4:3 or 3:2
+16:9
+Preferred tweaks:
+Realistic, unique skin, etc. (wrinkles, freckles, moles)
+Realistic hairs (fly-aways, strands of hair)
+True lighting (light reflections in eyes, realistic lighting from light sources such as windows)
+Noticeable textures on the clothing of the subject
+Sharp-in-focus subject (eyes prioritized); background is blurred
+Facial expressions of joy
+File Formats
+PNG
+Full Size (300 PPI) vs Digital (72 PPI)
+Channel specifications
+Email	
+200kb Max
+
+
+MMS
+1:1 (Square) (Recommended)
+600 x 600 px or 1080 x 1080 px
+Safest overall. Scales perfectly on both iPhone and Android lock screens/chat threads without weird cropping. 
+16:9 (Horizontal / Landscape)
+1200 x 675 px
+Good for wider banners or landscape photos, though it takes up less vertical real estate in chat windows. 
+Paid Social
+4:5
+1080 × 1350
+1:1
+1080 × 1080
+9:16
+1080 × 1920
+Paid Display
+
+
+Image examples
+Images that shows the following:
+Life in motion
+Candid emotion
+
+
+
+
+
+Common Pitfalls: Typical errors we should train the model to avoid
+AI generative errors (uncanny valley related)
+Improper hand development
+Odd/unrealistic gestures
+Improper eye development
+Extra limbs
+Quality metrics
+
+
+Any other useful details to know
+Ability to change the aspect ratio of an image that has already been generated.
+Selection of between 1 and 4 image generations for a single prompt.
+Personalization Profiles would be a bonus (can evolve as we could use a profile for each division or specific product like Final Expense)
+

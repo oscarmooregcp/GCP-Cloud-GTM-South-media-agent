@@ -1,0 +1,32 @@
+# Python & Environment
+.env
+.env.local
+.env.*
+!.env.example
+*.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Cloud Credentials & Secrets
+*.pem
+*.key
+credentials/
+*credential*.json
+*secret*.json
+service-account*.json
+
+# Generated & Temporary Files
+.DS_Store
+*.log
+server.log
+.system_generated/
+static/gcs_storage/
+static/brand_page_*.png
+

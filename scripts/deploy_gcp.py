@@ -1,0 +1,29 @@
+import os
+import vertexai
+from vertexai.preview import reasoning_engines
+from agent.agent import CloudMediaStudioAgent
+from agent.config import config
+
+def deploy_to_agent_engine():
+    """Packages and deploys the Google Cloud Media Studio Agent to GCP Agent Engine (Reasoning Engine)."""
+    print(f"🚀 Initializing Vertex AI SDK for Project: {config.project_id}, Region: {config.location}...")
+    vertexai.init(project=config.project_id, location=config.location, staging_bucket=config.gcs_bucket)
+
+    print("📦 Deploying CloudMediaStudioAgent to GCP Agent Engine...")
+    remote_agent = reasoning_engines.ReasoningEngine.create(
+        CloudMediaStudioAgent(),
+        requirements=[
+            "google-genai>=0.1.1",
+            "google-cloud-aiplatform>=1.75.0",
+            "pillow>=10.2.0",
+            "pydantic>=2.6.0"
+        ],
+        display_name="Google Cloud Media Studio Agent",
+        description="ADK Media Generator powered by Gemini 3.6 Flash & Google GenAI for Enterprise Multi-Channel Campaigns",
+    )
+
+    print(f"\n✅ Successfully deployed to GCP Agent Engine!")
+    print(f"🔗 Resource Name: {remote_agent.resource_name}")
+
+if __name__ == "__main__":
+    deploy_to_agent_engine()

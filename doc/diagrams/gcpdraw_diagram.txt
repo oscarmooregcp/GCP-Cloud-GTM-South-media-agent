@@ -1,0 +1,87 @@
+meta {
+  title "Google Cloud Media Studio - Enterprise Architecture"
+}
+
+elements {
+  card pc as analyst {
+    name "Marketing Analyst"
+    description "Workstation"
+  }
+
+  card smartphone as web_gui {
+    name "Media Studio UI"
+    description "Web Interface"
+  }
+
+  gcp {
+    group hosting {
+      name "Application Hosting"
+      card run as run_api {
+        name "API Gateway (FastAPI)"
+        description "Cloud Run"
+      }
+    }
+
+    group orchestration {
+      name "Agent Orchestration"
+      
+      card vertex_runtime {
+        name "Vertex AI Reasoning Engine"
+        description "Agent Runtime"
+        icon_url "https://drive.google.com/file/d/1NkBd6cj9C10muQCIeewSG7L-ig6ecf3D/view?usp=drive_link"
+      }
+      
+      card media_agent {
+        name "Cloud Media Studio Agent"
+        description "ADK Brain"
+        icon_url "https://drive.google.com/file/d/18RxAplIcomK4DAHSSqCwvMTm-Trx_Jgc/view?usp=drive_link"
+      }
+      
+      stacked_card tools {
+        name "ADK Tool Suite"
+        description "Expand, Generate, QC, Fix, Export"
+        icon_url "https://drive.google.com/file/d/1ujfwWV32DQ3acIzWyphKpeo7byrVW8-b/view?usp=drive_link"
+      }
+    }
+
+    stacked_card gemini_models {
+      name "Google Foundation Models"
+      description "Gemini Flash, Image, & Vision"
+      icon_url "https://drive.google.com/file/d/1Vyqt8S03AIjP0hdgAuDcEjaqKQa-ZvyN/view?usp=drive_link"
+    }
+
+    group data {
+      name "Data & Analytics"
+      card storage as gcs_bucket {
+        name "Cloud Storage (GCS)"
+        description "Asset Archive"
+      }
+      card bigquery as bigquery_db {
+        name "BigQuery"
+        description "Metadata Indexing & Search"
+      }
+    }
+  }
+
+  group delivery {
+    name "External Output"
+    card storage as zip_package {
+      name "ZIP Campaign Package"
+      description "Local Download"
+    }
+    card docs as third_party {
+      name "Third-Party Integrations"
+      description "Misc Outputs & Webhooks"
+    }
+  }
+}
+
+paths {
+  analyst --> web_gui
+  web_gui --> hosting
+  hosting --> orchestration
+  
+  orchestration --> gemini_models
+  orchestration --> data
+  orchestration --> delivery
+}
