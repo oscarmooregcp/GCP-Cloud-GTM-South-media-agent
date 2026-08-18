@@ -13,68 +13,68 @@ PERSONAS_STORAGE_PATH = os.getenv(
 
 SYSTEM_PERSONAS: List[Dict[str, Any]] = [
     {
-        "id": "urban-innovator",
-        "name": "Urban Professional Innovator (Age 28–38)",
-        "description": "Tech/creative professionals collaborating in a sunlit modern architectural studio with vibrant workspace aesthetics",
+        "id": "marriott-bonvoy-resort",
+        "name": "Marriott Bonvoy Luxury Resort Escapes (Age 28–45)",
+        "description": "Affluent couple enjoying sunset cocktails by a cliffside infinity pool overlooking the azure ocean",
         "is_system": True,
-        "demographic": "Diverse creative professionals in late 20s and 30s collaborating enthusiastically",
-        "activity": "Brainstorming and reviewing digital creative assets in an open-concept sunlit architectural studio, floor-to-ceiling loft windows with warm natural morning illumination, stylish smart-casual attire, authentic smiling teamwork, and modern minimalist design aesthetics in soft background bokeh.",
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "tags": {
-            "Seasonality": "Spring 2026",
-            "Campaign": "Innovation_Q2_Growth",
-            "Demographic": "Young Professionals 28-38",
-            "Product": "Digital Cloud Solutions"
-        }
-    },
-    {
-        "id": "family-milestones",
-        "name": "Family Milestone Planner (Age 32–45)",
-        "description": "Energetic family celebrating a happy weekend morning around a bright sunny kitchen island",
-        "is_system": True,
-        "demographic": "Multicultural couple in 30s with two energetic young children",
-        "activity": "Preparing breakfast and laughing together around a bright modern kitchen island, warm morning sunlight streaming across organic wood surfaces, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        "hex_colors": ["#00A389", "#1A73E8", "#FBBC04", "#34A853", "#E8F0FE"],
+        "demographic": "Young affluent couple in late 20s and 30s relaxing at a luxury Marriott Bonvoy oceanfront resort",
+        "activity": "Enjoying craft tropical cocktails at golden hour beside a cliffside infinity pool overlooking the turquoise ocean, warm radiant sunset light illuminating sleek teak loungers, joyful authentic conversation, elegant linen resort wear, soft ocean bokeh in background.",
+        "hex_colors": ["#FF9662", "#B41F3A", "#00778B", "#C29B38", "#F5F2EB"],
         "tags": {
             "Seasonality": "Summer 2026",
-            "Campaign": "MomentsThatMatter_2026",
-            "Demographic": "Young Families 30s",
-            "Product": "Lifestyle & Family Services"
+            "Campaign": "WhereCanWeTakeYou_2026",
+            "Demographic": "Luxury Travelers 28-45",
+            "Product": "Marriott Bonvoy Resort Escapes"
         }
     },
     {
-        "id": "wellness-explorer",
-        "name": "Active Lifestyle & Wellness (Age 45–60)",
-        "description": "Mature couple hiking a scenic coastal trail at golden hour with joyful authentic expressions",
+        "id": "marriott-business-traveler",
+        "name": "Executive Global Business Traveler (Age 32–55)",
+        "description": "Dynamic executive working in a sunlit architectural hotel lobby lounge with floor-to-ceiling glass",
         "is_system": True,
-        "demographic": "Active mature couple in 50s enjoying outdoor wellness",
-        "activity": "Walking along a scenic coastal trail during golden hour, holding hands candidly, natural smiles, soft warm sunlight illuminating ocean waves with 50mm shallow depth-of-field and atmospheric breeze in hair.",
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
+        "demographic": "Modern professional executive in a premium Marriott hotel business lounge and atrium",
+        "activity": "Collaborating productively on a laptop in a sunlit modern architectural hotel atrium lounge, floor-to-ceiling glass architecture with warm ambient lighting, tailored smart-casual suit, confident relaxed smile, artisanal coffee on marble table.",
+        "hex_colors": ["#51748B", "#B41F3A", "#1C1C1C", "#C29B38", "#F8FAFC"],
         "tags": {
             "Seasonality": "Year-Round",
-            "Campaign": "Vitality_Wellness_2026",
-            "Demographic": "Active Adults 45-60",
-            "Product": "Health & Vitality Program"
+            "Campaign": "BusinessTravel_Reimagined",
+            "Demographic": "Global Executives & Leaders",
+            "Product": "Marriott Executive Suites & Lounges"
         }
     },
     {
-        "id": "creative-entrepreneur",
-        "name": "Dynamic Creative Entrepreneur (Age 30–50)",
-        "description": "Artisan business owner in a warm boutique studio workshop crafting products with focused pride",
+        "id": "marriott-stregis-luxury",
+        "name": "The Ritz-Carlton & St. Regis Signature Luxury (Age 35–60)",
+        "description": "Sophisticated guests in evening elegance attending a champagne reception in a vaulted grand salon",
         "is_system": True,
-        "demographic": "Independent artisan entrepreneur in late 30s in boutique workshop",
-        "activity": "Refining artisanal crafted products in a warm workshop with rich wood and brick textures, directional window light creating soft specular reflections on work surfaces, natural proud smile, authentic candid artisan focus.",
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
+        "demographic": "Chic high-net-worth guests enjoying fine dining and evening celebrations in a premier luxury hotel lounge",
+        "activity": "Celebrating in a magnificent vaulted luxury hotel grand salon with crystal chandeliers, golden champagne flutes, rich marble and mahogany architectural textures, warm ambient tungsten illumination, radiant sophisticated smiles.",
+        "hex_colors": ["#1C1C1C", "#C29B38", "#861F41", "#D4AF37", "#FFFFFF"],
         "tags": {
-            "Seasonality": "Autumn 2026",
-            "Campaign": "Craft_Enterprise_2026",
-            "Demographic": "Small Business Founders",
-            "Product": "Commercial Services"
+            "Seasonality": "Autumn/Winter 2026",
+            "Campaign": "TimelessElegance_2026",
+            "Demographic": "High-Net-Worth Travelers",
+            "Product": "St. Regis & Ritz-Carlton Suites"
+        }
+    },
+    {
+        "id": "marriott-family-vacation",
+        "name": "Marriott Vacation Club & Family Getaway (Age 30–50)",
+        "description": "Multi-generational family enjoying breakfast on a private villa patio surrounded by lush tropical gardens",
+        "is_system": True,
+        "demographic": "Multi-generational family (parents, children, and grandparents) enjoying a premium resort villa vacation",
+        "activity": "Sharing a joyful breakfast together on a private resort villa patio surrounded by lush tropical gardens, warm morning sunlight streaming through palm leaves, happy genuine laughter, relaxed resort lifestyle.",
+        "hex_colors": ["#B41F3A", "#FF9662", "#00778B", "#C29B38", "#F5F2EB"],
+        "tags": {
+            "Seasonality": "Summer 2026",
+            "Campaign": "FamilyMoments_Marriott",
+            "Demographic": "Families & Multi-Gen Groups",
+            "Product": "Marriott Vacation Club Villas"
         }
     }
 ]
 
-DEFAULT_PERSONA_ID = "urban-innovator"
+DEFAULT_PERSONA_ID = "marriott-bonvoy-resort"
 
 
 class PersonaManager:

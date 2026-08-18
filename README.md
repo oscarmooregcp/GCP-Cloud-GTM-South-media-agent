@@ -1,13 +1,17 @@
-# Google Cloud Media Studio | Enterprise Creative Agent
+# Marriott Media Studio | Enterprise Creative Agent
 
-[![Google GenAI](https://img.shields.io/badge/Google%20GenAI-Gemini%203.6%20%26%20Flash%20Image-1A73E8.svg)](https://cloud.google.com/vertex-ai)
-[![Framework](https://img.shields.io/badge/Framework-Google%20ADK%20%2F%20FastAPI-00A389.svg)](https://fastapi.tiangolo.com)
-[![Deployment](https://img.shields.io/badge/Runtime-GCP%20Cloud%20Run%20%26%20Vertex%20AI-174EA6.svg)](https://cloud.google.com/run)
-[![Edition](https://img.shields.io/badge/Edition-Enterprise%20White--Label-FBBC04.svg)](https://cloud.google.com/)
+<p align="center">
+  <img src="static/marriott_logo.svg" alt="Marriott International Logo" width="280">
+</p>
 
-An enterprise-grade **Marketing Media Analyst Workstation** and autonomous AI Agent built with the **Google Agent Development Kit (ADK)**, **Gemini 3.6 Flash**, and **Google Cloud Run**.
+[![Brand](https://img.shields.io/badge/Brand-Marriott%20International%20%26%20Bonvoy-B41F3A.svg)](https://www.marriott.com/)
+[![Google GenAI](https://img.shields.io/badge/Google%20GenAI-Gemini%203.6%20%26%20Flash%20Image-FF9662.svg)](https://cloud.google.com/vertex-ai)
+[![Framework](https://img.shields.io/badge/Framework-Google%20ADK%20%2F%20FastAPI-861F41.svg)](https://fastapi.tiangolo.com)
+[![Deployment](https://img.shields.io/badge/Runtime-GCP%20Cloud%20Run%20%26%20Vertex%20AI-C29B38.svg)](https://cloud.google.com/run)
 
-The studio empowers creative, marketing, and brand teams across any industry (Financial Services, Travel & Hospitality, Retail, Healthcare, Tech) to synthesize, quality check, remediate, and package multi-channel brand-compliant visual marketing assets across MMS, Paid Social, Email (<200KB auto-compressed), and Master Print (300 DPI).
+An enterprise-grade **Marketing Media Analyst Workstation** and autonomous AI Agent built for **Marriott International & Marriott Bonvoy** with the **Google Agent Development Kit (ADK)**, **Gemini 3.6 Flash**, and **Google Cloud Run**.
+
+The studio empowers creative, marketing, and brand teams across Marriott's 30+ hotel brands (The Ritz-Carlton, St. Regis, JW Marriott, Marriott Hotels, W Hotels, Courtyard, Autograph Collection, and Marriott Vacation Club) to synthesize, quality check, remediate, and package multi-channel brand-compliant visual marketing assets across MMS, Paid Social, Email (<200KB auto-compressed), and Master Print (300 DPI).
 
 ---
 
@@ -15,7 +19,7 @@ The studio empowers creative, marketing, and brand teams across any industry (Fi
 
 ```
 +----------------------------------------------------------------------------------------------------+
-|                             GOOGLE CLOUD MEDIA STUDIO (v0.8.0)                                     |
+|                                MARRIOTT MEDIA STUDIO (v0.8.0)                                      |
 +----------------------------------------------------------------------------------------------------+
 | 1. Audience Targeting  -->  2. Camera Engine  -->  3. Brand Guidelines  -->  4. Channel Export     |
 +----------------------------------------------------------------------------------------------------+

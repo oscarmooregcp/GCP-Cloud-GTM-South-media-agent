@@ -13,26 +13,26 @@ RECIPES_STORAGE_PATH = os.getenv(
 
 SYSTEM_RECIPES: List[Dict[str, Any]] = [
     {
-        "id": "commercial-natural-daylight",
-        "name": "Commercial Natural Daylight",
-        "description": "Nikon Z6 II full-frame, 50mm f/1.4, warm natural daylight with crisp commercial editorial clarity",
+        "id": "marriott-warm-hospitality",
+        "name": "Warm Hospitality & Architectural Daylight",
+        "description": "Sony A7R V full-frame, 35mm f/2.8, warm natural architectural window light with soft amber interior fill and authentic textures",
         "is_system": True,
-        "camera_model": "Nikon Z6 II",
+        "camera_model": "Sony A7R V",
         "custom_camera_model": "",
-        "lens_focal_length": "50mm",
+        "lens_focal_length": "35mm",
         "custom_focal_length": "",
-        "aperture_slider": 2,
-        "lighting_style": "golden_hour",
+        "aperture_slider": 3,
+        "lighting_style": "bright_airy",
         "lighting_hardness": 30,
         "color_rendition": "color",
-        "photographer_style": "",
+        "photographer_style": "Julius Shulman (Iconic modern architectural photography)",
         "framing_angle": "eye_level",
         "film_grain": "none"
     },
     {
-        "id": "golden-hour-portrait",
-        "name": "Cinematic Golden Hour Portrait",
-        "description": "Canon EOS R5, 85mm f/1.2 ultra bokeh, warm Kodak Portra tone with Annie Leibovitz style",
+        "id": "marriott-sunset-infinity",
+        "name": "Oceanfront Infinity Golden Hour",
+        "description": "Canon EOS R5, 85mm f/1.2 ultra bokeh, warm golden hour backlighting with Annie Leibovitz style luxury lifestyle",
         "is_system": True,
         "camera_model": "Canon EOS R5",
         "custom_camera_model": "",
@@ -47,26 +47,43 @@ SYSTEM_RECIPES: List[Dict[str, Any]] = [
         "film_grain": "subtle"
     },
     {
-        "id": "bright-airy-commercial",
-        "name": "Bright & Airy Commercial",
-        "description": "Sony A7R V, 35mm f/4.0, high-key editorial lighting, vibrant brand clarity",
+        "id": "marriott-luxury-chiaroscuro",
+        "name": "Grand Salon Luxury Chiaroscuro",
+        "description": "Hasselblad H6D-100c medium format, 80mm f/2.8, rich chiaroscuro shadows with warm gold chandelier highlights",
         "is_system": True,
-        "camera_model": "Sony A7R V",
+        "camera_model": "Hasselblad H6D-100c",
         "custom_camera_model": "",
-        "lens_focal_length": "35mm",
+        "lens_focal_length": "80mm",
         "custom_focal_length": "",
-        "aperture_slider": 4,
-        "lighting_style": "bright_airy",
-        "lighting_hardness": 40,
+        "aperture_slider": 2,
+        "lighting_style": "rembrandt",
+        "lighting_hardness": 65,
+        "color_rendition": "cinematic",
+        "photographer_style": "Slim Aarons (Effortless glamorous lifestyle)",
+        "framing_angle": "three_quarter",
+        "film_grain": "subtle"
+    },
+    {
+        "id": "marriott-urban-lifestyle",
+        "name": "Modern Boutique Urban Lounge",
+        "description": "Leica SL2, 50mm f/1.4, clean directional natural light and sharp architectural lines for modern lifestyle",
+        "is_system": True,
+        "camera_model": "Leica SL2",
+        "custom_camera_model": "",
+        "lens_focal_length": "50mm",
+        "custom_focal_length": "",
+        "aperture_slider": 2,
+        "lighting_style": "soft_diffused",
+        "lighting_hardness": 45,
         "color_rendition": "color",
         "photographer_style": "",
         "framing_angle": "waist_up",
         "film_grain": "none"
     },
     {
-        "id": "documentary-monochrome",
-        "name": "Authentic Documentary Monochrome",
-        "description": "Leica M11, 35mm f/2.8, soft diffused window light, fine art HDR black & white with Peter Lindbergh emotion",
+        "id": "marriott-timeless-monochrome",
+        "name": "Timeless Hospitality Monochrome",
+        "description": "Leica M11, 35mm f/2.8, fine art high-contrast black & white with Peter Lindbergh authentic emotion",
         "is_system": True,
         "camera_model": "Leica M11",
         "custom_camera_model": "",
@@ -79,27 +96,10 @@ SYSTEM_RECIPES: List[Dict[str, Any]] = [
         "photographer_style": "Peter Lindbergh (Authentic raw emotion & natural skin)",
         "framing_angle": "eye_level",
         "film_grain": "organic"
-    },
-    {
-        "id": "dramatic-rembrandt",
-        "name": "Dramatic Rembrandt Editorial",
-        "description": "Hasselblad H6D-100c medium format, 105mm f/2.8, chiaroscuro side lighting, teal & amber cinema grade",
-        "is_system": True,
-        "camera_model": "Hasselblad H6D-100c",
-        "custom_camera_model": "",
-        "lens_focal_length": "105mm",
-        "custom_focal_length": "",
-        "aperture_slider": 3,
-        "lighting_style": "rembrandt",
-        "lighting_hardness": 75,
-        "color_rendition": "cinematic",
-        "photographer_style": "Steve McCurry (Vibrant storytelling & expressive gaze)",
-        "framing_angle": "three_quarter",
-        "film_grain": "subtle"
     }
 ]
 
-DEFAULT_RECIPE_ID = "commercial-natural-daylight"
+DEFAULT_RECIPE_ID = "marriott-warm-hospitality"
 
 
 class RecipeManager:

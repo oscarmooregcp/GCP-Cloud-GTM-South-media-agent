@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Google Cloud Media Studio | Enterprise Generative Creative Agent</title>
+  <title>Marriott Media Studio | Enterprise Generative Creative Agent</title>
   <!-- Google Fonts: Montserrat (Primary) & Poppins (Secondary) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,21 +20,21 @@
           },
           colors: {
             sq: {
-              orange: '#1A73E8',         /* Google Cloud Blue */
-              'orange-hover': '#1557B0',
-              'orange-light': '#E8F0FE',
-              cyan: '#00A389',           /* Mint / Teal Accent */
-              'cyan-dark': '#007A67',
-              'cyan-deep': '#005245',
-              'cyan-light': '#E6F8F5',
-              'cyan-bg': '#F0FBFA',
-              teal: '#174EA6',           /* Deep Google Blue */
-              'teal-deep': '#0D3C61',
-              charcoal: '#202124',       /* Google Charcoal */
-              slate: '#5F6368',          /* Google Secondary Slate */
-              bg: '#F8FAFD',
-              border: '#E0E3E7',
-              yellow: '#FBBC04',
+              orange: '#B41F3A',         /* Marriott Tart Cherry Red */
+              'orange-hover': '#93182E',
+              'orange-light': '#FCE8EB',
+              cyan: '#FF9662',           /* Marriott Bonvoy Tangerine */
+              'cyan-dark': '#E35205',
+              'cyan-deep': '#B83E00',
+              'cyan-light': '#FFF2EC',
+              'cyan-bg': '#FFF9F6',
+              teal: '#861F41',           /* Marriott Deep Maroon */
+              'teal-deep': '#5E122C',
+              charcoal: '#1C1C1C',       /* Luxury Onyx Charcoal */
+              slate: '#5A5D62',          /* Architectural Slate */
+              bg: '#FAF8F5',             /* Warm Linen White */
+              border: '#E8E4DC',
+              yellow: '#C29B38',         /* Marriott Bonvoy Gold */
             }
           },
           keyframes: {
@@ -53,17 +53,17 @@
   <style>
     body {
       font-family: 'Montserrat', sans-serif;
-      background-color: #F8FAFD;
-      color: #202124;
+      background-color: #FAF8F5;
+      color: #1C1C1C;
     }
     .font-primary { font-family: 'Montserrat', sans-serif; }
     .font-secondary { font-family: 'Poppins', sans-serif; }
     .sq-cyan-gradient-bg {
-      background-image: radial-gradient(circle at 90% 10%, rgba(26, 115, 232, 0.10) 0%, transparent 45%),
-                        radial-gradient(circle at 10% 90%, rgba(0, 163, 137, 0.08) 0%, transparent 45%);
+      background-image: radial-gradient(circle at 90% 10%, rgba(180, 31, 58, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 10% 90%, rgba(255, 150, 98, 0.08) 0%, transparent 45%);
     }
     .progress-bar-animated {
-      background: linear-gradient(90deg, #1A73E8 0%, #00A389 50%, #1A73E8 100%);
+      background: linear-gradient(90deg, #B41F3A 0%, #FF9662 50%, #B41F3A 100%);
       background-size: 200% 100%;
       animation: shimmer 1.5s linear infinite;
     }
@@ -76,22 +76,20 @@
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 flex flex-col md:flex-row justify-between items-center gap-3">
       
       <!-- Brand & Studio Title -->
-      <div class="flex items-center gap-3.5">
-        <a href="/" class="flex items-center">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white shadow-md font-bold text-sm">
-            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-            </svg>
+      <div class="flex items-center gap-4">
+        <a href="/" class="flex items-center group">
+          <div class="bg-white px-2.5 py-1 rounded-xl border border-slate-200 shadow-sm hover:border-sq-orange transition">
+            <img src="/static/marriott_logo.svg" alt="Marriott International Logo" class="h-10 sm:h-12 w-auto object-contain">
           </div>
         </a>
-        <div class="h-6 w-[2px] bg-slate-200 hidden sm:block"></div>
+        <div class="h-8 w-[2px] bg-slate-200 hidden sm:block"></div>
         <div>
           <div class="flex items-center gap-2">
-            <h1 class="font-extrabold text-base tracking-tight text-sq-charcoal">Google Cloud Media Studio</h1>
-            <span class="text-[10px] font-bold font-mono bg-blue-100 text-blue-800 px-1.5 py-0.5 rounded">v0.8.0</span>
+            <h1 class="font-extrabold text-base sm:text-lg tracking-tight text-sq-charcoal">Media Studio Workstation</h1>
+            <span class="text-[10px] font-bold font-mono bg-red-100 text-red-800 px-2 py-0.5 rounded-full border border-red-200">v0.8.0</span>
           </div>
           <p class="text-[11px] text-sq-slate font-secondary hidden sm:block">
-            Enterprise Generative Creative Agent • Multi-Channel Marketing Engine
+            Marriott International &amp; Marriott Bonvoy • Multi-Channel Creative Engine
           </p>
         </div>
       </div>
@@ -1227,7 +1225,7 @@
           <button type="button" id="summaryChipSection4" onclick="jumpToControlSection(4)" title="Click to view Section 4: Brand Guidelines & Color Palette" class="group flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition shadow-2xs bg-white border-slate-200 hover:border-sq-cyan hover:bg-sq-cyan-light text-sq-charcoal">
             <span class="w-4 h-4 rounded bg-sq-cyan/10 text-sq-cyan text-[10px] font-mono font-bold flex items-center justify-center">4</span>
             <span class="text-sq-slate text-[11px]">Brand Palette:</span>
-            <span id="summaryChipText4" class="font-bold text-sq-charcoal text-[11px]">Google Cloud Modern</span>
+            <span id="summaryChipText4" class="font-bold text-sq-charcoal text-[11px]">Marriott Classic Primary</span>
             <span id="summaryChipBadge4" class="text-[9px] font-mono font-bold bg-sq-cyan-light text-sq-cyan-dark px-1.5 py-0.5 rounded border border-sq-cyan/20">Default</span>
           </button>
 
@@ -1235,7 +1233,7 @@
           <button type="button" id="summaryChipSection5" onclick="jumpToControlSection(5)" title="Click to view Section 5: Embedded Asset Metadata" class="group flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition shadow-2xs bg-white border-slate-200 hover:border-sq-cyan hover:bg-sq-cyan-light text-sq-charcoal">
             <span class="w-4 h-4 rounded bg-sq-cyan/10 text-sq-cyan text-[10px] font-mono font-bold flex items-center justify-center">5</span>
             <span class="text-sq-slate text-[11px]">Campaign:</span>
-            <span id="summaryChipText5" class="font-bold text-sq-charcoal text-[11px]">Innovation_Q2_Growth</span>
+            <span id="summaryChipText5" class="font-bold text-sq-charcoal text-[11px]">WhereCanWeTakeYou_2026</span>
           </button>
         </div>
       </div>
@@ -1418,10 +1416,10 @@
   <footer class="bg-slate-900 text-slate-200 text-xs py-4 px-6 mt-8 border-t-2 border-sq-orange">
     <div class="max-w-[1600px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-6 h-6 rounded-lg bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white font-bold text-xs">
-          G
+        <div class="bg-white px-2 py-0.5 rounded-md shadow-xs">
+          <img src="/static/marriott_logo.svg" alt="Marriott Logo" class="h-6 w-auto object-contain">
         </div>
-        <span class="font-secondary text-slate-300">© 2026 Google Cloud Media Studio. Enterprise Multi-Channel Edition.</span>
+        <span class="font-secondary text-slate-300">© 2026 Marriott International, Inc. Enterprise Multi-Channel Edition.</span>
       </div>
       <div class="font-secondary flex items-center gap-4 text-slate-400">
         <span>Framework: <strong class="text-white">Google GenAI & ADK</strong></span>
@@ -1445,7 +1443,7 @@
 
     const subTickerMessages = [
       "Interpreting demographic scenario & golden hour lighting...",
-      "Applying 50mm f/1.4 shallow depth-of-field bokeh...",
+      "Applying 35mm architectural depth-of-field bokeh...",
       "Streaming photorealistic rendering with Google GenAI...",
       "Executing 4-pillar mathematical Vision QC with Gemini 3.6...",
       "Calculating anatomical finger precision & specular catchlights...",
@@ -1453,35 +1451,35 @@
     ];
 
     const presets = {
-      stabilizer: {
-        demo: "Asian couple in their 50s with adult children",
-        act: "Raking autumn leaves together in suburban front yard, warm golden-hour sunlight casting soft shadows, wearing cozy knit wool sweaters in subtle navy and beige, smiling authentically at each other with joyful expressions, shallow depth-of-field with suburban porch in soft background bokeh.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" }
+      marriott_resort: {
+        demo: "Young affluent couple in late 20s and 30s relaxing at a luxury Marriott Bonvoy oceanfront resort",
+        act: "Enjoying craft tropical cocktails at golden hour beside a cliffside infinity pool overlooking the turquoise ocean, warm radiant sunset light illuminating sleek teak loungers, joyful authentic conversation, elegant linen resort wear, soft ocean bokeh in background.",
+        colors: ["#FF9662", "#B41F3A", "#00778B", "#C29B38", "#F5F2EB"],
+        tags: { Seasonality: "Summer 2026", Campaign: "WhereCanWeTakeYou_2026", Demographic: "Luxury Travelers 28-45", Product: "Marriott Bonvoy Resort Escapes" }
       },
       ref_photo: {
         demo: "Derived directly from reference photo subjects and appearance",
         act: "Replicate and harmonize the candid scene, lighting, setting, wardrobe, and emotional mood from the uploaded reference photo.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_TermLife", Demographic: "Matched Reference", Product: "Term Life Insurance" }
+        colors: ["#B41F3A", "#861F41", "#1C1C1C", "#C29B38", "#F5F2EB"],
+        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_Marriott", Demographic: "Matched Reference", Product: "Marriott Bonvoy Experience" }
       },
-      provider: {
-        demo: "Hispanic young couple in 30s with two energetic young kids",
-        act: "Playing playfully on living room rug with two young children, warm morning sunlight streaming through window, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        colors: ["#07AEC7", "#F47B20", "#FFC019", "#00353E", "#E6F8FB"],
-        tags: { Seasonality: "Summer 2026", Campaign: "FamilyFirst_TermLife", Demographic: "Young Families 30s", Product: "Term Life Insurance" }
+      business_travel: {
+        demo: "Modern professional executive in a premium Marriott hotel business lounge and atrium",
+        act: "Collaborating productively on a laptop in a sunlit modern architectural hotel atrium lounge, floor-to-ceiling glass architecture with warm ambient lighting, tailored smart-casual suit, confident relaxed smile, artisanal coffee on marble table.",
+        colors: ["#51748B", "#B41F3A", "#1C1C1C", "#C29B38", "#F8FAFC"],
+        tags: { Seasonality: "Year-Round", Campaign: "BusinessTravel_Reimagined", Demographic: "Global Executives & Leaders", Product: "Marriott Executive Suites & Lounges" }
       },
-      skeptic: {
-        demo: "Caucasian couple in 40s cooking dinner together",
-        act: "Preparing fresh organic vegetables in warm modern kitchen, joyful authentic connection, natural kitchen island lighting with subtle specular glints in eyes, cozy relaxed home atmosphere.",
-        colors: ["#DE6710", "#00353E", "#FFC019", "#07AEC7", "#231F20"],
-        tags: { Seasonality: "Year-Round", Campaign: "ClearGuidance_2026", Demographic: "40s Couples", Product: "Term Life Insurance" }
+      stregis_luxury: {
+        demo: "Chic high-net-worth guests enjoying fine dining and evening celebrations in a premier luxury hotel lounge",
+        act: "Celebrating in a magnificent vaulted luxury hotel grand salon with crystal chandeliers, golden champagne flutes, rich marble and mahogany architectural textures, warm ambient tungsten illumination, radiant sophisticated smiles.",
+        colors: ["#1C1C1C", "#C29B38", "#861F41", "#D4AF37", "#FFFFFF"],
+        tags: { Seasonality: "Autumn/Winter 2026", Campaign: "TimelessElegance_2026", Demographic: "High-Net-Worth Travelers", Product: "St. Regis & Ritz-Carlton Suites" }
       },
-      consolidator: {
-        demo: "African American mature couple in late 50s",
-        act: "Walking their golden retriever in suburban park at sunset during golden hour, holding hands candidly, natural smiles, soft golden light filtering through trees with 50mm shallow focus.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#DE6710"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "RetirementReady_TermLife", Demographic: "Late 50s Mature", Product: "Term Life Insurance" }
+      family_getaway: {
+        demo: "Multi-generational family (parents, children, and grandparents) enjoying a premium resort villa vacation",
+        act: "Sharing a joyful breakfast together on a private resort villa patio surrounded by lush tropical gardens, warm morning sunlight streaming through palm leaves, happy genuine laughter, relaxed resort lifestyle.",
+        colors: ["#B41F3A", "#FF9662", "#00778B", "#C29B38", "#F5F2EB"],
+        tags: { Seasonality: "Summer 2026", Campaign: "FamilyMoments_Marriott", Demographic: "Families & Multi-Gen Groups", Product: "Marriott Vacation Club Villas" }
       }
     };
 
@@ -3375,25 +3373,26 @@
     }
 
     function pasteSampleBrandGuide() {
-      const sample = `# Google Cloud Enterprise Brand Visual Guidelines (2026 Edition)
+      const sample = `# Marriott International & Marriott Bonvoy Brand Visual Guidelines (2026 Edition)
 
 ## Color Architecture
 Primary Brand Palette:
-- Google Cloud Blue: #1A73E8 (Primary Strategic Anchor, 60% presence in clean daylight)
-- Mint Teal: #00A389 (Innovation & Enterprise Growth Accent, 30% structural contrast)
-- Amber Gold: #FBBC04 (Warmth & Optimism Highlight, 10% focal pop)
-- Coral Accent: #EA4335 (Interactive CTA & Conversion Highlight)
-- Brand Charcoal: #202124 (High-Contrast Typography & Framing Accent)
+- Marriott Tart Cherry: #B41F3A (Primary Strategic Anchor, 50% presence in hospitality scenes)
+- Deep Maroon: #861F41 (Foundation & Architectural Contrast, 25% structural richness)
+- Bonvoy Tangerine: #FF9662 (Wanderlust, Warmth & Dynamic Travel Accent, 15% presence)
+- Marriott Bonvoy Gold: #C29B38 (Refined Luxury Highlight, 10% focal pop)
+- Luxury Charcoal: #1C1C1C (High-Contrast Typography & Architectural Framing)
+- Linen Beige: #F5F2EB (Natural Window Daylight & Organic Textures)
 
 ## Lighting & Mood Principles
-- Candid natural daylight and modern open-concept architectural studio lighting.
-- Warm specular catchlights in eyes, authentic true-to-life skin textures.
-- Avoid cold artificial blue overcast tones or synthetic over-smoothing.
+- Warm architectural daylight, floor-to-ceiling glass lobby atriums, and sunset golden-hour reflections.
+- Warm specular catchlights in eyes, authentic true-to-life skin textures and relaxed hospitality smiles.
+- Avoid cold artificial overcast tones or synthetic over-smoothing.
 - Maintain minimum 4.5:1 WCAG AA contrast against text overlays.`;
 
       const textInput = document.getElementById("brandGuideTextInput");
       if (textInput) textInput.value = sample;
-      parseLiveGuidelineText(sample, "Google_Cloud_Brand_Guidelines_2026.md");
+      parseLiveGuidelineText(sample, "Marriott_International_Brand_Guidelines_2026.md");
     }
 
     async function parseLiveGuidelineText(overrideText, overrideFilename) {

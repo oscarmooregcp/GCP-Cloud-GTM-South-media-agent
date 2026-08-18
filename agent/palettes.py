@@ -13,58 +13,58 @@ PALETTES_STORAGE_PATH = os.getenv(
 
 SYSTEM_PALETTES: List[Dict[str, Any]] = [
     {
-        "id": "gcp-modern-primary",
-        "name": "Google Cloud Modern Primary",
-        "description": "Enterprise Innovation: Google Cloud Blue (#1A73E8), Mint Teal (#00A389), Amber Gold (#FBBC04), Coral Accent (#EA4335), Deep Charcoal (#202124)",
+        "id": "marriott-classic-primary",
+        "name": "Marriott International Classic Primary",
+        "description": "Official Brand Standard: Marriott Tart Cherry (#B41F3A), Deep Maroon (#861F41), Luxury Charcoal (#1C1C1C), Marriott Gold (#C29B38), Linen Beige (#F5F2EB)",
         "is_system": True,
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "guideline_notes": "60% Google Cloud Blue (#1A73E8) primary anchor, 30% Mint Teal (#00A389) innovation accent, 10% Amber Gold (#FBBC04) focal highlight. Maintain >=4.5:1 WCAG AA contrast. Clean modern daylight with natural specular reflections.",
-        "guidelines_file_name": "Google_Cloud_Media_Brand_Guide.pdf",
+        "hex_colors": ["#B41F3A", "#861F41", "#1C1C1C", "#C29B38", "#F5F2EB"],
+        "guideline_notes": "Official Marriott International corporate standard. 50% Marriott Tart Cherry (#B41F3A) primary brand anchor, 25% Deep Maroon (#861F41) rich foundation, 15% Linen Beige (#F5F2EB) warm background light, 10% Marriott Gold (#C29B38) refined highlight. Warm welcoming hospitality ambiance with soft natural window illumination.",
+        "guidelines_file_name": "Marriott_International_Brand_Standards.pdf",
         "reference_image": ""
     },
     {
-        "id": "earthy-warm-horizon",
-        "name": "Earthy Warm Horizon",
-        "description": "Organic Lifestyle: Terracotta (#E07A5F), Deep Indigo (#3D405B), Sage Green (#81B29A), Warm Sand (#F2CC8F), Charcoal (#2B2D42)",
+        "id": "marriott-bonvoy-tangerine",
+        "name": "Marriott Bonvoy Global Travel",
+        "description": "Wanderlust & Loyalty: Bonvoy Tangerine (#FF9662), Tart Cherry (#B41F3A), Onyx Black (#1C1C1C), Deep Orange (#E35205), Pure White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
-        "guideline_notes": "Natural warm lifestyle and hospitality palette. Golden-hour lighting with rich terracotta and cedar tones. Avoid cold artificial blue casts. Emphasis on warmth, hospitality, and authentic human connection.",
-        "guidelines_file_name": "Warm_Horizon_Brand_Standards.txt",
+        "hex_colors": ["#FF9662", "#B41F3A", "#1C1C1C", "#E35205", "#FFFFFF"],
+        "guideline_notes": "Marriott Bonvoy global loyalty and travel lifestyle palette. Vibrant travel moments, dynamic wanderlust experiences, sun-drenched resort scenes, and high-contrast hospitality elegance.",
+        "guidelines_file_name": "Marriott_Bonvoy_Lifestyle_Guide.txt",
         "reference_image": ""
     },
     {
-        "id": "minimalist-tech-slate",
-        "name": "Minimalist Tech Slate",
-        "description": "Sleek SaaS & Enterprise: Deep Slate (#0F172A), Steel Navy (#334155), Sky Cyan (#38BDF8), Cool Gray (#94A3B8), Pure Ice (#F8FAFC)",
+        "id": "marriott-luxury-edition",
+        "name": "The Luxury Collection & St. Regis",
+        "description": "Ultra-Luxury Elegance: Onyx Black (#1C1C1C), Champagne Gold (#C29B38), Deep Maroon (#861F41), Imperial Brass (#D4AF37), Pure White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#0F172A", "#334155", "#38BDF8", "#94A3B8", "#F8FAFC"],
-        "guideline_notes": "High-precision enterprise tech aesthetics. Directional soft window light with crisp architectural geometry and subtle blue accent pops.",
-        "guidelines_file_name": "Enterprise_SaaS_Guidelines.txt",
+        "hex_colors": ["#1C1C1C", "#C29B38", "#861F41", "#D4AF37", "#FFFFFF"],
+        "guideline_notes": "Ultra-luxury hotel & resort aesthetic. Directional warm chandelier lighting, rich marble and velvet textures, deep dramatic chiaroscuro shadows, and refined presidential suite luxury.",
+        "guidelines_file_name": "Luxury_Collection_Brand_Book.txt",
         "reference_image": ""
     },
     {
-        "id": "vibrant-sunset-coral",
-        "name": "Vibrant Sunset Coral",
-        "description": "High-Energy Consumer: Sunset Coral (#FF6B6B), Caribbean Aqua (#4ECDC4), Sunbeam Yellow (#FFE66D), Dark Graphite (#292F36), Mint White (#F7FFF7)",
+        "id": "marriott-oceanfront-resort",
+        "name": "JW Marriott & Coastal Resorts",
+        "description": "Serene Coastal Wellness: Coastal Teal (#00778B), Tart Cherry (#B41F3A), Architectural Slate (#717275), Warm Tangerine (#FF9662), Sand Dunes (#F5F2EB)",
         "is_system": True,
-        "hex_colors": ["#FF6B6B", "#4ECDC4", "#FFE66D", "#292F36", "#F7FFF7"],
-        "guideline_notes": "High-vibrancy consumer retail and travel experiences. High-key outdoor illumination with punchy color pops and cheerful natural smiles.",
-        "guidelines_file_name": "Consumer_Vibrancy_Playbook.txt",
+        "hex_colors": ["#00778B", "#B41F3A", "#717275", "#FF9662", "#F5F2EB"],
+        "guideline_notes": "Tropical oceanfront luxury and wellness resort aesthetic. Crystal-clear infinity pools, panoramic ocean views, golden hour sun loungers, and organic teak wood textures.",
+        "guidelines_file_name": "JW_Marriott_Resort_Standards.txt",
         "reference_image": ""
     },
     {
-        "id": "clean-scandinavian-calm",
-        "name": "Clean Scandinavian Calm",
-        "description": "Serene Luxury: Slate Blue (#4A6B82), Nordic Sage (#8EAF9D), Warm Beige (#D7C49E), Soft Cream (#EAE7DC), Deep Espresso (#2E3033)",
+        "id": "marriott-modern-business",
+        "name": "Courtyard & AC Hotels Modern Urban",
+        "description": "Executive Urban Modern: Steel Blue (#51748B), Tart Cherry (#B41F3A), Slate Gray (#717275), Deep Charcoal (#2B2D42), Crisp White (#F8FAFC)",
         "is_system": True,
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
-        "guideline_notes": "Understated premium aesthetic for wellness, luxury hospitality, and architectural design. Soft diffused ambient lighting with natural organic textures.",
-        "guidelines_file_name": "Scandinavian_Calm_Editorial.txt",
+        "hex_colors": ["#51748B", "#B41F3A", "#717275", "#2B2D42", "#F8FAFC"],
+        "guideline_notes": "Modern urban business traveler and boutique design aesthetic. High-ceiling lobby atriums, architectural natural daylight, smart-casual attire, and sleek collaborative lounge spaces.",
+        "guidelines_file_name": "Courtyard_AC_Urban_Guide.txt",
         "reference_image": ""
     }
 ]
 
-DEFAULT_PALETTE_ID = "gcp-modern-primary"
+DEFAULT_PALETTE_ID = "marriott-classic-primary"
 
 
 class PaletteManager:
