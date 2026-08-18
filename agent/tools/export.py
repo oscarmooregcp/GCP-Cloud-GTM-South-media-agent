@@ -59,7 +59,7 @@ def export_campaign_package_tool(
     clean_bucket = re.sub(r"[^a-zA-Z0-9\-_.]", "", target_bucket.replace("gs://", "").strip("/"))
     while ".." in clean_bucket:
         clean_bucket = clean_bucket.replace("..", "-")
-    raw_bucket_name = clean_bucket.strip(".-") or "media-studio-staging-bucket"
+    raw_bucket_name = clean_bucket.strip(".-") or "olbm-demo-media-studio-staging"
     
     # Sanitize folder path against path traversal (CWE-22)
     normalized_folder = os.path.normpath(target_folder.strip("/")).replace("\\", "/")

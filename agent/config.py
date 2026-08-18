@@ -8,7 +8,7 @@ load_dotenv()
 class AgentConfig:
     project_id: str = os.getenv("GCP_PROJECT_ID", "olbm-demo")
     location: str = os.getenv("GCP_REGION", "us-central1")
-    gcs_bucket: str = os.getenv("GCS_STAGING_BUCKET", "gs://gcp-cloud-media-studio-staging")
+    gcs_bucket: str = os.getenv("GCS_STAGING_BUCKET", "gs://olbm-demo-media-studio-staging")
     gemini_model: str = os.getenv("GEMINI_REASONING_MODEL", "gemini-3.6-flash")
     imagen_model: str = os.getenv("IMAGEN_GENERATION_MODEL", "gemini-3.1-flash-image")
     vision_model: str = os.getenv("GEMINI_VISION_MODEL", "gemini-3.6-flash")

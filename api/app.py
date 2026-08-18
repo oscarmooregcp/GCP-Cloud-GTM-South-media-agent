@@ -147,8 +147,8 @@ class ExportRequest(BaseModel):
     image_variants: list[dict]
     channels: list[str] = ["MMS", "Paid Social", "Email"]
     tags: Optional[Dict[str, str]] = None
-    store_in_gcs: Optional[bool] = False
-    gcs_bucket: Optional[str] = "gs://gcp-cloud-media-studio-staging"
+    store_in_gcs: Optional[bool] = True
+    gcs_bucket: Optional[str] = "gs://olbm-demo-media-studio-staging"
     gcs_folder: Optional[str] = "Campaigns/2026_Q2_Innovation"
 
 class KeyConfig(BaseModel):

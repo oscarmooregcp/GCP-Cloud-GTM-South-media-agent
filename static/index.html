@@ -522,12 +522,12 @@
             </span>
           </div>
           <div class="flex items-center gap-2">
-            <span id="sectionChevron1" class="text-xs font-bold transform transition-transform duration-200 text-sq-slate">▴</span>
+            <span id="sectionChevron1" class="text-xs font-bold transform transition-transform duration-200 text-sq-slate">▾</span>
           </div>
         </div>
 
         <!-- Section 1 Body -->
-        <div id="sectionBody1" class="p-4 sm:p-5 space-y-4 border-t border-slate-100">
+        <div id="sectionBody1" class="hidden p-4 sm:p-5 space-y-4 border-t border-slate-100">
           
           <!-- Persona & Demographic Preset Toolbar -->
           <div class="bg-gradient-to-r from-slate-50 to-cyan-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
@@ -650,12 +650,12 @@
             </span>
           </div>
           <div class="flex items-center gap-1.5 text-sq-slate">
-            <span id="sectionChevron2" class="text-xs font-bold transform transition-transform duration-200">▴</span>
+            <span id="sectionChevron2" class="text-xs font-bold transform transition-transform duration-200">▾</span>
           </div>
         </div>
 
         <!-- Section 2 Body -->
-        <div id="sectionBody2" class="p-4 sm:p-5 space-y-4 border-t border-slate-100 font-secondary text-xs">
+        <div id="sectionBody2" class="hidden p-4 sm:p-5 space-y-4 border-t border-slate-100 font-secondary text-xs">
           
           <!-- Recipe Manager Toolbar -->
           <div class="bg-gradient-to-r from-slate-50 to-orange-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
@@ -905,12 +905,12 @@
             <span id="selectedCountLabel" class="text-xs text-sq-cyan-dark bg-sq-cyan-light px-2 py-0.5 rounded font-bold font-primary">4 Variants</span>
           </div>
           <div class="flex items-center gap-1.5 text-sq-slate">
-            <span id="sectionChevron3" class="text-xs font-bold transform transition-transform duration-200">▴</span>
+            <span id="sectionChevron3" class="text-xs font-bold transform transition-transform duration-200">▾</span>
           </div>
         </div>
 
         <!-- Section 3 Body -->
-        <div id="sectionBody3" class="p-4 sm:p-5 space-y-4 border-t border-slate-100">
+        <div id="sectionBody3" class="hidden p-4 sm:p-5 space-y-4 border-t border-slate-100">
           <!-- Output Quantity Selector (1 to 4 Images) -->
           <div>
             <label class="block text-xs font-semibold text-sq-charcoal mb-1.5">Output Quantity per Batch</label>
@@ -956,12 +956,12 @@
             </span>
           </div>
           <div class="flex items-center gap-1.5 text-sq-slate">
-            <span id="sectionChevron4" class="text-xs font-bold transform transition-transform duration-200">▴</span>
+            <span id="sectionChevron4" class="text-xs font-bold transform transition-transform duration-200">▾</span>
           </div>
         </div>
 
         <!-- Section 4 Body -->
-        <div id="sectionBody4" class="p-4 sm:p-5 space-y-4 border-t border-slate-100">
+        <div id="sectionBody4" class="hidden p-4 sm:p-5 space-y-4 border-t border-slate-100">
           
           <!-- Brand Palette & Guidelines Toolbar -->
           <div class="bg-gradient-to-r from-slate-50 to-cyan-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
@@ -1115,28 +1115,28 @@
             <span class="text-[10px] text-sq-cyan-dark font-semibold font-secondary bg-sq-cyan-light px-2 py-0.5 rounded">PNG Tags</span>
           </div>
           <div class="flex items-center gap-1.5 text-sq-slate">
-            <span id="sectionChevron5" class="text-xs font-bold transform transition-transform duration-200">▴</span>
+            <span id="sectionChevron5" class="text-xs font-bold transform transition-transform duration-200">▾</span>
           </div>
         </div>
 
         <!-- Section 5 Body -->
-        <div id="sectionBody5" class="p-4 sm:p-5 space-y-3 border-t border-slate-100">
+        <div id="sectionBody5" class="hidden p-4 sm:p-5 space-y-3 border-t border-slate-100">
           <div class="grid grid-cols-2 gap-2.5">
             <div>
               <span class="text-[10px] text-sq-slate font-semibold block mb-0.5">Seasonality</span>
-              <input id="tagSeasonality" type="text" value="Autumn 2026" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
+              <input id="tagSeasonality" type="text" value="Spring 2026" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
             </div>
             <div>
               <span class="text-[10px] text-sq-slate font-semibold block mb-0.5">Campaign Name</span>
-              <input id="tagCampaign" type="text" value="TermLife_Q3_Growth" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
+              <input id="tagCampaign" type="text" value="Innovation_Q2_Growth" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
             </div>
             <div>
               <span class="text-[10px] text-sq-slate font-semibold block mb-0.5">Demographic Tag</span>
-              <input id="tagDemo" type="text" value="50s-60s Asian" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
+              <input id="tagDemo" type="text" value="Young Professionals 28-38" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
             </div>
             <div>
               <span class="text-[10px] text-sq-slate font-semibold block mb-0.5">Product Line</span>
-              <input id="tagProduct" type="text" value="Term Life Insurance" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
+              <input id="tagProduct" type="text" value="Digital Cloud Solutions" class="w-full bg-slate-50 border border-slate-200 rounded p-1.5 text-xs text-sq-charcoal font-secondary focus:ring-1 focus:ring-sq-cyan">
             </div>
           </div>
         </div>
@@ -1345,14 +1345,14 @@
           <!-- Collapsible Header with Toggle -->
           <div onclick="toggleGCSDrawer()" class="p-3.5 sm:p-4 bg-slate-100/60 hover:bg-slate-100 cursor-pointer flex items-center justify-between transition select-none">
             <div class="flex items-center gap-2.5">
-              <input type="checkbox" id="chkStoreGCS" onclick="event.stopPropagation(); syncGCSToggle();" class="w-4 h-4 rounded text-sq-cyan focus:ring-sq-cyan cursor-pointer">
+              <input type="checkbox" id="chkStoreGCS" checked onclick="event.stopPropagation(); syncGCSToggle();" class="w-4 h-4 rounded text-sq-cyan focus:ring-sq-cyan cursor-pointer">
               <div class="flex items-center gap-2">
                 <span class="text-xs font-bold text-sq-charcoal font-primary">Cloud Storage Destination</span>
-                <span class="text-[10px] font-semibold text-sq-slate font-secondary bg-slate-200 px-2 py-0.5 rounded">Optional</span>
+                <span class="text-[10px] font-bold text-emerald-700 font-secondary bg-emerald-100 px-2 py-0.5 rounded">Default Staging</span>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span id="gcsStatusPill" class="hidden text-[10px] font-bold text-sq-cyan-dark bg-sq-cyan-light px-2 py-0.5 rounded border border-sq-cyan/20">GCS Active</span>
+              <span id="gcsStatusPill" class="text-[10px] font-bold text-sq-cyan-dark bg-sq-cyan-light px-2 py-0.5 rounded border border-sq-cyan/20">GCS Active</span>
               <span id="gcsChevron" class="text-xs font-bold transform transition-transform duration-200 text-sq-slate">▾</span>
             </div>
           </div>
@@ -1368,7 +1368,7 @@
                   <label class="block text-[11px] font-semibold text-sq-charcoal">GCS Bucket Name / URI</label>
                   <button type="button" onclick="resetDefaultBucket()" class="text-[10px] text-sq-cyan hover:text-sq-cyan-dark font-secondary font-bold">Default Staging</button>
                 </div>
-                <input id="gcsBucketInput" type="text" value="gs://gcp-cloud-media-studio-staging" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2 text-xs font-mono text-sq-charcoal focus:ring-2 focus:ring-sq-cyan focus:outline-none">
+                <input id="gcsBucketInput" type="text" value="gs://olbm-demo-media-studio-staging" class="w-full bg-slate-50 border border-slate-300 rounded-lg p-2 text-xs font-mono text-sq-charcoal focus:ring-2 focus:ring-sq-cyan focus:outline-none">
               </div>
 
               <div>
@@ -1441,7 +1441,7 @@
     let progressTimer = null;
     let tickerTimer = null;
     let currentProgress = 0;
-    let defaultStagingBucket = "gs://gcp-cloud-media-studio-staging";
+    let defaultStagingBucket = "gs://olbm-demo-media-studio-staging";
 
     const subTickerMessages = [
       "Interpreting demographic scenario & golden hour lighting...",
@@ -1658,41 +1658,26 @@
     function toggleGCSDrawer() {
       const drawer = document.getElementById("gcsDrawer");
       const chevron = document.getElementById("gcsChevron");
-      const chk = document.getElementById("chkStoreGCS");
-      const isHidden = drawer.classList.contains("hidden");
-
-      if (isHidden) {
-        drawer.classList.remove("hidden");
-        chevron.innerText = "▴";
-        chk.checked = true;
-      } else {
-        drawer.classList.add("hidden");
-        chevron.innerText = "▾";
-        chk.checked = false;
+      if (drawer) {
+        drawer.classList.toggle("hidden");
+        if (chevron) chevron.innerText = drawer.classList.contains("hidden") ? "▾" : "▴";
       }
-      syncGCSToggle();
     }
 
     function syncGCSToggle() {
       const chk = document.getElementById("chkStoreGCS");
       const pill = document.getElementById("gcsStatusPill");
-      const drawer = document.getElementById("gcsDrawer");
-      const chevron = document.getElementById("gcsChevron");
       const btnText = document.getElementById("exportBtnText");
       const subText = document.getElementById("exportSubtext");
 
-      if (chk.checked) {
-        drawer.classList.remove("hidden");
-        chevron.innerText = "▴";
-        pill.classList.remove("hidden");
-        btnText.innerText = "Export Selected Channels (.zip & Sync to GCS)";
-        subText.innerText = "Archives chosen channel formats, enforces strict 200KB email cap, and syncs deliverables to your GCS bucket.";
+      if (chk && chk.checked) {
+        if (pill) pill.classList.remove("hidden");
+        if (btnText) btnText.innerText = "Export Selected Channels (.zip & Sync to GCS)";
+        if (subText) subText.innerText = "Archives chosen channel formats, enforces strict 200KB email cap, and syncs deliverables to gs://olbm-demo-media-studio-staging.";
       } else {
-        drawer.classList.add("hidden");
-        chevron.innerText = "▾";
-        pill.classList.add("hidden");
-        btnText.innerText = "Export Selected Channels (.zip with Metadata Manifest)";
-        subText.innerText = "Archives chosen channel formats and enforces strict 200KB email cap into a downloadable ZIP.";
+        if (pill) pill.classList.add("hidden");
+        if (btnText) btnText.innerText = "Export Selected Channels (.zip with Metadata Manifest)";
+        if (subText) subText.innerText = "Archives chosen channel formats and enforces strict 200KB email cap into a downloadable ZIP.";
       }
     }
 
