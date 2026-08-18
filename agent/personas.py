@@ -13,68 +13,128 @@ PERSONAS_STORAGE_PATH = os.getenv(
 
 SYSTEM_PERSONAS: List[Dict[str, Any]] = [
     {
-        "id": "urban-innovator",
-        "name": "Urban Professional Innovator (Age 28–38)",
-        "description": "Tech/creative professionals collaborating in a sunlit modern architectural studio with vibrant workspace aesthetics",
+        "id": "carnival-celebration-key",
+        "name": "Celebration Key Private Island & Excel Ship (Bahamas)",
+        "description": "Carnival Excel-class ship with iconic winged funnel docked at Celebration Key with turquoise lagoons and Suncastle",
         "is_system": True,
-        "demographic": "Diverse creative professionals in late 20s and 30s collaborating enthusiastically",
-        "activity": "Brainstorming and reviewing digital creative assets in an open-concept sunlit architectural studio, floor-to-ceiling loft windows with warm natural morning illumination, stylish smart-casual attire, authentic smiling teamwork, and modern minimalist design aesthetics in soft background bokeh.",
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "tags": {
-            "Seasonality": "Spring 2026",
-            "Campaign": "Innovation_Q2_Growth",
-            "Demographic": "Young Professionals 28-38",
-            "Product": "Digital Cloud Solutions"
-        }
-    },
-    {
-        "id": "family-milestones",
-        "name": "Family Milestone Planner (Age 32–45)",
-        "description": "Energetic family celebrating a happy weekend morning around a bright sunny kitchen island",
-        "is_system": True,
-        "demographic": "Multicultural couple in 30s with two energetic young children",
-        "activity": "Preparing breakfast and laughing together around a bright modern kitchen island, warm morning sunlight streaming across organic wood surfaces, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        "hex_colors": ["#00A389", "#1A73E8", "#FBBC04", "#34A853", "#E8F0FE"],
-        "tags": {
-            "Seasonality": "Summer 2026",
-            "Campaign": "MomentsThatMatter_2026",
-            "Demographic": "Young Families 30s",
-            "Product": "Lifestyle & Family Services"
-        }
-    },
-    {
-        "id": "wellness-explorer",
-        "name": "Active Lifestyle & Wellness (Age 45–60)",
-        "description": "Mature couple hiking a scenic coastal trail at golden hour with joyful authentic expressions",
-        "is_system": True,
-        "demographic": "Active mature couple in 50s enjoying outdoor wellness",
-        "activity": "Walking along a scenic coastal trail during golden hour, holding hands candidly, natural smiles, soft warm sunlight illuminating ocean waves with 50mm shallow depth-of-field and atmospheric breeze in hair.",
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
+        "demographic": "Beachgoers, families, and couples relaxing on the pristine white-sand shores of Carnival's Celebration Key",
+        "activity": "Imposing flagship Carnival Excel-class cruise ship with iconic red-white-and-blue winged funnel docked at the pier at Celebration Key, towering Suncastle portal in background, crystal-clear turquoise lagoons, vacationers enjoying private cabanas on powdery white sand under radiant Bahamian sunshine.",
+        "hex_colors": ["#E03A3E", "#005A9C", "#00A3E0", "#FFB81C", "#FFFFFF"],
         "tags": {
             "Seasonality": "Year-Round",
-            "Campaign": "Vitality_Wellness_2026",
-            "Demographic": "Active Adults 45-60",
-            "Product": "Health & Vitality Program"
+            "Campaign": "CelebrationKey_Exclusive",
+            "Demographic": "Island Beach Cruisers",
+            "Product": "Celebration Key Bahamas Escapes"
         }
     },
     {
-        "id": "creative-entrepreneur",
-        "name": "Dynamic Creative Entrepreneur (Age 30–50)",
-        "description": "Artisan business owner in a warm boutique studio workshop crafting products with focused pride",
+        "id": "carnival-half-moon-cay",
+        "name": "Half Moon Cay Island Anchorage & Beachfront Cabanas",
+        "description": "Carnival cruise ship anchored in calm turquoise bay off Half Moon Cay's crescent white-sand beach",
         "is_system": True,
-        "demographic": "Independent artisan entrepreneur in late 30s in boutique workshop",
-        "activity": "Refining artisanal crafted products in a warm workshop with rich wood and brick textures, directional window light creating soft specular reflections on work surfaces, natural proud smile, authentic candid artisan focus.",
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
+        "demographic": "Vacationers enjoying pristine crescent beach, horseback riding in shallow surf, and island cabanas",
+        "activity": "Modern Carnival cruise ship anchored in the shallow translucent azure waters off Half Moon Cay, crescent-shaped powdery white sand beach, private luxury pastel cabanas nestled in coconut palms, vacationers swimming in calm crystal-clear water under bright tropical morning sun with crisp specular catchlights.",
+        "hex_colors": ["#005A9C", "#E03A3E", "#00A3E0", "#2EC4B6", "#F4EBD9"],
+        "tags": {
+            "Seasonality": "Summer 2026",
+            "Campaign": "HalfMoonCay_Paradise",
+            "Demographic": "Beach Lovers & Nature Explorers",
+            "Product": "Private Island Paradise Cruising"
+        }
+    },
+    {
+        "id": "carnival-mardi-gras-sea",
+        "name": "Carnival Mardi Gras Ship at Sea (Golden Hour)",
+        "description": "Dramatic maritime portrait of Carnival Mardi Gras sailing across open ocean at sunset with BOLT rollercoaster",
+        "is_system": True,
+        "demographic": "Wide dramatic maritime angle of Carnival Mardi Gras sailing full speed on open ocean with guests on upper decks",
+        "activity": "Dramatic three-quarter profile of the massive Carnival Mardi Gras cruise ship with navy blue hull and red wave livery gliding through shimmering golden-hour ocean swells, signature winged funnel glowing in sunset light, BOLT coaster track on the sky deck, glowing amber cabin lights reflecting on deep blue water.",
+        "hex_colors": ["#005A9C", "#E03A3E", "#F28C38", "#FFE66D", "#0B2545"],
+        "tags": {
+            "Seasonality": "Year-Round",
+            "Campaign": "MardiGras_Flagship",
+            "Demographic": "All Cruise Audiences",
+            "Product": "Mardi Gras Caribbean Voyages"
+        }
+    },
+    {
+        "id": "carnival-amber-cove",
+        "name": "Amber Cove Resort Port & Overwater Cabanas",
+        "description": "Carnival ship docked against lush tropical green mountain backdrop at Amber Cove Dominican Republic",
+        "is_system": True,
+        "demographic": "Guests relaxing by overwater bungalows and resort lagoon pool overlooking docked Carnival ship",
+        "activity": "Stunning wide view of a modern Carnival cruise ship docked at Amber Cove with dramatic lush green Dominican mountain ridges in background, overwater luxury bungalows over turquoise lagoon, happy vacationers by the sparkling pool deck, warm radiant tropical sunlight.",
+        "hex_colors": ["#005A9C", "#E03A3E", "#2EC4B6", "#FFB81C", "#F4EBD9"],
+        "tags": {
+            "Seasonality": "Spring 2026",
+            "Campaign": "AmberCove_Adventures",
+            "Demographic": "Resort & Island Adventurers",
+            "Product": "Dominican Republic & Caribbean Itineraries"
+        }
+    },
+    {
+        "id": "carnival-family-fun",
+        "name": "Family Fun Cruisers (Age 30–45)",
+        "description": "Multicultural family celebrating sunny pool deck and Lido waterworks activities with joyful authentic smiles",
+        "is_system": True,
+        "demographic": "Multicultural family (parents in 30s-40s with children aged 6-12) enjoying Lido deck vacation activities",
+        "activity": "Laughing together by the cruise ship resort pool deck and WaterWorks splash park, warm Caribbean sunshine, genuine joyful expressions, stylish resort-casual swimwear and sun hats, sparkling turquoise water bokeh in background.",
+        "hex_colors": ["#E03A3E", "#005A9C", "#00A3E0", "#FFB81C", "#FFFFFF"],
+        "tags": {
+            "Seasonality": "Summer 2026",
+            "Campaign": "ChooseFun_Summer2026",
+            "Demographic": "Families with Kids 6-12",
+            "Product": "7-Day Caribbean Cruise"
+        }
+    },
+    {
+        "id": "carnival-balcony-couples",
+        "name": "Ocean Balcony Couples & Romance (Age 26–38)",
+        "description": "Chic couple toasting at golden hour on a private ocean stateroom balcony overlooking azure sea waves",
+        "is_system": True,
+        "demographic": "Diverse couple in late 20s or 30s relaxing on a private ship stateroom balcony overlooking the azure ocean",
+        "activity": "Toasting with tropical beverages at golden hour on an oceanview stateroom balcony, gentle sea breeze, warm sunset glow reflecting on ocean waves, intimate candid laughter, chic resort-evening attire.",
+        "hex_colors": ["#005A9C", "#E03A3E", "#F28C38", "#FFE66D", "#0B2545"],
+        "tags": {
+            "Seasonality": "Year-Round",
+            "Campaign": "OceanMoments_2026",
+            "Demographic": "Couples & Honeymooners 26-38",
+            "Product": "Balcony Stateroom Escapes"
+        }
+    },
+    {
+        "id": "carnival-adventure-seekers",
+        "name": "Active Shore Excursion Seekers (Age 22–35)",
+        "description": "Energetic group of friends on a tropical catamaran and reef excursion in crystal-clear turquoise waters",
+        "is_system": True,
+        "demographic": "Group of adventurous friends in 20s and 30s enjoying tropical island shore excursions",
+        "activity": "Catamaran sailing and snorkeling near a coral reef in crystal-clear turquoise waters, high-key tropical sunlight, vibrant water splashes, authentic thrilled expressions, colorful excursion gear with subtle Carnival accents.",
+        "hex_colors": ["#00A3E0", "#005A9C", "#E03A3E", "#2EC4B6", "#F4EBD9"],
+        "tags": {
+            "Seasonality": "Spring 2026",
+            "Campaign": "IslandAdventures_Q2",
+            "Demographic": "Young Adults & Friends 22-35",
+            "Product": "Shore Excursions & Water Sports"
+        }
+    },
+    {
+        "id": "carnival-silver-cruisers",
+        "name": "Silver Waves Mature Cruisers (Age 55–70)",
+        "description": "Active mature couple enjoying a sunset teak promenade walk and fine specialty dining",
+        "is_system": True,
+        "demographic": "Active mature couple in 60s enjoying scenic ocean cruising and promenade deck walking",
+        "activity": "Strolling along the sunset teak promenade deck overlooking the calm ocean horizon, soft golden-hour maritime illumination, radiant smiling warmth, elegant smart-casual cruise attire.",
+        "hex_colors": ["#005A9C", "#E03A3E", "#000000", "#D4AF37", "#F8F9FA"],
         "tags": {
             "Seasonality": "Autumn 2026",
-            "Campaign": "Craft_Enterprise_2026",
-            "Demographic": "Small Business Founders",
-            "Product": "Commercial Services"
+            "Campaign": "SilverWaves_Discovery",
+            "Demographic": "Mature Adults 55-70",
+            "Product": "Grand Alaska & Transatlantic Voyages"
         }
     }
 ]
 
-DEFAULT_PERSONA_ID = "urban-innovator"
+DEFAULT_PERSONA_ID = "carnival-family-fun"
 
 
 class PersonaManager:

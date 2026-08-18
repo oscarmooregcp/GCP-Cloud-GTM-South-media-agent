@@ -7,6 +7,7 @@ import base64
 import re
 from fastapi import FastAPI, HTTPException, Request, Response, Depends
 from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from typing import Optional, List, Dict, Any
 from agent.agent import CloudMediaStudioAgent, SelectQuoteMediaAgent
@@ -15,8 +16,12 @@ from agent.recipes import recipe_manager
 from agent.personas import persona_manager
 from agent.palettes import palette_manager
 
-app = FastAPI(title="Google Cloud Media Studio Agent")
+app = FastAPI(title="Carnival Media Studio Agent")
 agent = CloudMediaStudioAgent()
+
+STATIC_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "static"))
+if os.path.exists(STATIC_DIR):
+    app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 # ------------------------------------------------------------------------------
 # Security Headers Middleware
@@ -149,7 +154,7 @@ class ExportRequest(BaseModel):
     tags: Optional[Dict[str, str]] = None
     store_in_gcs: Optional[bool] = True
     gcs_bucket: Optional[str] = "gs://olbm-demo-media-studio-staging"
-    gcs_folder: Optional[str] = "Campaigns/2026_Q2_Innovation"
+    gcs_folder: Optional[str] = "Campaigns/2026_Summer_ChooseFun"
 
 class KeyConfig(BaseModel):
     api_key: str

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Google Cloud Media Studio | Enterprise Generative Creative Agent</title>
+  <title>Carnival Media Studio | Enterprise Generative Creative Agent</title>
   <!-- Google Fonts: Montserrat (Primary) & Poppins (Secondary) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,21 +20,21 @@
           },
           colors: {
             sq: {
-              orange: '#1A73E8',         /* Google Cloud Blue */
-              'orange-hover': '#1557B0',
-              'orange-light': '#E8F0FE',
-              cyan: '#00A389',           /* Mint / Teal Accent */
-              'cyan-dark': '#007A67',
-              'cyan-deep': '#005245',
-              'cyan-light': '#E6F8F5',
-              'cyan-bg': '#F0FBFA',
-              teal: '#174EA6',           /* Deep Google Blue */
-              'teal-deep': '#0D3C61',
-              charcoal: '#202124',       /* Google Charcoal */
-              slate: '#5F6368',          /* Google Secondary Slate */
+              orange: '#005A9C',         /* Carnival Official Blue */
+              'orange-hover': '#004377',
+              'orange-light': '#EBF4FA',
+              cyan: '#E03A3E',           /* Carnival Official Red */
+              'cyan-dark': '#B8282C',
+              'cyan-deep': '#87181B',
+              'cyan-light': '#FCECEC',
+              'cyan-bg': '#FFF5F5',
+              teal: '#003875',           /* Carnival Deep Navy */
+              'teal-deep': '#002244',
+              charcoal: '#000000',       /* Carnival Official Black */
+              slate: '#4A5568',          /* Secondary Slate */
               bg: '#F8FAFD',
-              border: '#E0E3E7',
-              yellow: '#FBBC04',
+              border: '#E2E8F0',
+              yellow: '#FFB81C',         /* Sunburst Gold */
             }
           },
           keyframes: {
@@ -54,16 +54,16 @@
     body {
       font-family: 'Montserrat', sans-serif;
       background-color: #F8FAFD;
-      color: #202124;
+      color: #000000;
     }
     .font-primary { font-family: 'Montserrat', sans-serif; }
     .font-secondary { font-family: 'Poppins', sans-serif; }
     .sq-cyan-gradient-bg {
-      background-image: radial-gradient(circle at 90% 10%, rgba(26, 115, 232, 0.10) 0%, transparent 45%),
-                        radial-gradient(circle at 10% 90%, rgba(0, 163, 137, 0.08) 0%, transparent 45%);
+      background-image: radial-gradient(circle at 90% 10%, rgba(0, 90, 156, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 10% 90%, rgba(224, 58, 62, 0.06) 0%, transparent 45%);
     }
     .progress-bar-animated {
-      background: linear-gradient(90deg, #1A73E8 0%, #00A389 50%, #1A73E8 100%);
+      background: linear-gradient(90deg, #005A9C 0%, #E03A3E 50%, #005A9C 100%);
       background-size: 200% 100%;
       animation: shimmer 1.5s linear infinite;
     }
@@ -72,26 +72,24 @@
 <body class="min-h-screen sq-cyan-gradient-bg text-sq-charcoal font-primary antialiased flex flex-col justify-between">
   
   <!-- 1. Analyst Studio Application Navigation Bar -->
-  <header class="bg-white border-b-2 border-sq-orange sticky top-0 z-40 shadow-sm">
+  <header class="bg-white border-b-2 border-sq-cyan sticky top-0 z-40 shadow-sm">
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 flex flex-col md:flex-row justify-between items-center gap-3">
       
       <!-- Brand & Studio Title -->
-      <div class="flex items-center gap-3.5">
-        <a href="/" class="flex items-center">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white shadow-md font-bold text-sm">
-            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-            </svg>
+      <div class="flex items-center gap-4">
+        <a href="/" class="flex items-center group">
+          <div class="bg-white px-2.5 py-1 rounded-xl border border-slate-200 shadow-sm hover:border-sq-orange transition">
+            <img src="/static/carnival_logo.png" alt="Carnival Corporation & plc" class="h-10 sm:h-12 w-auto object-contain">
           </div>
         </a>
-        <div class="h-6 w-[2px] bg-slate-200 hidden sm:block"></div>
+        <div class="h-8 w-[2px] bg-slate-200 hidden sm:block"></div>
         <div>
           <div class="flex items-center gap-2">
-            <h1 class="font-extrabold text-base tracking-tight text-sq-charcoal">Google Cloud Media Studio</h1>
-            <span class="text-[10px] font-bold font-mono bg-blue-100 text-blue-800 px-1.5 py-0.5 rounded">v0.8.0</span>
+            <h1 class="font-extrabold text-base sm:text-lg tracking-tight text-sq-charcoal">Media Studio Workstation</h1>
+            <span class="text-[10px] font-bold font-mono bg-red-100 text-red-800 px-2 py-0.5 rounded-full border border-red-200">v0.8.0</span>
           </div>
           <p class="text-[11px] text-sq-slate font-secondary hidden sm:block">
-            Enterprise Generative Creative Agent • Multi-Channel Marketing Engine
+            Carnival Corporation &amp; plc • Enterprise Generative Marketing Engine
           </p>
         </div>
       </div>
@@ -1227,7 +1225,7 @@
           <button type="button" id="summaryChipSection4" onclick="jumpToControlSection(4)" title="Click to view Section 4: Brand Guidelines & Color Palette" class="group flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition shadow-2xs bg-white border-slate-200 hover:border-sq-cyan hover:bg-sq-cyan-light text-sq-charcoal">
             <span class="w-4 h-4 rounded bg-sq-cyan/10 text-sq-cyan text-[10px] font-mono font-bold flex items-center justify-center">4</span>
             <span class="text-sq-slate text-[11px]">Brand Palette:</span>
-            <span id="summaryChipText4" class="font-bold text-sq-charcoal text-[11px]">Google Cloud Modern</span>
+            <span id="summaryChipText4" class="font-bold text-sq-charcoal text-[11px]">Carnival Official Primary</span>
             <span id="summaryChipBadge4" class="text-[9px] font-mono font-bold bg-sq-cyan-light text-sq-cyan-dark px-1.5 py-0.5 rounded border border-sq-cyan/20">Default</span>
           </button>
 
@@ -1235,7 +1233,7 @@
           <button type="button" id="summaryChipSection5" onclick="jumpToControlSection(5)" title="Click to view Section 5: Embedded Asset Metadata" class="group flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition shadow-2xs bg-white border-slate-200 hover:border-sq-cyan hover:bg-sq-cyan-light text-sq-charcoal">
             <span class="w-4 h-4 rounded bg-sq-cyan/10 text-sq-cyan text-[10px] font-mono font-bold flex items-center justify-center">5</span>
             <span class="text-sq-slate text-[11px]">Campaign:</span>
-            <span id="summaryChipText5" class="font-bold text-sq-charcoal text-[11px]">Innovation_Q2_Growth</span>
+            <span id="summaryChipText5" class="font-bold text-sq-charcoal text-[11px]">ChooseFun_Summer2026</span>
           </button>
         </div>
       </div>
@@ -1418,10 +1416,8 @@
   <footer class="bg-slate-900 text-slate-200 text-xs py-4 px-6 mt-8 border-t-2 border-sq-orange">
     <div class="max-w-[1600px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-6 h-6 rounded-lg bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white font-bold text-xs">
-          G
-        </div>
-        <span class="font-secondary text-slate-300">© 2026 Google Cloud Media Studio. Enterprise Multi-Channel Edition.</span>
+        <img src="/static/carnival_logo.png" alt="Carnival Logo" class="h-6 w-auto object-contain rounded bg-white p-0.5 shadow-xs">
+        <span class="font-secondary text-slate-300">© 2026 Carnival Corporation &amp; plc. Enterprise Multi-Channel Edition.</span>
       </div>
       <div class="font-secondary flex items-center gap-4 text-slate-400">
         <span>Framework: <strong class="text-white">Google GenAI & ADK</strong></span>
@@ -1444,44 +1440,44 @@
     let defaultStagingBucket = "gs://olbm-demo-media-studio-staging";
 
     const subTickerMessages = [
-      "Interpreting demographic scenario & golden hour lighting...",
-      "Applying 50mm f/1.4 shallow depth-of-field bokeh...",
+      "Interpreting cruise vacation scenario & tropical sunlight...",
+      "Applying 35mm f/2.8 maritime depth-of-field & ocean bokeh...",
       "Streaming photorealistic rendering with Google GenAI...",
       "Executing 4-pillar mathematical Vision QC with Gemini 3.6...",
-      "Calculating anatomical finger precision & specular catchlights...",
+      "Calculating anatomical finger precision & ocean specular catchlights...",
       "Finalizing high-resolution PNG image buffers..."
     ];
 
     const presets = {
-      stabilizer: {
-        demo: "Asian couple in their 50s with adult children",
-        act: "Raking autumn leaves together in suburban front yard, warm golden-hour sunlight casting soft shadows, wearing cozy knit wool sweaters in subtle navy and beige, smiling authentically at each other with joyful expressions, shallow depth-of-field with suburban porch in soft background bokeh.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" }
+      carnival_family: {
+        demo: "Multicultural family (parents in 30s-40s with children aged 6-12) enjoying Lido deck vacation activities",
+        act: "Laughing together by the cruise ship resort pool deck and WaterWorks splash park, warm Caribbean sunshine, genuine joyful expressions, stylish resort-casual swimwear and sun hats, sparkling turquoise water bokeh in background.",
+        colors: ["#E03A3E", "#005A9C", "#00A3E0", "#FFB81C", "#FFFFFF"],
+        tags: { Seasonality: "Summer 2026", Campaign: "ChooseFun_Summer2026", Demographic: "Families with Kids 6-12", Product: "7-Day Caribbean Cruise" }
       },
       ref_photo: {
         demo: "Derived directly from reference photo subjects and appearance",
         act: "Replicate and harmonize the candid scene, lighting, setting, wardrobe, and emotional mood from the uploaded reference photo.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_TermLife", Demographic: "Matched Reference", Product: "Term Life Insurance" }
+        colors: ["#E03A3E", "#005A9C", "#000000", "#00A3E0", "#FFFFFF"],
+        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_Carnival", Demographic: "Matched Reference", Product: "Carnival Cruise Experience" }
       },
-      provider: {
-        demo: "Hispanic young couple in 30s with two energetic young kids",
-        act: "Playing playfully on living room rug with two young children, warm morning sunlight streaming through window, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        colors: ["#07AEC7", "#F47B20", "#FFC019", "#00353E", "#E6F8FB"],
-        tags: { Seasonality: "Summer 2026", Campaign: "FamilyFirst_TermLife", Demographic: "Young Families 30s", Product: "Term Life Insurance" }
+      couples_balcony: {
+        demo: "Diverse couple in late 20s or 30s relaxing on a private ship stateroom balcony overlooking the azure ocean",
+        act: "Toasting with tropical beverages at golden hour on an oceanview stateroom balcony, gentle sea breeze, warm sunset glow reflecting on ocean waves, intimate candid laughter, chic resort-evening attire.",
+        colors: ["#005A9C", "#E03A3E", "#F28C38", "#FFE66D", "#0B2545"],
+        tags: { Seasonality: "Year-Round", Campaign: "OceanMoments_2026", Demographic: "Couples & Honeymooners 26-38", Product: "Balcony Stateroom Escapes" }
       },
-      skeptic: {
-        demo: "Caucasian couple in 40s cooking dinner together",
-        act: "Preparing fresh organic vegetables in warm modern kitchen, joyful authentic connection, natural kitchen island lighting with subtle specular glints in eyes, cozy relaxed home atmosphere.",
-        colors: ["#DE6710", "#00353E", "#FFC019", "#07AEC7", "#231F20"],
-        tags: { Seasonality: "Year-Round", Campaign: "ClearGuidance_2026", Demographic: "40s Couples", Product: "Term Life Insurance" }
+      island_excursion: {
+        demo: "Group of adventurous friends in 20s and 30s enjoying tropical island shore excursions",
+        act: "Catamaran sailing and snorkeling near a coral reef in crystal-clear turquoise waters, high-key tropical sunlight, vibrant water splashes, authentic thrilled expressions, colorful excursion gear with subtle Carnival accents.",
+        colors: ["#00A3E0", "#005A9C", "#E03A3E", "#2EC4B6", "#F4EBD9"],
+        tags: { Seasonality: "Spring 2026", Campaign: "IslandAdventures_Q2", Demographic: "Young Adults & Friends 22-35", Product: "Shore Excursions & Water Sports" }
       },
-      consolidator: {
-        demo: "African American mature couple in late 50s",
-        act: "Walking their golden retriever in suburban park at sunset during golden hour, holding hands candidly, natural smiles, soft golden light filtering through trees with 50mm shallow focus.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#DE6710"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "RetirementReady_TermLife", Demographic: "Late 50s Mature", Product: "Term Life Insurance" }
+      silver_waves: {
+        demo: "Active mature couple in 60s enjoying scenic ocean cruising and promenade deck walking",
+        act: "Strolling along the sunset teak promenade deck overlooking the calm ocean horizon, soft golden-hour maritime illumination, radiant smiling warmth, elegant smart-casual cruise attire.",
+        colors: ["#005A9C", "#E03A3E", "#000000", "#D4AF37", "#F8F9FA"],
+        tags: { Seasonality: "Autumn 2026", Campaign: "SilverWaves_Discovery", Demographic: "Mature Adults 55-70", Product: "Grand Alaska & Transatlantic Voyages" }
       }
     };
 
@@ -1717,10 +1713,10 @@
     // Demographic Persona & Target Audience Presets State & Handlers
     // -------------------------------------------------------------------------
     let personasList = [];
-    let defaultPersonaId = "strategic-stabilizer";
-    let selectedPersonaId = "strategic-stabilizer";
-    let currentPresetTags = { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" };
-    let currentPresetColors = ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"];
+    let defaultPersonaId = "carnival-family-fun";
+    let selectedPersonaId = "carnival-family-fun";
+    let currentPresetTags = { Seasonality: "Summer 2026", Campaign: "ChooseFun_Summer2026", Demographic: "Families with Kids 6-12", Product: "7-Day Caribbean Cruise" };
+    let currentPresetColors = ["#E03A3E", "#005A9C", "#00A3E0", "#FFB81C", "#FFFFFF"];
 
     async function fetchPersonas(initialLoad = false) {
       try {
@@ -1728,7 +1724,7 @@
         if (res.ok) {
           const data = await res.json();
           personasList = data.personas || [];
-          defaultPersonaId = data.default_persona_id || "strategic-stabilizer";
+          defaultPersonaId = data.default_persona_id || "carnival-family-fun";
 
           if (initialLoad || !personasList.some(p => p.id === selectedPersonaId)) {
             selectedPersonaId = defaultPersonaId;
@@ -3360,25 +3356,27 @@
     }
 
     function pasteSampleBrandGuide() {
-      const sample = `# Google Cloud Enterprise Brand Visual Guidelines (2026 Edition)
+      const sample = `# Carnival Corporation & plc Visual Brand Guidelines (2026 Edition)
 
 ## Color Architecture
 Primary Brand Palette:
-- Google Cloud Blue: #1A73E8 (Primary Strategic Anchor, 60% presence in clean daylight)
-- Mint Teal: #00A389 (Innovation & Enterprise Growth Accent, 30% structural contrast)
-- Amber Gold: #FBBC04 (Warmth & Optimism Highlight, 10% focal pop)
-- Coral Accent: #EA4335 (Interactive CTA & Conversion Highlight)
-- Brand Charcoal: #202124 (High-Contrast Typography & Framing Accent)
+- Carnival Red: #E03A3E (Primary Brand Funnel & Passion Signature, 35% presence)
+- Carnival Blue: #005A9C (Primary Maritime Anchor, 45% presence)
+- Deep Ocean Navy: #003875 (Nautical Structural Framing & Contrast)
+- Caribbean Turquoise: #00A3E0 (Tropical Water & Lagoon Glow Accent)
+- Brand Black: #000000 (Typography & Deep Shadows)
+- Pure White: #FFFFFF (Crisp Hull & Sail Highlights)
 
-## Lighting & Mood Principles
-- Candid natural daylight and modern open-concept architectural studio lighting.
-- Warm specular catchlights in eyes, authentic true-to-life skin textures.
-- Avoid cold artificial blue overcast tones or synthetic over-smoothing.
+## Lighting & Vacation Mood Principles
+- Bright, sunny tropical Caribbean daylight and warm golden-hour maritime illumination.
+- Authentic, joyful human interactions on ship Lido decks, private stateroom balconies, and island excursions.
+- Warm specular catchlights in eyes, natural skin tones, and rich depth of field.
+- Avoid sterile cold corporate lighting or flat overexposed stock photography.
 - Maintain minimum 4.5:1 WCAG AA contrast against text overlays.`;
 
       const textInput = document.getElementById("brandGuideTextInput");
       if (textInput) textInput.value = sample;
-      parseLiveGuidelineText(sample, "Google_Cloud_Brand_Guidelines_2026.md");
+      parseLiveGuidelineText(sample, "Carnival_Corporation_Brand_Guidelines_2026.md");
     }
 
     async function parseLiveGuidelineText(overrideText, overrideFilename) {

@@ -13,58 +13,58 @@ PALETTES_STORAGE_PATH = os.getenv(
 
 SYSTEM_PALETTES: List[Dict[str, Any]] = [
     {
-        "id": "gcp-modern-primary",
-        "name": "Google Cloud Modern Primary",
-        "description": "Enterprise Innovation: Google Cloud Blue (#1A73E8), Mint Teal (#00A389), Amber Gold (#FBBC04), Coral Accent (#EA4335), Deep Charcoal (#202124)",
+        "id": "carnival-corp-primary",
+        "name": "Carnival Corporation Official Primary",
+        "description": "Carnival Official Brand Colors: Carnival Red (#E03A3E), Carnival Blue (#005A9C), Black (#000000), Caribbean Turquoise (#00A3E0), Pure White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "guideline_notes": "60% Google Cloud Blue (#1A73E8) primary anchor, 30% Mint Teal (#00A389) innovation accent, 10% Amber Gold (#FBBC04) focal highlight. Maintain >=4.5:1 WCAG AA contrast. Clean modern daylight with natural specular reflections.",
-        "guidelines_file_name": "Google_Cloud_Media_Brand_Guide.pdf",
+        "hex_colors": ["#E03A3E", "#005A9C", "#000000", "#00A3E0", "#FFFFFF"],
+        "guideline_notes": "Official Carnival Corporation & plc brand standard. 50% Carnival Blue (#005A9C) nautical anchor, 30% Carnival Red (#E03A3E) bold signature funnel and accents, 10% Caribbean Turquoise (#00A3E0) water glow, 10% Pure White (#FFFFFF) crisp trim. Maintain >=4.5:1 WCAG AA contrast against Black (#000000) typography. Sunlit maritime atmosphere with sparkling ocean specular catchlights.",
+        "guidelines_file_name": "Carnival_Corporation_Brand_Guide.pdf",
         "reference_image": ""
     },
     {
-        "id": "earthy-warm-horizon",
-        "name": "Earthy Warm Horizon",
-        "description": "Organic Lifestyle: Terracotta (#E07A5F), Deep Indigo (#3D405B), Sage Green (#81B29A), Warm Sand (#F2CC8F), Charcoal (#2B2D42)",
+        "id": "carnival-fun-ship",
+        "name": "Carnival Caribbean Fun Ship",
+        "description": "High-Energy Vacation: Carnival Red (#E03A3E), Carnival Blue (#005A9C), Caribbean Turquoise (#00A3E0), Sunburst Gold (#FFB81C), Pure White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
-        "guideline_notes": "Natural warm lifestyle and hospitality palette. Golden-hour lighting with rich terracotta and cedar tones. Avoid cold artificial blue casts. Emphasis on warmth, hospitality, and authentic human connection.",
-        "guidelines_file_name": "Warm_Horizon_Brand_Standards.txt",
+        "hex_colors": ["#E03A3E", "#005A9C", "#00A3E0", "#FFB81C", "#FFFFFF"],
+        "guideline_notes": "High-energy cruise vacation and Lido deck experience. Sunburst gold pool illumination, turquoise Caribbean waters, and signature Carnival Red funnels. Warm, joyful natural smiles, vacation excitement, and vivid tropical contrast.",
+        "guidelines_file_name": "Carnival_Fun_Ship_Playbook.txt",
         "reference_image": ""
     },
     {
-        "id": "minimalist-tech-slate",
-        "name": "Minimalist Tech Slate",
-        "description": "Sleek SaaS & Enterprise: Deep Slate (#0F172A), Steel Navy (#334155), Sky Cyan (#38BDF8), Cool Gray (#94A3B8), Pure Ice (#F8FAFC)",
+        "id": "carnival-sunset-ocean",
+        "name": "Ocean Horizon & Sunset Cruise",
+        "description": "Romantic Maritime Dusk: Carnival Blue (#005A9C), Carnival Red (#E03A3E), Golden Amber (#F28C38), Sunbeam Yellow (#FFE66D), Deep Ocean Navy (#0B2545)",
         "is_system": True,
-        "hex_colors": ["#0F172A", "#334155", "#38BDF8", "#94A3B8", "#F8FAFC"],
-        "guideline_notes": "High-precision enterprise tech aesthetics. Directional soft window light with crisp architectural geometry and subtle blue accent pops.",
-        "guidelines_file_name": "Enterprise_SaaS_Guidelines.txt",
+        "hex_colors": ["#005A9C", "#E03A3E", "#F28C38", "#FFE66D", "#0B2545"],
+        "guideline_notes": "Golden hour and twilight on the high seas. Warm sunset amber highlights on stateroom balconies and open decks, fading into deep navy ocean swells with subtle red horizon glows.",
+        "guidelines_file_name": "Carnival_Ocean_Sunset_Standards.txt",
         "reference_image": ""
     },
     {
-        "id": "vibrant-sunset-coral",
-        "name": "Vibrant Sunset Coral",
-        "description": "High-Energy Consumer: Sunset Coral (#FF6B6B), Caribbean Aqua (#4ECDC4), Sunbeam Yellow (#FFE66D), Dark Graphite (#292F36), Mint White (#F7FFF7)",
+        "id": "carnival-lido-gala",
+        "name": "Carnival Evening Gala & Nightlife",
+        "description": "Sophisticated Nightlife: Carnival Blue (#005A9C), Carnival Red (#E03A3E), Formal Black (#000000), Champagne Gold (#D4AF37), Pure White (#F8F9FA)",
         "is_system": True,
-        "hex_colors": ["#FF6B6B", "#4ECDC4", "#FFE66D", "#292F36", "#F7FFF7"],
-        "guideline_notes": "High-vibrancy consumer retail and travel experiences. High-key outdoor illumination with punchy color pops and cheerful natural smiles.",
-        "guidelines_file_name": "Consumer_Vibrancy_Playbook.txt",
+        "hex_colors": ["#005A9C", "#E03A3E", "#000000", "#D4AF37", "#F8F9FA"],
+        "guideline_notes": "Evening formal night, specialty dining, cocktail lounges, and atrium theater entertainment. Rich dramatic shadows with warm ambient tungsten and gold chandelier highlights.",
+        "guidelines_file_name": "Carnival_Gala_Dining_Guide.txt",
         "reference_image": ""
     },
     {
-        "id": "clean-scandinavian-calm",
-        "name": "Clean Scandinavian Calm",
-        "description": "Serene Luxury: Slate Blue (#4A6B82), Nordic Sage (#8EAF9D), Warm Beige (#D7C49E), Soft Cream (#EAE7DC), Deep Espresso (#2E3033)",
+        "id": "carnival-island-excursion",
+        "name": "Tropical Shore Excursion",
+        "description": "Island Adventure: Caribbean Turquoise (#00A3E0), Carnival Blue (#005A9C), Carnival Red (#E03A3E), Island Emerald (#2EC4B6), White Coral Sand (#F4EBD9)",
         "is_system": True,
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
-        "guideline_notes": "Understated premium aesthetic for wellness, luxury hospitality, and architectural design. Soft diffused ambient lighting with natural organic textures.",
-        "guidelines_file_name": "Scandinavian_Calm_Editorial.txt",
+        "hex_colors": ["#00A3E0", "#005A9C", "#E03A3E", "#2EC4B6", "#F4EBD9"],
+        "guideline_notes": "Tropical beach and island excursion aesthetic. Pristine white coral sand, vibrant emerald coastal foliage, and crystal-clear turquoise waters with cheerful resort excursion gear.",
+        "guidelines_file_name": "Carnival_Shore_Excursions_Guide.txt",
         "reference_image": ""
     }
 ]
 
-DEFAULT_PALETTE_ID = "gcp-modern-primary"
+DEFAULT_PALETTE_ID = "carnival-corp-primary"
 
 
 class PaletteManager:

@@ -13,26 +13,26 @@ RECIPES_STORAGE_PATH = os.getenv(
 
 SYSTEM_RECIPES: List[Dict[str, Any]] = [
     {
-        "id": "commercial-natural-daylight",
-        "name": "Commercial Natural Daylight",
-        "description": "Nikon Z6 II full-frame, 50mm f/1.4, warm natural daylight with crisp commercial editorial clarity",
+        "id": "carnival-tropical-daylight",
+        "name": "Tropical Maritime Daylight",
+        "description": "Sony A7R V full-frame, 35mm f/2.8, crisp tropical ocean daylight with punchy brand vibrancy and natural specular water reflections",
         "is_system": True,
-        "camera_model": "Nikon Z6 II",
+        "camera_model": "Sony A7R V",
         "custom_camera_model": "",
-        "lens_focal_length": "50mm",
+        "lens_focal_length": "35mm",
         "custom_focal_length": "",
-        "aperture_slider": 2,
-        "lighting_style": "golden_hour",
-        "lighting_hardness": 30,
+        "aperture_slider": 3,
+        "lighting_style": "bright_airy",
+        "lighting_hardness": 35,
         "color_rendition": "color",
         "photographer_style": "",
         "framing_angle": "eye_level",
         "film_grain": "none"
     },
     {
-        "id": "golden-hour-portrait",
-        "name": "Cinematic Golden Hour Portrait",
-        "description": "Canon EOS R5, 85mm f/1.2 ultra bokeh, warm Kodak Portra tone with Annie Leibovitz style",
+        "id": "carnival-golden-hour-ocean",
+        "name": "Sunset Lido Golden Hour",
+        "description": "Canon EOS R5, 85mm f/1.2 ultra bokeh, warm golden hour maritime backlighting with Annie Leibovitz style portraiture",
         "is_system": True,
         "camera_model": "Canon EOS R5",
         "custom_camera_model": "",
@@ -47,26 +47,43 @@ SYSTEM_RECIPES: List[Dict[str, Any]] = [
         "film_grain": "subtle"
     },
     {
-        "id": "bright-airy-commercial",
-        "name": "Bright & Airy Commercial",
-        "description": "Sony A7R V, 35mm f/4.0, high-key editorial lighting, vibrant brand clarity",
+        "id": "carnival-action-splash",
+        "name": "High-Speed Deck Action & Splash",
+        "description": "Nikon Z8, 24-70mm f/2.8, high-speed 1/2000s shutter freezing water park splashes, dynamic commercial vibrancy",
         "is_system": True,
-        "camera_model": "Sony A7R V",
+        "camera_model": "Nikon Z8",
         "custom_camera_model": "",
-        "lens_focal_length": "35mm",
+        "lens_focal_length": "50mm",
         "custom_focal_length": "",
         "aperture_slider": 4,
         "lighting_style": "bright_airy",
-        "lighting_hardness": 40,
+        "lighting_hardness": 50,
         "color_rendition": "color",
-        "photographer_style": "",
-        "framing_angle": "waist_up",
+        "photographer_style": "Commercial Action & Adventure",
+        "framing_angle": "wide_angle",
         "film_grain": "none"
     },
     {
-        "id": "documentary-monochrome",
-        "name": "Authentic Documentary Monochrome",
-        "description": "Leica M11, 35mm f/2.8, soft diffused window light, fine art HDR black & white with Peter Lindbergh emotion",
+        "id": "carnival-evening-gala",
+        "name": "Atrium & Dining Gala Ambiance",
+        "description": "Leica SL2, 50mm f/1.4, warm tungsten evening chandelier lighting, rich velvety shadows and champagne gold highlights",
+        "is_system": True,
+        "camera_model": "Leica SL2",
+        "custom_camera_model": "",
+        "lens_focal_length": "50mm",
+        "custom_focal_length": "",
+        "aperture_slider": 2,
+        "lighting_style": "rembrandt",
+        "lighting_hardness": 65,
+        "color_rendition": "cinematic",
+        "photographer_style": "Slim Aarons (Effortless glamorous lifestyle)",
+        "framing_angle": "three_quarter",
+        "film_grain": "subtle"
+    },
+    {
+        "id": "carnival-caribbean-monochrome",
+        "name": "Timeless Maritime Monochrome",
+        "description": "Leica M11, 35mm f/2.8, dramatic maritime cloudscape and open ocean contrast with Peter Lindbergh emotion",
         "is_system": True,
         "camera_model": "Leica M11",
         "custom_camera_model": "",
@@ -79,27 +96,10 @@ SYSTEM_RECIPES: List[Dict[str, Any]] = [
         "photographer_style": "Peter Lindbergh (Authentic raw emotion & natural skin)",
         "framing_angle": "eye_level",
         "film_grain": "organic"
-    },
-    {
-        "id": "dramatic-rembrandt",
-        "name": "Dramatic Rembrandt Editorial",
-        "description": "Hasselblad H6D-100c medium format, 105mm f/2.8, chiaroscuro side lighting, teal & amber cinema grade",
-        "is_system": True,
-        "camera_model": "Hasselblad H6D-100c",
-        "custom_camera_model": "",
-        "lens_focal_length": "105mm",
-        "custom_focal_length": "",
-        "aperture_slider": 3,
-        "lighting_style": "rembrandt",
-        "lighting_hardness": 75,
-        "color_rendition": "cinematic",
-        "photographer_style": "Steve McCurry (Vibrant storytelling & expressive gaze)",
-        "framing_angle": "three_quarter",
-        "film_grain": "subtle"
     }
 ]
 
-DEFAULT_RECIPE_ID = "commercial-natural-daylight"
+DEFAULT_RECIPE_ID = "carnival-tropical-daylight"
 
 
 class RecipeManager:
