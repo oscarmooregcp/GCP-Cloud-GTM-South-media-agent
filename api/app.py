@@ -7,6 +7,7 @@ import base64
 import re
 from fastapi import FastAPI, HTTPException, Request, Response, Depends
 from fastapi.responses import HTMLResponse, RedirectResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from typing import Optional, List, Dict, Any
 from agent.agent import CloudMediaStudioAgent, SelectQuoteMediaAgent
@@ -17,6 +18,10 @@ from agent.palettes import palette_manager
 
 app = FastAPI(title="Aven Hospitality Media Studio Agent")
 agent = CloudMediaStudioAgent()
+
+STATIC_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "static"))
+if os.path.exists(STATIC_DIR):
+    app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 # ------------------------------------------------------------------------------
 # Security Headers Middleware
