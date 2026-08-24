@@ -10,14 +10,45 @@
   <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = {
+        tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
             sans: ['"Funnel Sans"', 'Montserrat', 'Poppins', 'sans-serif'],
             primary: ['"Funnel Sans"', 'Montserrat', 'sans-serif'],
-            secondary: ['Poppins', 'sans-serif'],
+            secondary: ['Montserrat', 'Poppins', 'sans-serif'],
           },
+          colors: {
+            sq: {
+              orange: '#ED6E48',         /* Aven Terracotta / Orange Highlight */
+              'orange-hover': '#FF7D54',
+              'orange-light': 'rgba(237, 110, 72, 0.15)',
+              cyan: '#ED6E48',
+              'cyan-dark': '#FF7D54',
+              'cyan-deep': '#121315',
+              'cyan-light': '#25262B',
+              'cyan-bg': '#1A1B1E',
+              teal: '#121315',
+              'teal-deep': '#0E0F10',
+              charcoal: '#FFFFFF',
+              slate: '#A3A5AC',
+              bg: '#121315',
+              border: '#2E3035',
+              yellow: '#ED6E48',
+            }
+          },
+          keyframes: {
+            shimmer: {
+              '0%': { backgroundPosition: '200% 0' },
+              '100%': { backgroundPosition: '-200% 0' },
+            }
+          },
+          animation: {
+            shimmer: 'shimmer 2s linear infinite',
+          }
+        }
+      }
+    },
           colors: {
             sq: {
               orange: '#ED6E48',         /* Google Cloud Blue */
@@ -50,35 +81,80 @@
       }
     }
   </script>
-  <style>
+    <style>
     body {
-      font-family: 'Montserrat', sans-serif;
-      background-color: #F8FAFD;
-      color: #202124;
+      font-family: 'Funnel Sans', Montserrat, sans-serif;
+      background-color: #121315;
+      color: #FFFFFF;
     }
-    .font-primary { font-family: 'Montserrat', sans-serif; }
-    .font-secondary { font-family: 'Poppins', sans-serif; }
+    .font-primary { font-family: 'Funnel Sans', Montserrat, sans-serif; }
+    .font-secondary { font-family: 'Montserrat', Poppins, sans-serif; }
     .sq-cyan-gradient-bg {
-      background-image: radial-gradient(circle at 90% 10%, rgba(26, 115, 232, 0.10) 0%, transparent 45%),
-                        radial-gradient(circle at 10% 90%, rgba(0, 163, 137, 0.08) 0%, transparent 45%);
+      background-color: #121315;
+      background-image: radial-gradient(circle at 90% 10%, rgba(237, 110, 72, 0.14) 0%, transparent 45%),
+                        radial-gradient(circle at 10% 90%, rgba(237, 110, 72, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.015) 0%, transparent 60%);
     }
     .progress-bar-animated {
-      background: linear-gradient(90deg, #1A73E8 0%, #00A389 50%, #1A73E8 100%);
+      background: linear-gradient(90deg, #ED6E48 0%, #FF855D 50%, #ED6E48 100%);
       background-size: 200% 100%;
       animation: shimmer 1.5s linear infinite;
+    }
+    
+    /* Dark Surface Overrides */
+    .bg-white {
+      background-color: #1A1B1E !important;
+      color: #FFFFFF !important;
+    }
+    .bg-slate-50, .bg-stone-50 {
+      background-color: #222327 !important;
+    }
+    .bg-slate-100, .bg-stone-100 {
+      background-color: #28292E !important;
+    }
+    .border-slate-200, .border-stone-200, .border-slate-100, .border-stone-100, .border-slate-300 {
+      border-color: #2E3035 !important;
+    }
+    .text-sq-charcoal, .text-slate-800, .text-slate-900, .text-stone-800, .text-stone-900 {
+      color: #FFFFFF !important;
+    }
+    .text-sq-slate, .text-slate-500, .text-slate-600, .text-stone-500 {
+      color: #A3A5AC !important;
+    }
+    
+    /* Input, Select, Textarea Dark Theming */
+    input[type="text"], input[type="number"], select, textarea {
+      background-color: #161719 !important;
+      color: #FFFFFF !important;
+      border-color: #33353B !important;
+    }
+    input[type="text"]:focus, select:focus, textarea:focus {
+      border-color: #ED6E48 !important;
+      box-shadow: 0 0 0 1px #ED6E48 !important;
+      outline: none !important;
+    }
+    select option {
+      background-color: #1A1B1E;
+      color: #FFFFFF;
+    }
+
+    /* Modal / Popover Backdrops */
+    .modal-backdrop-dark {
+      background-color: rgba(10, 11, 13, 0.85);
+      backdrop-filter: blur(8px);
     }
   </style>
 </head>
 <body class="min-h-screen sq-cyan-gradient-bg text-sq-charcoal font-primary antialiased flex flex-col justify-between">
   
   <!-- 1. Analyst Studio Application Navigation Bar -->
-  <header class="bg-white border-b-2 border-sq-orange sticky top-0 z-40 shadow-sm">
+  <header class="bg-[#18191C]/95 backdrop-blur-md border-b-2 border-[#ED6E48] sticky top-0 z-40 shadow-md">
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 flex flex-col md:flex-row justify-between items-center gap-3">
       
       <!-- Brand & Studio Title -->
       <div class="flex items-center gap-3.5">
         <a href="/" class="flex items-center group">
-          <div class="bg-white px-3 py-1.5 rounded-xl border border-stone-200 shadow-sm hover:border-sq-orange transition">
+          <div class="bg-[#222327] px-3 py-1.5 rounded-xl border border-[#33353B] shadow-sm hover:border-[#ED6E48] transition">
             <img src="/static/aven_logo.svg" alt="Aven Hospitality Logo" class="h-9 sm:h-11 w-auto object-contain">
           </div>
         </a>
@@ -86,7 +162,7 @@
         <div>
           <div class="flex items-center gap-2">
             <h1 class="font-extrabold text-base tracking-tight text-sq-charcoal">Media Studio Workstation</h1>
-            <span class="text-[10px] font-bold font-mono bg-blue-100 text-blue-800 px-1.5 py-0.5 rounded">v0.8.0</span>
+            <span class="text-[10px] font-bold font-mono bg-[#ED6E48]/20 text-[#ED6E48] px-2 py-0.5 rounded-full border border-[#ED6E48]/30">v0.8.0</span>
           </div>
           <p class="text-[11px] text-sq-slate font-secondary hidden sm:block">
             Aven Hospitality • The AI-Enabled Commerce Platform for the Modern Hotelier

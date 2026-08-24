@@ -22,18 +22,18 @@
           },
           colors: {
             sq: {
-              orange: '#ED6E48',         /* Aven Terracotta */
-              'orange-hover': '#D45731',
-              'orange-light': '#FDEEE9',
-              cyan: '#2D2C2C',           /* Dark Anthracite */
+              orange: '#ED6E48',         /* Aven Terracotta / Orange */
+              'orange-hover': '#FF7D54',
+              'orange-light': 'rgba(237, 110, 72, 0.15)',
+              cyan: '#FFFFFF',
               'cyan-dark': '#ED6E48',
-              'cyan-deep': '#1E1D1D',
-              'cyan-light': '#F5F1E8',   /* Warm Alabaster */
-              'cyan-bg': '#FAF7F2',
-              teal: '#2D2C2C',           /* Deep Anthracite */
-              'teal-deep': '#1E1D1D',
-              charcoal: '#2D2C2C',
-              slate: '#6E6D6D',
+              'cyan-deep': '#151618',
+              'cyan-light': '#28292D',
+              'cyan-bg': '#1E1F22',
+              teal: '#151618',
+              'teal-deep': '#0E0F10',
+              charcoal: '#FFFFFF',
+              slate: '#A3A5AC',
             }
           }
         }
@@ -43,26 +43,27 @@
   <style>
     body {
       font-family: 'Funnel Sans', Montserrat, sans-serif;
-      background-color: #F5F1E8;
-      background-image: radial-gradient(circle at 85% 15%, rgba(237, 110, 72, 0.12) 0%, transparent 45%),
-                        radial-gradient(circle at 15% 85%, rgba(45, 44, 44, 0.08) 0%, transparent 45%),
-                        radial-gradient(circle at 50% 50%, rgba(237, 110, 72, 0.04) 0%, transparent 50%);
+      background-color: #121315;
+      background-image: radial-gradient(circle at 85% 15%, rgba(237, 110, 72, 0.16) 0%, transparent 50%),
+                        radial-gradient(circle at 15% 85%, rgba(237, 110, 72, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.02) 0%, transparent 60%);
+      color: #FFFFFF;
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col justify-between text-sq-charcoal font-primary antialiased">
+<body class="min-h-screen flex flex-col justify-between text-white font-primary antialiased">
   
   <!-- Header Bar -->
-  <header class="bg-white/95 backdrop-blur-sm border-b-2 border-sq-orange py-3 px-6 shadow-sm">
+  <header class="bg-[#18191C]/90 backdrop-blur-md border-b border-[#28292D] py-3 px-6 shadow-md">
     <div class="max-w-6xl mx-auto flex justify-between items-center">
       <div class="flex items-center gap-3">
-        <div class="h-9 w-28 flex items-center justify-center text-sq-charcoal">
+        <div class="h-9 w-28 flex items-center justify-center">
           <img src="/static/aven_logo.svg" alt="Aven Hospitality Logo" class="h-8 w-auto object-contain" />
         </div>
-        <div class="h-5 w-[2px] bg-slate-200"></div>
-        <span class="font-extrabold text-sm text-sq-charcoal tracking-tight">Media Studio</span>
+        <div class="h-5 w-[2px] bg-[#33353A]"></div>
+        <span class="font-extrabold text-sm text-white tracking-tight">Media Studio</span>
       </div>
-      <span class="text-xs font-semibold text-sq-orange bg-sq-orange-light px-3 py-1 rounded-full border border-orange-200 font-secondary">
+      <span class="text-xs font-semibold text-[#ED6E48] bg-[#ED6E48]/15 px-3.5 py-1 rounded-full border border-[#ED6E48]/30 font-secondary">
         SynXis AI Commerce
       </span>
     </div>
@@ -70,21 +71,21 @@
 
   <!-- Main Login Card -->
   <main class="flex-grow flex items-center justify-center p-4 sm:p-6">
-    <div class="bg-white rounded-3xl shadow-xl border border-stone-200 p-8 sm:p-10 max-w-md w-full text-center space-y-6 relative overflow-hidden">
+    <div class="bg-[#1C1D20] rounded-3xl shadow-2xl border border-[#2E3035] p-8 sm:p-10 max-w-md w-full text-center space-y-6 relative overflow-hidden">
       
-      <!-- Top Brand Color Stripe -->
-      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#ED6E48] via-[#2D2C2C] to-[#ED6E48]"></div>
+      <!-- Top Orange Brand Gradient Stripe -->
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#ED6E48] via-[#FF855D] to-[#ED6E48]"></div>
 
       <!-- Studio Icon & Title -->
       <div class="space-y-3 pt-2">
-        <div class="inline-block p-4 rounded-2xl bg-stone-50 border border-stone-200 shadow-sm">
+        <div class="inline-block p-4 rounded-2xl bg-[#25262B] border border-[#36383E] shadow-inner">
           <img src="/static/aven_logo.svg" alt="Aven Hospitality" class="h-14 sm:h-16 w-auto mx-auto object-contain" />
         </div>
         <div>
-          <h2 class="text-xl font-extrabold text-sq-charcoal tracking-tight">Aven Hospitality Media Studio</h2>
-          <p class="text-xs font-semibold text-[#ED6E48] italic mt-1 font-secondary">The AI-enabled commerce platform for the modern hotelier.</p>
+          <h2 class="text-xl font-extrabold text-white tracking-tight">Aven Hospitality Media Studio</h2>
+          <p class="text-xs font-semibold text-[#ED6E48] italic mt-1.5 font-secondary">The AI-enabled commerce platform for the modern hotelier.</p>
         </div>
-        <p class="text-xs text-sq-slate font-secondary leading-relaxed max-w-xs mx-auto">
+        <p class="text-xs text-[#A3A5AC] font-secondary leading-relaxed max-w-xs mx-auto">
           Sign in with your authorized <strong>Google Account</strong> to access the generative creative workbench.
         </p>
       </div>
@@ -105,7 +106,7 @@
           <div class="g_id_signin"
                data-type="standard"
                data-shape="pill"
-               data-theme="outline"
+               data-theme="filled_black"
                data-text="signin_with"
                data-size="large"
                data-logo_alignment="left"
@@ -114,14 +115,14 @@
         </div>
 
         <!-- Google Cloud SSO Quick Login Trigger -->
-        <button onclick="loginWithGoogleCorp()" class="w-full bg-white hover:bg-stone-50 text-sq-charcoal border-2 border-stone-200 hover:border-sq-orange font-bold py-3 px-4 rounded-full shadow-sm hover:shadow transition duration-200 flex items-center justify-center gap-3 font-secondary text-xs group">
-          <svg class="w-4 h-4 text-sq-orange" viewBox="0 0 24 24">
+        <button onclick="loginWithGoogleCorp()" class="w-full bg-[#25262B] hover:bg-[#2C2E33] text-white border border-[#3A3C43] hover:border-[#ED6E48] font-bold py-3.5 px-4 rounded-full shadow-md hover:shadow-lg transition duration-200 flex items-center justify-center gap-3 font-secondary text-xs group">
+          <svg class="w-4 h-4 text-[#ED6E48]" viewBox="0 0 24 24">
             <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
             <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
             <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.98 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
             <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
           </svg>
-          <span class="group-hover:text-sq-orange">Sign In as <strong>admin@oscarmoore.altostrat.com</strong></span>
+          <span class="group-hover:text-[#ED6E48] transition">Sign In as <strong>admin@oscarmoore.altostrat.com</strong></span>
         </button>
 
         <!-- Status / Error Banner -->
@@ -130,9 +131,9 @@
       </div>
 
       <!-- Security Notice -->
-      <div class="pt-4 border-t border-stone-100 text-[11px] text-sq-slate font-secondary space-y-1">
-        <div class="flex items-center justify-center gap-1.5 text-sq-orange font-semibold">
-          <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+      <div class="pt-4 border-t border-[#2A2B30] text-[11px] text-[#8C8E96] font-secondary space-y-1">
+        <div class="flex items-center justify-center gap-1.5 text-[#ED6E48] font-semibold">
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
           <span>Google Cloud IAM Protected</span>
         </div>
         <p>Restricted to authorized Aven Hospitality & Google Cloud organization users.</p>
@@ -142,14 +143,14 @@
   </main>
 
   <!-- Footer -->
-  <footer class="bg-[#2D2C2C] text-stone-300 text-xs py-3 px-6 border-t-2 border-[#ED6E48] text-center font-secondary">
+  <footer class="bg-[#141517] text-[#73757C] text-xs py-3 px-6 border-t border-[#25262A] text-center font-secondary">
     <p>© 2026 Aven Hospitality Inc. Powered by Google Cloud Platform & Vertex AI.</p>
   </footer>
 
   <script>
     async function handleGoogleCredentialResponse(response) {
       const banner = document.getElementById("authStatusBanner");
-      banner.className = "bg-stone-100 border border-[#ED6E48] text-sq-charcoal p-3 rounded-xl text-xs font-secondary block";
+      banner.className = "bg-[#25262B] border border-[#ED6E48] text-white p-3 rounded-xl text-xs font-secondary block";
       banner.innerText = "Verifying Google credentials with backend...";
 
       try {
@@ -164,18 +165,18 @@
           throw new Error(err.detail || "Authentication failed");
         }
 
-        banner.className = "bg-emerald-50 border border-emerald-300 text-emerald-800 p-3 rounded-xl text-xs font-secondary block";
+        banner.className = "bg-emerald-950/60 border border-emerald-500/50 text-emerald-300 p-3 rounded-xl text-xs font-secondary block";
         banner.innerText = "✓ Authentication successful! Loading Studio...";
         setTimeout(() => { window.location.href = "/"; }, 600);
       } catch (err) {
-        banner.className = "bg-red-50 border border-red-200 text-red-700 p-3 rounded-xl text-xs font-secondary block";
+        banner.className = "bg-red-950/60 border border-red-500/50 text-red-300 p-3 rounded-xl text-xs font-secondary block";
         banner.innerText = "Authentication error: " + err.message;
       }
     }
 
     async function loginWithGoogleCorp() {
       const banner = document.getElementById("authStatusBanner");
-      banner.className = "bg-stone-100 border border-[#ED6E48] text-sq-charcoal p-3 rounded-xl text-xs font-secondary block";
+      banner.className = "bg-[#25262B] border border-[#ED6E48] text-white p-3 rounded-xl text-xs font-secondary block";
       banner.innerText = "Authenticating with active GCP session...";
 
       try {
@@ -190,11 +191,11 @@
           throw new Error(err.detail || "Login failed");
         }
 
-        banner.className = "bg-emerald-50 border border-emerald-300 text-emerald-800 p-3 rounded-xl text-xs font-secondary block";
+        banner.className = "bg-emerald-950/60 border border-emerald-500/50 text-emerald-300 p-3 rounded-xl text-xs font-secondary block";
         banner.innerText = "✓ Authenticated as admin@oscarmoore.altostrat.com! Redirecting...";
         setTimeout(() => { window.location.href = "/"; }, 600);
       } catch (err) {
-        banner.className = "bg-red-50 border border-red-200 text-red-700 p-3 rounded-xl text-xs font-secondary block";
+        banner.className = "bg-red-950/60 border border-red-500/50 text-red-300 p-3 rounded-xl text-xs font-secondary block";
         banner.innerText = "Error: " + err.message;
       }
     }
