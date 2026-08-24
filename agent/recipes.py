@@ -13,6 +13,23 @@ RECIPES_STORAGE_PATH = os.getenv(
 
 SYSTEM_RECIPES: List[Dict[str, Any]] = [
     {
+        "id": "aven-revenue-command-display",
+        "name": "Revenue Analytics & Digital Command Suite",
+        "description": "Sony Alpha 1 full-frame, 28mm f/2.0, high-clarity digital display bokeh, glowing revenue curves on ultra-wide screens with crisp architectural window lighting",
+        "is_system": True,
+        "camera_model": "Sony Alpha 1",
+        "custom_camera_model": "",
+        "lens_focal_length": "28mm",
+        "custom_focal_length": "",
+        "aperture_slider": 2,
+        "lighting_style": "bright_airy",
+        "lighting_hardness": 25,
+        "color_rendition": "color",
+        "photographer_style": "Julius Shulman (Iconic modern architectural photography)",
+        "framing_angle": "three_quarter",
+        "film_grain": "none"
+    },
+    {
         "id": "aven-architectural-daylight",
         "name": "Warm Hospitality & Architectural Daylight",
         "description": "Sony A7R V full-frame, 35mm f/2.8, warm natural architectural window light with soft ambient interior fill and authentic textures (Julius Shulman inspired)",

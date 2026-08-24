@@ -143,6 +143,34 @@
       background-color: rgba(10, 11, 13, 0.85);
       backdrop-filter: blur(8px);
     }
+  
+    /* High Contrast Dark Typography and Elements */
+    .text-slate-400, .text-stone-400, .text-gray-400 {
+      color: #9EA0A8 !important;
+    }
+    .text-slate-300, .text-stone-300, .text-gray-300 {
+      color: #D4D6DC !important;
+    }
+    .text-slate-200, .text-stone-200, .text-gray-200 {
+      color: #F1F2F6 !important;
+    }
+    .bg-slate-800, .bg-stone-800, .bg-gray-800 {
+      background-color: #1E1F23 !important;
+    }
+    .bg-slate-900, .bg-stone-900, .bg-gray-900 {
+      background-color: #141518 !important;
+    }
+    /* Active Orange Accents */
+    .border-sq-orange {
+      border-color: #ED6E48 !important;
+    }
+    .text-sq-orange {
+      color: #ED6E48 !important;
+    }
+    .bg-sq-orange {
+      background-color: #ED6E48 !important;
+    }
+
   </style>
 </head>
 <body class="min-h-screen sq-cyan-gradient-bg text-sq-charcoal font-primary antialiased flex flex-col justify-between">
@@ -558,7 +586,7 @@
     <div class="lg:col-span-5 space-y-4">
       
       <!-- Studio Primary Action Card (Cyan + Orange Accents) -->
-      <div class="bg-gradient-to-br from-white via-sq-cyan-bg to-white p-4 sm:p-5 rounded-xl shadow-sm border border-sq-cyan/30 space-y-3">
+      <div class="bg-[#1A1B1E] p-4 sm:p-5 rounded-xl shadow-lg border border-[#2E3035] space-y-3">
         <div class="flex justify-between items-center">
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-sq-orange"></span>
@@ -604,7 +632,7 @@
         <div id="sectionBody1" class="p-4 sm:p-5 space-y-4 border-t border-slate-100">
           
           <!-- Persona & Demographic Preset Toolbar -->
-          <div class="bg-gradient-to-r from-slate-50 to-cyan-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
+          <div class="bg-[#222327] rounded-xl p-3.5 border border-[#33353A] shadow-sm space-y-2.5">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-1.5">
                 <svg class="w-3.5 h-3.5 text-sq-cyan-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -732,7 +760,7 @@
         <div id="sectionBody2" class="p-4 sm:p-5 space-y-4 border-t border-slate-100 font-secondary text-xs">
           
           <!-- Recipe Manager Toolbar -->
-          <div class="bg-gradient-to-r from-slate-50 to-orange-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
+          <div class="bg-[#222327] rounded-xl p-3.5 border border-[#33353A] shadow-sm space-y-2.5">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-1.5">
                 <svg class="w-3.5 h-3.5 text-sq-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1038,7 +1066,7 @@
         <div id="sectionBody4" class="p-4 sm:p-5 space-y-4 border-t border-slate-100">
           
           <!-- Brand Palette & Guidelines Toolbar -->
-          <div class="bg-gradient-to-r from-slate-50 to-cyan-50/30 rounded-xl p-3.5 border border-slate-200/90 shadow-xs space-y-2.5">
+          <div class="bg-[#222327] rounded-xl p-3.5 border border-[#33353A] shadow-sm space-y-2.5">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-1.5">
                 <svg class="w-3.5 h-3.5 text-sq-cyan-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1217,7 +1245,7 @@
       </div>
 
       <!-- Secondary Bottom Generate Action Card for Easy Navigation -->
-      <div class="bg-gradient-to-br from-white via-sq-cyan-bg to-white p-4 sm:p-5 rounded-xl shadow-sm border border-sq-cyan/30 space-y-2">
+      <div class="bg-[#1A1B1E] p-4 sm:p-5 rounded-xl shadow-lg border border-[#2E3035] space-y-2">
         <button id="generateBtnBottom" onclick="runPipeline()" class="w-full bg-sq-orange hover:bg-sq-orange-hover text-white font-bold py-3.5 px-6 rounded-xl shadow-md hover:shadow-lg transition duration-200 flex items-center justify-center gap-2.5 font-primary text-sm transform active:scale-[0.99]">
           <svg class="w-5 h-5 text-sq-yellow animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
@@ -1261,7 +1289,7 @@
       </div>
 
       <!-- 📌 Live Active Configuration & Preset Selections Bar -->
-      <div id="activePresetsSummaryBar" class="bg-gradient-to-r from-slate-50 to-cyan-50/40 rounded-xl shadow-xs border border-slate-200/90 p-3 sm:p-3.5 space-y-2 font-secondary">
+      <div id="activePresetsSummaryBar" class="bg-[#222327] rounded-xl shadow-sm border border-[#33353A] p-3 sm:p-3.5 space-y-2 font-secondary">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-1.5">
             <svg class="w-3.5 h-3.5 text-sq-cyan-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1495,7 +1523,7 @@
         <div class="w-6 h-6 rounded-lg bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white font-bold text-xs">
           G
         </div>
-        <span class="font-secondary text-slate-300">© 2026 Google Cloud Media Studio. Enterprise Multi-Channel Edition.</span>
+        <span class="font-secondary text-slate-300">© 2026 Aven Hospitality Inc. • The AI-enabled commerce platform for the modern hotelier.</span>
       </div>
       <div class="font-secondary flex items-center gap-4 text-slate-400">
         <span>Framework: <strong class="text-white">Google GenAI & ADK</strong></span>
@@ -1526,12 +1554,12 @@
       "Finalizing high-resolution PNG image buffers..."
     ];
 
-    const presets = {
-      aven_penthouse: {
-        demo: "Sophisticated affluent couple in their 30s/40s enjoying a high-tier penthouse suite upgrade",
-        act: "Relaxing on a private teak terrace overlooking panoramic ocean horizon at golden hour, holding crystal champagne flutes, wearing elegant linen resort attire, warm natural sunlight reflecting across infinity pool and limestone architecture, genuine intimate smiles.",
-        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Penthouse_Retreat_2026", Demographic: "High-Net-Worth Travelers", Product: "Luxury Suite Upgrades" }
+        const presets = {
+      aven_revenue: {
+        demo: "Visionary Hotel Director of Revenue (Age 32–45) in a modern luxury resort management suite",
+        act: "Reviewing real-time AI revenue optimization models, dynamic room rate elasticity curves, and multi-channel booking velocity on an ultra-wide high-resolution display, soft natural architectural daylight streaming through floor-to-ceiling glass, glowing orange and cyan data analytics graphs reflecting subtly on polished stone desk, confident smiling leadership expression celebrating record ADR and RevPAR lift.",
+        colors: ["#ED6E48", "#1E1D1D", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
+        tags: { Seasonality: "Year-Round", Campaign: "Aven_Revenue_Intelligence_2026", Demographic: "Revenue Directors & GMs", Product: "SynXis AI Dynamic Pricing" }
       },
       ref_photo: {
         demo: "Derived directly from reference photo subjects and appearance",
@@ -1539,23 +1567,29 @@
         colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
         tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_Aven", Demographic: "Matched Reference", Product: "Aven Hospitality Experience" }
       },
-      aven_gastronomy: {
-        demo: "Discerning luxury travelers enjoying exclusive dining experiences",
-        act: "Seated at an intimate architectural private dining table, master sommelier presenting rare vintage wine pairing, artisan plated gastronomy with edible botanicals, warm candlelit illumination, rich dark charcoal textures, radiant shared laughter.",
-        colors: ["#6B1D2F", "#A85D3B", "#2D2C2C", "#D4AF37", "#F5F1E8"],
-        tags: { Seasonality: "Autumn/Winter 2026", Campaign: "Aven_Culinary_Retailing", Demographic: "Gastronomy Aficionados", Product: "Ancillary Dining Experiences" }
+      aven_retailing: {
+        demo: "Refined hospitality host (Age 28–38) and affluent checking-in guests in a sunlit architectural hotel atrium",
+        act: "Presenting personalized high-margin upgrade experiences (penthouse terrace suites, private wellness cabanas, curated sommelier tastings) on a sleek modern tablet running Aven's intelligent commerce retailing engine, soaring limestone lobby with warm ambient illumination, genuine welcoming smiles, guests delighted by seamless personalized offers that drive direct hotel ancillary revenue.",
+        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        tags: { Seasonality: "Summer/Fall 2026", Campaign: "Aven_Ancillary_Retailing_Lift", Demographic: "Front Desk & Guest Experience", Product: "Aven SynXis Retailing Engine" }
       },
-      aven_cabana: {
-        demo: "Wellness-focused luxury resort travelers in late 20s to 40s",
-        act: "Lounging comfortably inside an open-air private wooden cabana with flowing linen curtains, enjoying artisanal botanical wellness refreshments, soft dappled morning sunlight filtering through palm leaves, serene expressions.",
+      aven_distribution: {
+        demo: "Enterprise hospitality technology leaders and distribution architects (Age 30–50)",
+        act: "Collaborating around a modern architectural command workstation, monitoring real-time global reservation distribution pipelines, GDS connectivity, and instantaneous multi-channel sync across thousands of room nights, floor-to-ceiling city panorama at twilight, focused innovative teamwork driving frictionless global bookings.",
+        colors: ["#ED6E48", "#1D3557", "#2D2C2C", "#8C92AC", "#FFFFFF"],
+        tags: { Seasonality: "Year-Round", Campaign: "Aven_Global_Distribution_Power", Demographic: "Hospitality Tech & Distribution", Product: "SynXis Central Reservation System (CRS)" }
+      },
+      aven_direct: {
+        demo: "Tech-savvy luxury traveler (Age 30–45) in a sunlit oceanfront hotel terrace",
+        act: "Effortlessly booking a customized luxury suite upgrade and private sunset yacht charter on a smartphone displaying Aven's sleek direct commerce interface, golden hour sunbeams illuminating linen textures and infinity pool reflections, relaxed confident smile highlighting high-conversion direct booking without third-party commissions.",
         colors: ["#ED6E48", "#1D3557", "#5C6B52", "#F5F1E8", "#FFFFFF"],
-        tags: { Seasonality: "Spring/Summer 2026", Campaign: "Aven_Wellness_Oasis", Demographic: "Couples & Spa Enthusiasts", Product: "Cabana & Spa Ancillaries" }
+        tags: { Seasonality: "Spring/Summer 2026", Campaign: "Aven_Direct_Booking_Conversion", Demographic: "High-Value Direct Bookers", Product: "Aven Direct Booking Engine" }
       },
-      aven_hotelier: {
-        demo: "Modern hospitality professional and tech-forward hotelier team",
-        act: "Standing warmly in a sunlit boutique hotel lobby with soaring ceilings and terracotta design accents, holding a sleek digital tablet with Aven SynXis interface, delivering warm personalized check-in service to welcoming guests.",
-        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Modern_Hotelier_2026", Demographic: "Hospitality Leaders & Hosts", Product: "Aven SynXis Commerce Platform" }
+      aven_roi: {
+        demo: "Hotel ownership group and VP of Commercial Operations (Age 35–55) in a panoramic boardroom",
+        act: "Presenting annual portfolio commercial performance and profit margin expansion driven by Aven Hospitality's unified commerce platform, large architectural digital display showing double-digit direct revenue growth metrics and automated channel yield, elegant boardroom with warm ambient lighting overlooking skyline at dusk, inspiring toast to scalable hospitality growth.",
+        colors: ["#ED6E48", "#2D2C2C", "#D4AF37", "#4A4A4A", "#FFFFFF"],
+        tags: { Seasonality: "Year-Round", Campaign: "Aven_Enterprise_ROI_Growth", Demographic: "Hotel Owners & Portfolio VPs", Product: "Aven Enterprise Commerce Suite" }
       }
     };
 
@@ -1806,8 +1840,8 @@
     // Demographic Persona & Target Audience Presets State & Handlers
     // -------------------------------------------------------------------------
     let personasList = [];
-    let defaultPersonaId = "strategic-stabilizer";
-    let selectedPersonaId = "strategic-stabilizer";
+    let defaultPersonaId = "aven-revenue-intelligence";
+    let selectedPersonaId = "aven-revenue-intelligence";
     let currentPresetTags = { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" };
     let currentPresetColors = ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"];
 
@@ -1817,7 +1851,7 @@
         if (res.ok) {
           const data = await res.json();
           personasList = data.personas || [];
-          defaultPersonaId = data.default_persona_id || "strategic-stabilizer";
+          defaultPersonaId = data.default_persona_id || "aven-revenue-intelligence";
 
           if (initialLoad || !personasList.some(p => p.id === selectedPersonaId)) {
             selectedPersonaId = defaultPersonaId;
@@ -2155,7 +2189,7 @@
 
         const data = await res.json();
         personasList = data.personas || [];
-        defaultPersonaId = data.default_persona_id || "strategic-stabilizer";
+        defaultPersonaId = data.default_persona_id || "aven-revenue-intelligence";
         selectedPersonaId = defaultPersonaId;
 
         applyPersonaById(defaultPersonaId, false);
@@ -2194,8 +2228,8 @@
     // Photographic Style & Camera Engine Recipes State & Handlers
     // -------------------------------------------------------------------------
     let recipesList = [];
-    let defaultRecipeId = "sq-standard-candid";
-    let selectedRecipeId = "sq-standard-candid";
+    let defaultRecipeId = "aven-architectural-daylight";
+    let selectedRecipeId = "aven-architectural-daylight";
     let currentLightingStyle = "golden_hour";
     let currentColorRendition = "color";
 
@@ -2214,7 +2248,7 @@
         if (res.ok) {
           const data = await res.json();
           recipesList = data.recipes || [];
-          defaultRecipeId = data.default_recipe_id || "sq-standard-candid";
+          defaultRecipeId = data.default_recipe_id || "aven-architectural-daylight";
 
           if (initialLoad || !recipesList.some(r => r.id === selectedRecipeId)) {
             selectedRecipeId = defaultRecipeId;
@@ -2643,7 +2677,7 @@
 
         const data = await res.json();
         recipesList = data.recipes || [];
-        defaultRecipeId = data.default_recipe_id || "sq-standard-candid";
+        defaultRecipeId = data.default_recipe_id || "aven-architectural-daylight";
         selectedRecipeId = defaultRecipeId;
 
         applyRecipeById(defaultRecipeId, false);
@@ -3005,8 +3039,8 @@
     // Brand Guidelines & Color Palette Presets State & Handlers (Section 4)
     // -------------------------------------------------------------------------
     let palettesList = [];
-    let defaultPaletteId = "sq-core-primary";
-    let selectedPaletteId = "sq-core-primary";
+    let defaultPaletteId = "aven-signature-terracotta";
+    let selectedPaletteId = "aven-signature-terracotta";
     let parsedBrandGuideData = null;
 
     async function fetchPalettes(initialLoad = false) {
@@ -3015,7 +3049,7 @@
         if (res.ok) {
           const data = await res.json();
           palettesList = data.palettes || [];
-          defaultPaletteId = data.default_palette_id || "sq-core-primary";
+          defaultPaletteId = data.default_palette_id || "aven-signature-terracotta";
 
           if (initialLoad || !palettesList.some(p => p.id === selectedPaletteId)) {
             selectedPaletteId = defaultPaletteId;
@@ -3393,7 +3427,7 @@
 
         const data = await res.json();
         palettesList = data.palettes || [];
-        defaultPaletteId = data.default_palette_id || "sq-core-primary";
+        defaultPaletteId = data.default_palette_id || "aven-signature-terracotta";
         selectedPaletteId = defaultPaletteId;
 
         applyPaletteById(defaultPaletteId, false);
