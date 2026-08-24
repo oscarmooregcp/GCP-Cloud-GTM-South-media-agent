@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="100%" height="100%" fill="none">
+  <!-- Accent wing above A in Aven Terracotta -->
+  <path d="M 50 20 L 78 6 L 68 25 Z" fill="#ED6E48" />
+  
+  <!-- Stylized ÀVEN Letterforms -->
+  <!-- A -->
+  <path d="M 32 82 L 58 28 L 84 82 L 69 82 L 63 69 L 53 69 L 47 82 Z M 55 58 L 61 58 L 58 43 Z" fill="currentColor" />
+  <!-- V -->
+  <path d="M 88 28 L 102 28 L 118 70 L 134 28 L 148 28 L 126 82 L 110 82 Z" fill="currentColor" />
+  <!-- E -->
+  <path d="M 156 28 L 194 28 L 194 40 L 170 40 L 170 49 L 190 49 L 190 61 L 170 61 L 170 70 L 195 70 L 195 82 L 156 82 Z" fill="currentColor" />
+  <!-- N -->
+  <path d="M 203 28 L 217 28 L 243 65 L 243 28 L 257 28 L 257 82 L 243 82 L 217 45 L 217 82 L 203 82 Z" fill="currentColor" />
+
+  <!-- HOSPITALITY Subtitle -->
+  <text x="32" y="108" font-family="'Funnel Sans', 'Montserrat', 'Helvetica Neue', sans-serif" font-size="14.5" font-weight="700" letter-spacing="9.5" fill="currentColor">HOSPITALITY</text>
+</svg>

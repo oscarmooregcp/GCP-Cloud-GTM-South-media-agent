@@ -1,13 +1,13 @@
-# Google Cloud Media Studio | Enterprise Creative Agent
+# Aven Hospitality Media Studio | Enterprise Creative Agent
 
-[![Google GenAI](https://img.shields.io/badge/Google%20GenAI-Gemini%203.6%20%26%20Flash%20Image-1A73E8.svg)](https://cloud.google.com/vertex-ai)
-[![Framework](https://img.shields.io/badge/Framework-Google%20ADK%20%2F%20FastAPI-00A389.svg)](https://fastapi.tiangolo.com)
-[![Deployment](https://img.shields.io/badge/Runtime-GCP%20Cloud%20Run%20%26%20Vertex%20AI-174EA6.svg)](https://cloud.google.com/run)
-[![Edition](https://img.shields.io/badge/Edition-Enterprise%20White--Label-FBBC04.svg)](https://cloud.google.com/)
+[![Google GenAI](https://img.shields.io/badge/Google%20GenAI-Gemini%203.6%20%26%20Flash%20Image-ED6E48.svg)](https://cloud.google.com/vertex-ai)
+[![Framework](https://img.shields.io/badge/Framework-Google%20ADK%20%2F%20FastAPI-2D2C2C.svg)](https://fastapi.tiangolo.com)
+[![Deployment](https://img.shields.io/badge/Runtime-GCP%20Cloud%20Run%20%26%20Vertex%20AI-ED6E48.svg)](https://cloud.google.com/run)
+[![Edition](https://img.shields.io/badge/Edition-Aven%20Hospitality%20Commerce-2D2C2C.svg)](https://avenhospitality.com)
 
-An enterprise-grade **Marketing Media Analyst Workstation** and autonomous AI Agent built with the **Google Agent Development Kit (ADK)**, **Gemini 3.6 Flash**, and **Google Cloud Run**.
+An enterprise-grade **Marketing Media Analyst Workstation** and autonomous AI Agent tailored for **Aven Hospitality** — the AI-enabled commerce platform for the modern hotelier.
 
-The studio empowers creative, marketing, and brand teams across any industry (Financial Services, Travel & Hospitality, Retail, Healthcare, Tech) to synthesize, quality check, remediate, and package multi-channel brand-compliant visual marketing assets across MMS, Paid Social, Email (<200KB auto-compressed), and Master Print (300 DPI).
+The studio empowers luxury hotels, boutique resorts, and property operators to synthesize, quality check, remediate, and package multi-channel brand-compliant visual marketing assets across guest experience merchandising, luxury suite upgrades, fine dining, cabana wellness, and excursion retailing.
 
 ---
 

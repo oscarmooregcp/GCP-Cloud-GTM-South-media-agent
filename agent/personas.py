@@ -13,68 +13,83 @@ PERSONAS_STORAGE_PATH = os.getenv(
 
 SYSTEM_PERSONAS: List[Dict[str, Any]] = [
     {
-        "id": "urban-innovator",
-        "name": "Urban Professional Innovator (Age 28–38)",
-        "description": "Tech/creative professionals collaborating in a sunlit modern architectural studio with vibrant workspace aesthetics",
+        "id": "aven-penthouse-retreat",
+        "name": "Aven Penthouse Suite Sanctuary (Age 32–50)",
+        "description": "High-value luxury guests enjoying an upgraded penthouse terrace overlooking panoramic coastal views, sipping champagne at golden hour.",
         "is_system": True,
-        "demographic": "Diverse creative professionals in late 20s and 30s collaborating enthusiastically",
-        "activity": "Brainstorming and reviewing digital creative assets in an open-concept sunlit architectural studio, floor-to-ceiling loft windows with warm natural morning illumination, stylish smart-casual attire, authentic smiling teamwork, and modern minimalist design aesthetics in soft background bokeh.",
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "tags": {
-            "Seasonality": "Spring 2026",
-            "Campaign": "Innovation_Q2_Growth",
-            "Demographic": "Young Professionals 28-38",
-            "Product": "Digital Cloud Solutions"
-        }
-    },
-    {
-        "id": "family-milestones",
-        "name": "Family Milestone Planner (Age 32–45)",
-        "description": "Energetic family celebrating a happy weekend morning around a bright sunny kitchen island",
-        "is_system": True,
-        "demographic": "Multicultural couple in 30s with two energetic young children",
-        "activity": "Preparing breakfast and laughing together around a bright modern kitchen island, warm morning sunlight streaming across organic wood surfaces, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        "hex_colors": ["#00A389", "#1A73E8", "#FBBC04", "#34A853", "#E8F0FE"],
-        "tags": {
-            "Seasonality": "Summer 2026",
-            "Campaign": "MomentsThatMatter_2026",
-            "Demographic": "Young Families 30s",
-            "Product": "Lifestyle & Family Services"
-        }
-    },
-    {
-        "id": "wellness-explorer",
-        "name": "Active Lifestyle & Wellness (Age 45–60)",
-        "description": "Mature couple hiking a scenic coastal trail at golden hour with joyful authentic expressions",
-        "is_system": True,
-        "demographic": "Active mature couple in 50s enjoying outdoor wellness",
-        "activity": "Walking along a scenic coastal trail during golden hour, holding hands candidly, natural smiles, soft warm sunlight illuminating ocean waves with 50mm shallow depth-of-field and atmospheric breeze in hair.",
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
+        "demographic": "Sophisticated couple in their 30s/40s enjoying a high-tier penthouse suite upgrade",
+        "activity": "Relaxing on a private teak terrace overlooking panoramic ocean horizon at golden hour, holding crystal champagne flutes, wearing elegant linen resort attire, warm natural sunlight reflecting across infinity pool and limestone architecture, genuine intimate smiles.",
+        "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
         "tags": {
             "Seasonality": "Year-Round",
-            "Campaign": "Vitality_Wellness_2026",
-            "Demographic": "Active Adults 45-60",
-            "Product": "Health & Vitality Program"
+            "Campaign": "Aven_Penthouse_Retreat_2026",
+            "Demographic": "High-Net-Worth Travelers",
+            "Product": "Luxury Suite Upgrades"
         }
     },
     {
-        "id": "creative-entrepreneur",
-        "name": "Dynamic Creative Entrepreneur (Age 30–50)",
-        "description": "Artisan business owner in a warm boutique studio workshop crafting products with focused pride",
+        "id": "aven-curated-gastronomy",
+        "name": "Bespoke Culinary & Sommelier Tasting (Age 35–55)",
+        "description": "Couple experiencing an exclusive farm-to-table tasting menu paired with vintage cellar selections in an architectural private dining room.",
         "is_system": True,
-        "demographic": "Independent artisan entrepreneur in late 30s in boutique workshop",
-        "activity": "Refining artisanal crafted products in a warm workshop with rich wood and brick textures, directional window light creating soft specular reflections on work surfaces, natural proud smile, authentic candid artisan focus.",
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
+        "demographic": "Discerning luxury travelers enjoying exclusive dining experiences",
+        "activity": "Seated at an intimate architectural private dining table, master sommelier presenting rare vintage wine pairing, artisan plated gastronomy with edible botanicals, warm candlelit illumination, rich dark charcoal textures, radiant shared laughter.",
+        "hex_colors": ["#6B1D2F", "#A85D3B", "#2D2C2C", "#D4AF37", "#F5F1E8"],
         "tags": {
-            "Seasonality": "Autumn 2026",
-            "Campaign": "Craft_Enterprise_2026",
-            "Demographic": "Small Business Founders",
-            "Product": "Commercial Services"
+            "Seasonality": "Autumn/Winter 2026",
+            "Campaign": "Aven_Culinary_Retailing",
+            "Demographic": "Gastronomy Aficionados",
+            "Product": "Ancillary Dining Experiences"
+        }
+    },
+    {
+        "id": "aven-wellness-cabana",
+        "name": "Private Cabana & Holistic Spa Sanctuary (Age 28–48)",
+        "description": "Guests unwinding in an exclusive poolside private cabana with plush linen loungers, tropical botanicals, and bespoke spa amenities.",
+        "is_system": True,
+        "demographic": "Wellness-focused luxury resort travelers in late 20s to 40s",
+        "activity": "Lounging comfortably inside an open-air private wooden cabana with flowing linen curtains, enjoying artisanal botanical wellness refreshments, soft dappled morning sunlight filtering through palm leaves, serene expressions.",
+        "hex_colors": ["#ED6E48", "#1D3557", "#5C6B52", "#F5F1E8", "#FFFFFF"],
+        "tags": {
+            "Seasonality": "Spring/Summer 2026",
+            "Campaign": "Aven_Wellness_Oasis",
+            "Demographic": "Couples & Spa Enthusiasts",
+            "Product": "Cabana & Spa Ancillaries"
+        }
+    },
+    {
+        "id": "aven-modern-hotelier",
+        "name": "Tech-Forward Hotelier & Experience Host (Age 30–45)",
+        "description": "Hospitality leader or guest experience ambassador greeting arriving guests with a sleek digital tablet in an airy, sunlit architectural lobby.",
+        "is_system": True,
+        "demographic": "Modern hospitality professional and tech-forward hotelier team",
+        "activity": "Standing warmly in a sunlit boutique hotel lobby with soaring ceilings and terracotta design accents, holding a sleek digital tablet with Aven SynXis interface, delivering warm personalized check-in service to welcoming guests.",
+        "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
+        "tags": {
+            "Seasonality": "Year-Round",
+            "Campaign": "Aven_Modern_Hotelier_2026",
+            "Demographic": "Hospitality Leaders & Hosts",
+            "Product": "Aven SynXis Commerce Platform"
+        }
+    },
+    {
+        "id": "aven-yacht-excursion",
+        "name": "VIP Private Yacht & Coastal Excursion (Age 30–55)",
+        "description": "Guests embarking on an exclusive coastal yacht charter arranged through the property concierge for an unforgettable sunset cruise.",
+        "is_system": True,
+        "demographic": "Adventure-seeking luxury guests and couples",
+        "activity": "Standing on the teak deck of a luxury catamaran cruising along scenic coastal cliffs at sunset, holding chilled beverages with sea breeze in hair, golden hour reflections sparkling across the water, candid joyful conversation.",
+        "hex_colors": ["#1D3557", "#ED6E48", "#E5DAC9", "#2D2C2C", "#FFFFFF"],
+        "tags": {
+            "Seasonality": "Summer/Fall 2026",
+            "Campaign": "Aven_Curated_Excursions",
+            "Demographic": "Experiential Luxury Travelers",
+            "Product": "Bespoke Excursion Retailing"
         }
     }
 ]
 
-DEFAULT_PERSONA_ID = "urban-innovator"
+DEFAULT_PERSONA_ID = "aven-penthouse-retreat"
 
 
 class PersonaManager:

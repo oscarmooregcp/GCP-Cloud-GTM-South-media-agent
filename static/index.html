@@ -3,38 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Google Cloud Media Studio | Enterprise Generative Creative Agent</title>
+  <title>Aven Hospitality Media Studio | Enterprise Generative Creative Agent</title>
   <!-- Google Fonts: Montserrat (Primary) & Poppins (Secondary) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Montserrat', 'Poppins', 'sans-serif'],
-            primary: ['Montserrat', 'sans-serif'],
+            sans: ['"Funnel Sans"', 'Montserrat', 'Poppins', 'sans-serif'],
+            primary: ['"Funnel Sans"', 'Montserrat', 'sans-serif'],
             secondary: ['Poppins', 'sans-serif'],
           },
           colors: {
             sq: {
-              orange: '#1A73E8',         /* Google Cloud Blue */
-              'orange-hover': '#1557B0',
-              'orange-light': '#E8F0FE',
-              cyan: '#00A389',           /* Mint / Teal Accent */
-              'cyan-dark': '#007A67',
-              'cyan-deep': '#005245',
-              'cyan-light': '#E6F8F5',
-              'cyan-bg': '#F0FBFA',
-              teal: '#174EA6',           /* Deep Google Blue */
-              'teal-deep': '#0D3C61',
-              charcoal: '#202124',       /* Google Charcoal */
-              slate: '#5F6368',          /* Google Secondary Slate */
-              bg: '#F8FAFD',
-              border: '#E0E3E7',
-              yellow: '#FBBC04',
+              orange: '#ED6E48',         /* Google Cloud Blue */
+              'orange-hover': '#D45731',
+              'orange-light': '#FDEEE9',
+              cyan: '#2D2C2C',           /* Mint / Teal Accent */
+              'cyan-dark': '#ED6E48',
+              'cyan-deep': '#1E1D1D',
+              'cyan-light': '#F5F1E8',
+              'cyan-bg': '#FAF7F2',
+              teal: '#2D2C2C',           /* Deep Google Blue */
+              'teal-deep': '#1E1D1D',
+              charcoal: '#2D2C2C',       /* Google Charcoal */
+              slate: '#6E6D6D',          /* Google Secondary Slate */
+              bg: '#F5F1E8',
+              border: '#E5DAC9',
+              yellow: '#ED6E48',
             }
           },
           keyframes: {
@@ -77,21 +77,19 @@
       
       <!-- Brand & Studio Title -->
       <div class="flex items-center gap-3.5">
-        <a href="/" class="flex items-center">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white shadow-md font-bold text-sm">
-            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-            </svg>
+        <a href="/" class="flex items-center group">
+          <div class="bg-white px-2.5 py-1 rounded-xl border border-stone-200 shadow-sm hover:border-sq-orange transition">
+            <img src="/static/aven_logo.svg" alt="Aven Hospitality Logo" class="h-8 sm:h-9 w-auto object-contain">
           </div>
         </a>
         <div class="h-6 w-[2px] bg-slate-200 hidden sm:block"></div>
         <div>
           <div class="flex items-center gap-2">
-            <h1 class="font-extrabold text-base tracking-tight text-sq-charcoal">Google Cloud Media Studio</h1>
+            <h1 class="font-extrabold text-base tracking-tight text-sq-charcoal">Media Studio Workstation</h1>
             <span class="text-[10px] font-bold font-mono bg-blue-100 text-blue-800 px-1.5 py-0.5 rounded">v0.8.0</span>
           </div>
           <p class="text-[11px] text-sq-slate font-secondary hidden sm:block">
-            Enterprise Generative Creative Agent • Multi-Channel Marketing Engine
+            Aven Hospitality • The AI-Enabled Commerce Platform for the Modern Hotelier
           </p>
         </div>
       </div>
@@ -1453,35 +1451,35 @@
     ];
 
     const presets = {
-      stabilizer: {
-        demo: "Asian couple in their 50s with adult children",
-        act: "Raking autumn leaves together in suburban front yard, warm golden-hour sunlight casting soft shadows, wearing cozy knit wool sweaters in subtle navy and beige, smiling authentically at each other with joyful expressions, shallow depth-of-field with suburban porch in soft background bokeh.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" }
+      aven_penthouse: {
+        demo: "Sophisticated affluent couple in their 30s/40s enjoying a high-tier penthouse suite upgrade",
+        act: "Relaxing on a private teak terrace overlooking panoramic ocean horizon at golden hour, holding crystal champagne flutes, wearing elegant linen resort attire, warm natural sunlight reflecting across infinity pool and limestone architecture, genuine intimate smiles.",
+        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        tags: { Seasonality: "Year-Round", Campaign: "Aven_Penthouse_Retreat_2026", Demographic: "High-Net-Worth Travelers", Product: "Luxury Suite Upgrades" }
       },
       ref_photo: {
         demo: "Derived directly from reference photo subjects and appearance",
         act: "Replicate and harmonize the candid scene, lighting, setting, wardrobe, and emotional mood from the uploaded reference photo.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"],
-        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_TermLife", Demographic: "Matched Reference", Product: "Term Life Insurance" }
+        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_Aven", Demographic: "Matched Reference", Product: "Aven Hospitality Experience" }
       },
-      provider: {
-        demo: "Hispanic young couple in 30s with two energetic young kids",
-        act: "Playing playfully on living room rug with two young children, warm morning sunlight streaming through window, genuine laughing smiles, relaxed comfortable casual wardrobe with subtle brand accents.",
-        colors: ["#07AEC7", "#F47B20", "#FFC019", "#00353E", "#E6F8FB"],
-        tags: { Seasonality: "Summer 2026", Campaign: "FamilyFirst_TermLife", Demographic: "Young Families 30s", Product: "Term Life Insurance" }
+      aven_gastronomy: {
+        demo: "Discerning luxury travelers enjoying exclusive dining experiences",
+        act: "Seated at an intimate architectural private dining table, master sommelier presenting rare vintage wine pairing, artisan plated gastronomy with edible botanicals, warm candlelit illumination, rich dark charcoal textures, radiant shared laughter.",
+        colors: ["#6B1D2F", "#A85D3B", "#2D2C2C", "#D4AF37", "#F5F1E8"],
+        tags: { Seasonality: "Autumn/Winter 2026", Campaign: "Aven_Culinary_Retailing", Demographic: "Gastronomy Aficionados", Product: "Ancillary Dining Experiences" }
       },
-      skeptic: {
-        demo: "Caucasian couple in 40s cooking dinner together",
-        act: "Preparing fresh organic vegetables in warm modern kitchen, joyful authentic connection, natural kitchen island lighting with subtle specular glints in eyes, cozy relaxed home atmosphere.",
-        colors: ["#DE6710", "#00353E", "#FFC019", "#07AEC7", "#231F20"],
-        tags: { Seasonality: "Year-Round", Campaign: "ClearGuidance_2026", Demographic: "40s Couples", Product: "Term Life Insurance" }
+      aven_cabana: {
+        demo: "Wellness-focused luxury resort travelers in late 20s to 40s",
+        act: "Lounging comfortably inside an open-air private wooden cabana with flowing linen curtains, enjoying artisanal botanical wellness refreshments, soft dappled morning sunlight filtering through palm leaves, serene expressions.",
+        colors: ["#ED6E48", "#1D3557", "#5C6B52", "#F5F1E8", "#FFFFFF"],
+        tags: { Seasonality: "Spring/Summer 2026", Campaign: "Aven_Wellness_Oasis", Demographic: "Couples & Spa Enthusiasts", Product: "Cabana & Spa Ancillaries" }
       },
-      consolidator: {
-        demo: "African American mature couple in late 50s",
-        act: "Walking their golden retriever in suburban park at sunset during golden hour, holding hands candidly, natural smiles, soft golden light filtering through trees with 50mm shallow focus.",
-        colors: ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#DE6710"],
-        tags: { Seasonality: "Autumn 2026", Campaign: "RetirementReady_TermLife", Demographic: "Late 50s Mature", Product: "Term Life Insurance" }
+      aven_hotelier: {
+        demo: "Modern hospitality professional and tech-forward hotelier team",
+        act: "Standing warmly in a sunlit boutique hotel lobby with soaring ceilings and terracotta design accents, holding a sleek digital tablet with Aven SynXis interface, delivering warm personalized check-in service to welcoming guests.",
+        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
+        tags: { Seasonality: "Year-Round", Campaign: "Aven_Modern_Hotelier_2026", Demographic: "Hospitality Leaders & Hosts", Product: "Aven SynXis Commerce Platform" }
       }
     };
 
@@ -3375,25 +3373,30 @@
     }
 
     function pasteSampleBrandGuide() {
-      const sample = `# Google Cloud Enterprise Brand Visual Guidelines (2026 Edition)
+      const sample = `# Aven Hospitality Brand Visual Guidelines (2026 Edition)
+Tagline: "The AI-enabled commerce platform for the modern hotelier."
+
+## Brand Values & Aesthetic
+- Values: Continuous Innovation, Intelligence, Global Connectivity
+- Aesthetic: Angular Tech-Minimalism, Warm-Spectrum Intelligence, Elevated Hospitality Craft, Precision-Driven Luxury, Geometric Dynamism
 
 ## Color Architecture
 Primary Brand Palette:
-- Google Cloud Blue: #1A73E8 (Primary Strategic Anchor, 60% presence in clean daylight)
-- Mint Teal: #00A389 (Innovation & Enterprise Growth Accent, 30% structural contrast)
-- Amber Gold: #FBBC04 (Warmth & Optimism Highlight, 10% focal pop)
-- Coral Accent: #EA4335 (Interactive CTA & Conversion Highlight)
-- Brand Charcoal: #202124 (High-Contrast Typography & Framing Accent)
+- Aven Terracotta: #ED6E48 (Signature Warm Accent & Focal Highlight, 20% presence)
+- Dark Anthracite / Charcoal: #2D2C2C (Architectural Baseline & High-Contrast Typography, 40%)
+- Warm Alabaster: #F5F1E8 (Light Ambient Background & Linen Daylight, 40%)
+- Warm Sand / Linen: #E5DAC9 (Natural Organic Textures)
+- Pure White: #FFFFFF (Crisp Specular Highlights)
 
 ## Lighting & Mood Principles
-- Candid natural daylight and modern open-concept architectural studio lighting.
-- Warm specular catchlights in eyes, authentic true-to-life skin textures.
-- Avoid cold artificial blue overcast tones or synthetic over-smoothing.
+- Warm architectural daylight, floor-to-ceiling glass lobby atriums, and sunset golden-hour reflections.
+- Warm specular catchlights in eyes, authentic true-to-life skin textures and relaxed hospitality smiles.
+- Avoid cold artificial overcast tones or synthetic over-smoothing.
 - Maintain minimum 4.5:1 WCAG AA contrast against text overlays.`;
 
       const textInput = document.getElementById("brandGuideTextInput");
       if (textInput) textInput.value = sample;
-      parseLiveGuidelineText(sample, "Google_Cloud_Brand_Guidelines_2026.md");
+      parseLiveGuidelineText(sample, "Aven_Hospitality_Brand_Guidelines_2026.md");
     }
 
     async function parseLiveGuidelineText(overrideText, overrideFilename) {

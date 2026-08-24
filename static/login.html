@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Google Cloud Media Studio | Enterprise Authentication</title>
-  <!-- Google Fonts: Montserrat & Poppins -->
+  <title>Aven Hospitality Media Studio | Enterprise Authentication</title>
+  <!-- Google Fonts: Funnel Sans & Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Identity Services (GIS) Official Client Library -->
   <script src="https://accounts.google.com/gsi/client" async defer></script>
@@ -16,24 +16,24 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Montserrat', 'Poppins', 'sans-serif'],
-            primary: ['Montserrat', 'sans-serif'],
-            secondary: ['Poppins', 'sans-serif'],
+            sans: ['"Funnel Sans"', 'Montserrat', 'Poppins', 'sans-serif'],
+            primary: ['"Funnel Sans"', 'Montserrat', 'sans-serif'],
+            secondary: ['Montserrat', 'Poppins', 'sans-serif'],
           },
           colors: {
             sq: {
-              orange: '#1A73E8',
-              'orange-hover': '#1557B0',
-              'orange-light': '#E8F0FE',
-              cyan: '#00A389',
-              'cyan-dark': '#007A67',
-              'cyan-deep': '#005245',
-              'cyan-light': '#E6F8F5',
-              'cyan-bg': '#F0FBFA',
-              teal: '#174EA6',
-              'teal-deep': '#0D3C61',
-              charcoal: '#202124',
-              slate: '#5F6368',
+              orange: '#ED6E48',         /* Aven Terracotta */
+              'orange-hover': '#D45731',
+              'orange-light': '#FDEEE9',
+              cyan: '#2D2C2C',           /* Dark Anthracite */
+              'cyan-dark': '#ED6E48',
+              'cyan-deep': '#1E1D1D',
+              'cyan-light': '#F5F1E8',   /* Warm Alabaster */
+              'cyan-bg': '#FAF7F2',
+              teal: '#2D2C2C',           /* Deep Anthracite */
+              'teal-deep': '#1E1D1D',
+              charcoal: '#2D2C2C',
+              slate: '#6E6D6D',
             }
           }
         }
@@ -42,49 +42,48 @@
   </script>
   <style>
     body {
-      font-family: 'Montserrat', sans-serif;
-      background-color: #F8FAFD;
-      background-image: radial-gradient(circle at 85% 15%, rgba(26, 115, 232, 0.12) 0%, transparent 45%),
-                        radial-gradient(circle at 15% 85%, rgba(0, 163, 137, 0.10) 0%, transparent 45%),
-                        radial-gradient(circle at 50% 50%, rgba(251, 188, 4, 0.04) 0%, transparent 50%);
+      font-family: 'Funnel Sans', Montserrat, sans-serif;
+      background-color: #F5F1E8;
+      background-image: radial-gradient(circle at 85% 15%, rgba(237, 110, 72, 0.12) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 85%, rgba(45, 44, 44, 0.08) 0%, transparent 45%),
+                        radial-gradient(circle at 50% 50%, rgba(237, 110, 72, 0.04) 0%, transparent 50%);
     }
   </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between text-sq-charcoal font-primary antialiased">
   
   <!-- Header Bar -->
-  <header class="bg-white/90 backdrop-blur-sm border-b-2 border-sq-orange py-3 px-6 shadow-sm">
+  <header class="bg-white/95 backdrop-blur-sm border-b-2 border-sq-orange py-3 px-6 shadow-sm">
     <div class="max-w-6xl mx-auto flex justify-between items-center">
       <div class="flex items-center gap-3">
-        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-600 to-teal-500 flex items-center justify-center text-white shadow-sm font-bold text-sm">
-          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-          </svg>
+        <div class="h-8 w-24 flex items-center justify-center text-sq-charcoal">
+          <img src="/static/aven_logo.svg" alt="Aven Hospitality Logo" class="h-7 w-auto object-contain" />
         </div>
         <div class="h-5 w-[2px] bg-slate-200"></div>
-        <span class="font-extrabold text-sm text-sq-charcoal">Google Cloud Media Studio</span>
+        <span class="font-extrabold text-sm text-sq-charcoal tracking-tight">Media Studio</span>
       </div>
-      <span class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200 font-secondary">
-        Google Cloud Enterprise Auth
+      <span class="text-xs font-semibold text-sq-orange bg-sq-orange-light px-3 py-1 rounded-full border border-orange-200 font-secondary">
+        SynXis AI Commerce
       </span>
     </div>
   </header>
 
   <!-- Main Login Card -->
   <main class="flex-grow flex items-center justify-center p-4 sm:p-6">
-    <div class="bg-white rounded-3xl shadow-xl border border-slate-200 p-8 sm:p-10 max-w-md w-full text-center space-y-6 relative overflow-hidden">
+    <div class="bg-white rounded-3xl shadow-xl border border-stone-200 p-8 sm:p-10 max-w-md w-full text-center space-y-6 relative overflow-hidden">
       
       <!-- Top Brand Color Stripe -->
-      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500"></div>
+      <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#ED6E48] via-[#2D2C2C] to-[#ED6E48]"></div>
 
       <!-- Studio Icon & Title -->
       <div class="space-y-3 pt-2">
-        <div class="inline-block p-3.5 rounded-2xl bg-blue-50 border border-blue-100 shadow-inner">
-          <svg class="w-10 h-10 text-blue-600 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-          </svg>
+        <div class="inline-block p-4 rounded-2xl bg-stone-50 border border-stone-200 shadow-sm">
+          <img src="/static/aven_logo.svg" alt="Aven Hospitality" class="h-12 w-auto mx-auto object-contain" />
         </div>
-        <h2 class="text-xl font-extrabold text-sq-charcoal tracking-tight">Enterprise Media Studio</h2>
+        <div>
+          <h2 class="text-xl font-extrabold text-sq-charcoal tracking-tight">Aven Hospitality Media Studio</h2>
+          <p class="text-xs font-semibold text-[#ED6E48] italic mt-1 font-secondary">The AI-enabled commerce platform for the modern hotelier.</p>
+        </div>
         <p class="text-xs text-sq-slate font-secondary leading-relaxed max-w-xs mx-auto">
           Sign in with your authorized <strong>Google Account</strong> to access the generative creative workbench.
         </p>
@@ -115,14 +114,14 @@
         </div>
 
         <!-- Google Cloud SSO Quick Login Trigger -->
-        <button onclick="loginWithGoogleCorp()" class="w-full bg-white hover:bg-slate-50 text-sq-charcoal border-2 border-slate-200 hover:border-sq-cyan font-bold py-3 px-4 rounded-full shadow-sm hover:shadow transition duration-200 flex items-center justify-center gap-3 font-secondary text-xs group">
-          <svg class="w-4 h-4 text-sq-cyan" viewBox="0 0 24 24">
+        <button onclick="loginWithGoogleCorp()" class="w-full bg-white hover:bg-stone-50 text-sq-charcoal border-2 border-stone-200 hover:border-sq-orange font-bold py-3 px-4 rounded-full shadow-sm hover:shadow transition duration-200 flex items-center justify-center gap-3 font-secondary text-xs group">
+          <svg class="w-4 h-4 text-sq-orange" viewBox="0 0 24 24">
             <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
             <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
             <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.98 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
             <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
           </svg>
-          <span class="group-hover:text-sq-cyan-dark">Sign In as <strong>admin@oscarmoore.altostrat.com</strong></span>
+          <span class="group-hover:text-sq-orange">Sign In as <strong>admin@oscarmoore.altostrat.com</strong></span>
         </button>
 
         <!-- Status / Error Banner -->
@@ -131,26 +130,26 @@
       </div>
 
       <!-- Security Notice -->
-      <div class="pt-4 border-t border-slate-100 text-[11px] text-sq-slate font-secondary space-y-1">
-        <div class="flex items-center justify-center gap-1.5 text-sq-cyan-dark font-semibold">
+      <div class="pt-4 border-t border-stone-100 text-[11px] text-sq-slate font-secondary space-y-1">
+        <div class="flex items-center justify-center gap-1.5 text-sq-orange font-semibold">
           <svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
           <span>Google Cloud IAM Protected</span>
         </div>
-        <p>Restricted to authorized SelectQuote & Google Cloud organization users.</p>
+        <p>Restricted to authorized Aven Hospitality & Google Cloud organization users.</p>
       </div>
 
     </div>
   </main>
 
   <!-- Footer -->
-  <footer class="bg-sq-teal text-slate-300 text-xs py-3 px-6 border-t-2 border-sq-cyan text-center font-secondary">
-    <p>© 2026 SelectQuote Insurance Services. Powered by Google Cloud Platform & Vertex AI.</p>
+  <footer class="bg-[#2D2C2C] text-stone-300 text-xs py-3 px-6 border-t-2 border-[#ED6E48] text-center font-secondary">
+    <p>© 2026 Aven Hospitality Inc. Powered by Google Cloud Platform & Vertex AI.</p>
   </footer>
 
   <script>
     async function handleGoogleCredentialResponse(response) {
       const banner = document.getElementById("authStatusBanner");
-      banner.className = "bg-sq-cyan-bg border border-sq-cyan text-sq-cyan-dark p-3 rounded-xl text-xs font-secondary block";
+      banner.className = "bg-stone-100 border border-[#ED6E48] text-sq-charcoal p-3 rounded-xl text-xs font-secondary block";
       banner.innerText = "Verifying Google credentials with backend...";
 
       try {
@@ -176,7 +175,7 @@
 
     async function loginWithGoogleCorp() {
       const banner = document.getElementById("authStatusBanner");
-      banner.className = "bg-sq-cyan-bg border border-sq-cyan text-sq-cyan-dark p-3 rounded-xl text-xs font-secondary block";
+      banner.className = "bg-stone-100 border border-[#ED6E48] text-sq-charcoal p-3 rounded-xl text-xs font-secondary block";
       banner.innerText = "Authenticating with active GCP session...";
 
       try {

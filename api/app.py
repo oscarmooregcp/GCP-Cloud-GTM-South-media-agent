@@ -15,7 +15,7 @@ from agent.recipes import recipe_manager
 from agent.personas import persona_manager
 from agent.palettes import palette_manager
 
-app = FastAPI(title="Google Cloud Media Studio Agent")
+app = FastAPI(title="Aven Hospitality Media Studio Agent")
 agent = CloudMediaStudioAgent()
 
 # ------------------------------------------------------------------------------

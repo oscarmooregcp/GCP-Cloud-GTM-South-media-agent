@@ -13,58 +13,58 @@ PALETTES_STORAGE_PATH = os.getenv(
 
 SYSTEM_PALETTES: List[Dict[str, Any]] = [
     {
-        "id": "gcp-modern-primary",
-        "name": "Google Cloud Modern Primary",
-        "description": "Enterprise Innovation: Google Cloud Blue (#1A73E8), Mint Teal (#00A389), Amber Gold (#FBBC04), Coral Accent (#EA4335), Deep Charcoal (#202124)",
+        "id": "aven-signature-terracotta",
+        "name": "Aven Signature Terracotta & Alabaster",
+        "description": "Flagship Brand: Aven Terracotta (#ED6E48), Dark Anthracite (#2D2C2C), Warm Alabaster (#F5F1E8), Warm Sand (#E5DAC9), Pure White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#1A73E8", "#00A389", "#FBBC04", "#EA4335", "#202124"],
-        "guideline_notes": "60% Google Cloud Blue (#1A73E8) primary anchor, 30% Mint Teal (#00A389) innovation accent, 10% Amber Gold (#FBBC04) focal highlight. Maintain >=4.5:1 WCAG AA contrast. Clean modern daylight with natural specular reflections.",
-        "guidelines_file_name": "Google_Cloud_Media_Brand_Guide.pdf",
+        "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        "guideline_notes": "Aven Hospitality flagship brand palette. 60% Dark Anthracite (#2D2C2C) and Warm Alabaster (#F5F1E8) architectural baseline, 30% Warm Sand (#E5DAC9) organic tone, 10% Aven Terracotta (#ED6E48) focal punch. Angular tech-minimalism meets warm-spectrum hospitality intelligence.",
+        "guidelines_file_name": "Aven_Hospitality_Brand_Standards.pdf",
         "reference_image": ""
     },
     {
-        "id": "earthy-warm-horizon",
-        "name": "Earthy Warm Horizon",
-        "description": "Organic Lifestyle: Terracotta (#E07A5F), Deep Indigo (#3D405B), Sage Green (#81B29A), Warm Sand (#F2CC8F), Charcoal (#2B2D42)",
+        "id": "aven-warm-intelligence",
+        "name": "Warm-Spectrum Intelligence",
+        "description": "Modern Hotelier: Terracotta (#ED6E48), Deep Espresso (#1E1D1D), Warm Linen (#FAF7F2), Slate Graphite (#4A4A4A), Soft Bone (#F5F1E8)",
         "is_system": True,
-        "hex_colors": ["#E07A5F", "#3D405B", "#81B29A", "#F2CC8F", "#2B2D42"],
-        "guideline_notes": "Natural warm lifestyle and hospitality palette. Golden-hour lighting with rich terracotta and cedar tones. Avoid cold artificial blue casts. Emphasis on warmth, hospitality, and authentic human connection.",
-        "guidelines_file_name": "Warm_Horizon_Brand_Standards.txt",
+        "hex_colors": ["#ED6E48", "#1E1D1D", "#FAF7F2", "#4A4A4A", "#F5F1E8"],
+        "guideline_notes": "Warm-spectrum intelligence for digital hotel operations, modern concierge tablets, and streamlined check-in interfaces. High tonal contrast with rich natural wood and soft linen backdrops.",
+        "guidelines_file_name": "Aven_Commerce_Intelligence.txt",
         "reference_image": ""
     },
     {
-        "id": "minimalist-tech-slate",
-        "name": "Minimalist Tech Slate",
-        "description": "Sleek SaaS & Enterprise: Deep Slate (#0F172A), Steel Navy (#334155), Sky Cyan (#38BDF8), Cool Gray (#94A3B8), Pure Ice (#F8FAFC)",
+        "id": "aven-resort-luxury",
+        "name": "Elevated Resort & Coastal Horizon",
+        "description": "Luxury Destination: Coastal Indigo (#1D3557), Terracotta Sunset (#ED6E48), Olive Bronze (#5C6B52), Sunlit Linen (#F5F1E8), Crisp White (#FFFFFF)",
         "is_system": True,
-        "hex_colors": ["#0F172A", "#334155", "#38BDF8", "#94A3B8", "#F8FAFC"],
-        "guideline_notes": "High-precision enterprise tech aesthetics. Directional soft window light with crisp architectural geometry and subtle blue accent pops.",
-        "guidelines_file_name": "Enterprise_SaaS_Guidelines.txt",
+        "hex_colors": ["#1D3557", "#ED6E48", "#5C6B52", "#F5F1E8", "#FFFFFF"],
+        "guideline_notes": "High-end resort vacation experiences, oceanfront private cabanas, and sunset yacht excursions. Golden-hour directional lighting with lush coastal botanicals and deep ocean tones.",
+        "guidelines_file_name": "Aven_Resort_Retailing_Guide.pdf",
         "reference_image": ""
     },
     {
-        "id": "vibrant-sunset-coral",
-        "name": "Vibrant Sunset Coral",
-        "description": "High-Energy Consumer: Sunset Coral (#FF6B6B), Caribbean Aqua (#4ECDC4), Sunbeam Yellow (#FFE66D), Dark Graphite (#292F36), Mint White (#F7FFF7)",
+        "id": "aven-gastronomy-cellar",
+        "name": "Sommelier & Culinary Twilight",
+        "description": "Fine Dining & Wine: Vintage Burgundy (#6B1D2F), Warm Cognac (#A85D3B), Dark Anthracite (#2D2C2C), Champagne Gold (#D4AF37), Alabaster (#F5F1E8)",
         "is_system": True,
-        "hex_colors": ["#FF6B6B", "#4ECDC4", "#FFE66D", "#292F36", "#F7FFF7"],
-        "guideline_notes": "High-vibrancy consumer retail and travel experiences. High-key outdoor illumination with punchy color pops and cheerful natural smiles.",
-        "guidelines_file_name": "Consumer_Vibrancy_Playbook.txt",
+        "hex_colors": ["#6B1D2F", "#A85D3B", "#2D2C2C", "#D4AF37", "#F5F1E8"],
+        "guideline_notes": "Bespoke culinary tastings, sommelier wine pairings, and atmospheric private dining rooms. Warm tungsten candlelight, crystal specular reflections, and artisanal plated gastronomy.",
+        "guidelines_file_name": "Aven_Gastronomy_Standards.txt",
         "reference_image": ""
     },
     {
-        "id": "clean-scandinavian-calm",
-        "name": "Clean Scandinavian Calm",
-        "description": "Serene Luxury: Slate Blue (#4A6B82), Nordic Sage (#8EAF9D), Warm Beige (#D7C49E), Soft Cream (#EAE7DC), Deep Espresso (#2E3033)",
+        "id": "aven-angular-minimalism",
+        "name": "Precision-Driven Minimalist Slate",
+        "description": "Sleek Tech & Architecture: Dark Charcoal (#2D2C2C), Steel Slate (#475569), Silver Mist (#94A3B8), Warm Alabaster (#F5F1E8), Terracotta (#ED6E48)",
         "is_system": True,
-        "hex_colors": ["#4A6B82", "#8EAF9D", "#D7C49E", "#EAE7DC", "#2E3033"],
-        "guideline_notes": "Understated premium aesthetic for wellness, luxury hospitality, and architectural design. Soft diffused ambient lighting with natural organic textures.",
-        "guidelines_file_name": "Scandinavian_Calm_Editorial.txt",
+        "hex_colors": ["#2D2C2C", "#475569", "#94A3B8", "#F5F1E8", "#ED6E48"],
+        "guideline_notes": "Architectural precision and modern hospitality tech. Clean lines, floor-to-ceiling glass, geometric dynamism, and sophisticated natural lighting.",
+        "guidelines_file_name": "Aven_Tech_Architecture.txt",
         "reference_image": ""
     }
 ]
 
-DEFAULT_PALETTE_ID = "gcp-modern-primary"
+DEFAULT_PALETTE_ID = "aven-signature-terracotta"
 
 
 class PaletteManager:

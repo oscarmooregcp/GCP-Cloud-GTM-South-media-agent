@@ -7,7 +7,7 @@ set -euo pipefail
 # Configuration Defaults
 PROJECT_ID="${GCP_PROJECT_ID:-olbm-demo}"
 REGION="${GCP_REGION:-us-central1}"
-SERVICE_NAME="${SERVICE_NAME:-cloud-media-studio}"
+SERVICE_NAME="${SERVICE_NAME:-aven-media-studio}"
 STAGING_BUCKET="${GCS_STAGING_BUCKET:-gs://olbm-demo-media-studio-staging}"
 GEMINI_API_KEY="${GEMINI_API_KEY:-}"
 
@@ -16,7 +16,7 @@ if [ -z "${GEMINI_API_KEY}" ] && [ -f .env ]; then
 fi
 
 echo "================================================================="
-echo " Deploying Google Cloud Media Studio to Cloud Run"
+echo " Deploying Aven Hospitality Media Studio to Cloud Run"
 echo "================================================================="
 echo " Project ID:      ${PROJECT_ID}"
 echo " Region:          ${REGION}"
