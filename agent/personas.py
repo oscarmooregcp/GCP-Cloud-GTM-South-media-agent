@@ -13,98 +13,68 @@ PERSONAS_STORAGE_PATH = os.getenv(
 
 SYSTEM_PERSONAS: List[Dict[str, Any]] = [
     {
-        "id": "aven-modern-hotelier-host",
-        "name": "Tech-Forward Hotelier & Smart Check-In Host (Guest Experience)",
-        "description": "Modern hotelier and front-desk team greeting arriving guests in a sunlit architectural lobby with soaring ceilings, holding a sleek digital tablet displaying Aven SynXis to personalize room selection and check-in.",
+        "id": "aven-property-room-portfolios",
+        "name": "Property & Room Portfolios (PMTG & Travel Feeds)",
+        "description": "Generate highly accurate, standardized property visuals to match dynamic search intent across Performance Max for Travel Goals (PMTG) and Search Ads.",
         "is_system": True,
-        "demographic": "Modern hospitality professional (Age 28–40) and guest experience team in contemporary luxury hotel lobby",
-        "activity": "Standing warmly in a sunlit boutique hotel lobby with soaring limestone walls and terracotta architectural accents, holding a sleek digital tablet running the Aven SynXis commerce interface, delivering frictionless personalized check-in and curated room orientation to delighted arriving guests, genuine warm smiles.",
+        "demographic": "High-intent travelers searching across Performance Max for Travel Goals (PMTG) & Travel Feeds",
+        "activity": "A professional architectural photograph of a luxury hotel suite with private balcony in a premier destination. Bright natural morning light, clean lines, symmetrical composition, realistic textures, high-end interior design, 8k resolution, photorealistic.",
         "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
         "tags": {
-            "Seasonality": "Year-Round",
-            "Campaign": "Aven_Modern_Hotelier_2026",
-            "Demographic": "Hospitality Leaders & Hosts",
-            "Product": "Aven SynXis Commerce Platform"
+            "Category": "Property & Room Portfolios",
+            "Target_Channels": "PMTG, Travel Feeds in Search Ads",
+            "Strategic_Goal": "Standardized property visuals matching dynamic search intent",
+            "Campaign": "PMTG_Travel_Feeds_2026"
         }
     },
     {
-        "id": "aven-revenue-director-pricing",
-        "name": "Director of Revenue & AI Dynamic Pricing (Commercial Strategy)",
-        "description": "Director of Revenue in an executive hotel management suite analyzing real-time Aven SynXis dynamic pricing curves, room rate elasticity models, and live booking velocity across global channels on an ultra-wide display.",
+        "id": "aven-lifestyle-experiential",
+        "name": "Lifestyle & Experiential Imagery (Demand Gen & Social)",
+        "description": "Capture high-funnel interest across Demand Gen Campaigns (YouTube, Discover, Gmail) and Social Media Ads by depicting authentic, premium guest experiences.",
         "is_system": True,
-        "demographic": "Director of Revenue (Age 32–48) in a modern luxury resort management suite",
-        "activity": "Reviewing real-time AI revenue optimization models, dynamic rate elasticity curves, and multi-channel booking pace on an ultra-wide curved workstation display in an executive glass-walled resort office, warm morning natural light streaming across walnut desk, pointing to automated RevPAR growth charts with a confident smile celebrating record ADR lift.",
-        "hex_colors": ["#ED6E48", "#1E1D1D", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
+        "demographic": "Affluent travelers and couples enjoying experiential luxury hospitality",
+        "activity": "A lifestyle photograph of modern guests enjoying a rooftop infinity pool and private cabana lounge at a luxury resort. Warm golden hour lighting, candid and natural emotion, shallow depth of field, vibrant colors, cinematic, highly detailed.",
+        "hex_colors": ["#ED6E48", "#1D3557", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
         "tags": {
-            "Seasonality": "Year-Round",
-            "Campaign": "Aven_Revenue_Intelligence_2026",
-            "Demographic": "Revenue Directors & GMs",
-            "Product": "SynXis AI Dynamic Pricing"
+            "Category": "Lifestyle & Experiential Imagery",
+            "Target_Channels": "Demand Gen (YouTube, Discover, Gmail), Social Ads",
+            "Strategic_Goal": "Capture high-funnel interest by depicting authentic, premium guest experiences",
+            "Campaign": "DemandGen_Social_2026"
         }
     },
     {
-        "id": "aven-concierge-ancillary-upsell",
-        "name": "Experience Concierge & Ancillary Retailing (High-Margin Upselling)",
-        "description": "Luxury concierge ambassador presenting personalized ancillary add-ons (penthouse terrace upgrades, private cabanas, curated culinary tastings) on an Aven tablet to guests in an architectural hotel lounge.",
+        "id": "aven-retailing-upsell-assets",
+        "name": "Retailing & Upsell Assets (Booking Engine & Checkout)",
+        "description": "Drive high-margin ancillary revenue on Booking Engine Retailing and Upsell Checkout Screens by making add-on products look enticing.",
         "is_system": True,
-        "demographic": "Sophisticated hotel concierge ambassador (Age 30–45) and affluent couple in a designer hotel lounge",
-        "activity": "Seated with guests at an elegant lounge table, demonstrating customized experiential upgrades—private sunset cabanas, penthouse suite enhancements, and farm-to-table chef tastings—on a sleek Aven retailing tablet, warm ambient lighting reflecting on polished marble, guests excitedly selecting bespoke add-ons that generate direct ancillary hotel revenue.",
-        "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        "demographic": "Guests at the point of booking and checkout customizing their stay",
+        "activity": "An elegant close-up product photograph of a luxury hotel upsell: a chilled bottle of premium champagne on a silver tray with fresh strawberries and crystal flutes in a penthouse suite with soft candlelit ambiance. Soft focus background, high-end editorial food/wellbeing photography style.",
+        "hex_colors": ["#ED6E48", "#6B1D2F", "#D4AF37", "#2D2C2C", "#FFFFFF"],
         "tags": {
-            "Seasonality": "Summer/Fall 2026",
-            "Campaign": "Aven_Ancillary_Retailing_Lift",
-            "Demographic": "Concierge & Experience Leads",
-            "Product": "Aven SynXis Retailing Engine"
+            "Category": "Retailing & Upsell Assets",
+            "Target_Channels": "Booking Engine Retailing, Upsell Checkout Screens",
+            "Strategic_Goal": "Drive high-margin ancillary revenue by making add-on products look enticing",
+            "Campaign": "Booking_Engine_Upsell_2026"
         }
     },
     {
-        "id": "aven-distribution-tech-lead",
-        "name": "VP of Hospitality Tech & CRS Distribution (Multi-Channel Pipeline)",
-        "description": "Hospitality technology architect in a luxury hotel operations center monitoring real-time global reservation distribution pipelines, GDS connectivity, and zero-latency channel sync across 35,000+ rooms.",
+        "id": "aven-b2b-agent-visuals",
+        "name": "B2B Agent Visuals (GDS Marketing & PromoSpots)",
+        "description": "Present high-impact, professional property 'hero' shots to capture travel agents at the point of sale on GDS Marketing and PromoSpots.",
         "is_system": True,
-        "demographic": "Enterprise hospitality technology leader and systems architect (Age 35–52)",
-        "activity": "Collaborating with colleagues in a state-of-the-art hotel operations command center, analyzing live global reservation pipelines, OTA distribution throughput, and instant direct reservation sync on multi-screen displays, floor-to-ceiling city panorama at dusk, focused energy driving seamless international distribution.",
-        "hex_colors": ["#ED6E48", "#1D3557", "#2D2C2C", "#8C92AC", "#FFFFFF"],
+        "demographic": "Global B2B travel agents, corporate buyers, and travel trade advisors",
+        "activity": "An iconic, high-impact exterior hero shot of a modern luxury hotel building during twilight. Dramatic sky, glowing interior and exterior lights, reflecting on an architectural water feature, ultra-professional commercial hospitality photography, epic scale.",
+        "hex_colors": ["#1D3557", "#ED6E48", "#2D2C2C", "#8C92AC", "#FFFFFF"],
         "tags": {
-            "Seasonality": "Year-Round",
-            "Campaign": "Aven_Global_Distribution_Power",
-            "Demographic": "Hospitality Tech & Distribution",
-            "Product": "SynXis Central Reservation System (CRS)"
-        }
-    },
-    {
-        "id": "aven-mobile-guest-commerce",
-        "name": "Mobile Direct Booking & 1-Tap Stay Customization (Direct Hotel Commerce)",
-        "description": "Discerning guest in a sunlit oceanfront suite using their smartphone to instantly reserve exclusive stay amenities and customized upgrades via Aven's AI-enabled direct booking engine.",
-        "is_system": True,
-        "demographic": "Tech-savvy luxury guest (Age 28–45) relaxing in a designer oceanfront suite",
-        "activity": "Lounging on a plush sofa in a luxury suite overlooking ocean vistas, effortlessly customizing stay amenities, room service, and private yacht excursions with one tap on a smartphone displaying Aven's sleek direct commerce app, natural golden hour sunlight illuminating linen textures, serene smile highlighting frictionless direct booking without 3rd-party commissions.",
-        "hex_colors": ["#ED6E48", "#1D3557", "#5C6B52", "#F5F1E8", "#FFFFFF"],
-        "tags": {
-            "Seasonality": "Spring/Summer 2026",
-            "Campaign": "Aven_Direct_Booking_Conversion",
-            "Demographic": "High-Value Direct Bookers",
-            "Product": "Aven Direct Booking Engine"
-        }
-    },
-    {
-        "id": "aven-owner-boardroom-roi",
-        "name": "Hotel Managing Director & Ownership Group (Commercial ROI & Profit Margin)",
-        "description": "Hotel general manager and ownership partners in a panoramic boardroom reviewing annual profit margin expansion and direct booking revenue lift powered by Aven Hospitality.",
-        "is_system": True,
-        "demographic": "Hotel Managing Director and Ownership Partners (Age 38–58) in an executive boardroom",
-        "activity": "Presenting annual commercial performance to hotel ownership partners around a sleek conference table, large architectural digital display highlighting double-digit direct revenue growth, reduced OTA commission fees, and automated channel yield delivered by Aven, warm ambient twilight lighting overlooking skyline, confident smiles celebrating commercial success.",
-        "hex_colors": ["#ED6E48", "#2D2C2C", "#D4AF37", "#4A4A4A", "#FFFFFF"],
-        "tags": {
-            "Seasonality": "Year-Round",
-            "Campaign": "Aven_Enterprise_ROI_Growth",
-            "Demographic": "Hotel Owners & General Managers",
-            "Product": "Aven Enterprise Commerce Suite"
+            "Category": "B2B Agent Visuals",
+            "Target_Channels": "GDS Marketing, PromoSpots",
+            "Strategic_Goal": "Present high-impact, professional property hero shots to capture travel agents at point of sale",
+            "Campaign": "GDS_B2B_PromoSpots_2026"
         }
     }
 ]
 
-DEFAULT_PERSONA_ID = "aven-modern-hotelier-host"
+DEFAULT_PERSONA_ID = "aven-property-room-portfolios"
 
 
 class PersonaManager:

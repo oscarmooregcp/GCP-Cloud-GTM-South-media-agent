@@ -727,13 +727,13 @@
             
             <textarea id="activity" rows="4" placeholder="Describe the custom scene setting, lighting, wardrobe, emotional interaction, candid body language, and background details in rich natural prose..." class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-xs text-sq-charcoal focus:ring-2 focus:ring-sq-cyan focus:border-sq-cyan focus:outline-none font-secondary resize-y leading-relaxed">Raking autumn leaves together in suburban front yard, warm golden-hour sunlight casting soft shadows, wearing cozy knit wool sweaters in subtle navy and beige, smiling authentically at each other with joyful expressions, shallow depth-of-field with suburban porch in soft background bokeh.</textarea>
 
-            <!-- Quick Snippet Helper Chips -->
+                        <!-- Quick Snippet Helper Chips -->
             <div class="flex flex-wrap gap-1.5 pt-1.5">
-              <span class="text-[10px] font-semibold text-stone-400 self-center mr-0.5">Quick Add Tech:</span>
-              <button type="button" onclick="appendPromptSnippet('Reviewing real-time AI dynamic pricing graphs on ultra-wide curved display')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ SynXis Revenue Charts</button>
-              <button type="button" onclick="appendPromptSnippet('Demonstrating personalized suite upgrades on sleek modern tablet in luxury marble lobby')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ Tablet Retailing Concierge</button>
-              <button type="button" onclick="appendPromptSnippet('Multi-channel reservation pipeline sync across luxury hotel management workstation')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ CRS Distribution Pipeline</button>
-              <button type="button" onclick="appendPromptSnippet('Affluent guest using smartphone for frictionless 1-tap direct suite upgrade')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ Mobile Direct Upsell</button>
+              <span class="text-[10px] font-semibold text-stone-400 self-center mr-0.5">Quick Add:</span>
+              <button type="button" onclick="appendPromptSnippet('Bright natural morning light, clean lines, symmetrical composition, high-end interior design')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ Property Portfolio</button>
+              <button type="button" onclick="appendPromptSnippet('Warm golden hour lighting, candid and natural emotion, shallow depth of field, rooftop pool')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ Lifestyle Experiential</button>
+              <button type="button" onclick="appendPromptSnippet('Chilled champagne on silver tray with fresh strawberries, soft candlelit ambiance, macro focus')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ Retailing & Upsell</button>
+              <button type="button" onclick="appendPromptSnippet('Iconic exterior hero shot during twilight, glowing architectural illumination reflecting on water')" class="text-[9px] bg-[#222328] hover:bg-[#2D2E35] text-[#ED6E48] hover:text-white border border-[#3A3C44] hover:border-[#ED6E48] px-2 py-0.5 rounded font-secondary transition">+ B2B Hero Exterior</button>
             </div>
           </div>
         </div>
@@ -1554,48 +1554,36 @@
       "Finalizing high-resolution PNG image buffers..."
     ];
 
-            const presets = {
-      aven_hotelier: {
-        demo: "Modern hospitality professional (Age 28–40) and guest experience team in contemporary luxury hotel lobby",
-        act: "Standing warmly in a sunlit boutique hotel lobby with soaring limestone walls and terracotta architectural accents, holding a sleek digital tablet running the Aven SynXis commerce interface, delivering frictionless personalized check-in and curated room orientation to delighted arriving guests, genuine warm smiles.",
+                const presets = {
+      aven_property_rooms: {
+        demo: "High-intent travelers searching across Performance Max for Travel Goals (PMTG) & Travel Feeds",
+        act: "A professional architectural photograph of a luxury hotel suite with private balcony in a premier destination. Bright natural morning light, clean lines, symmetrical composition, realistic textures, high-end interior design, 8k resolution, photorealistic.",
         colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Modern_Hotelier_2026", Demographic: "Hospitality Leaders & Hosts", Product: "Aven SynXis Commerce Platform" }
+        tags: { Category: "Property & Room Portfolios", Target_Channels: "PMTG, Travel Feeds in Search Ads", Strategic_Goal: "Standardized property visuals matching dynamic search intent", Campaign: "PMTG_Travel_Feeds_2026" }
+      },
+      aven_lifestyle_experiential: {
+        demo: "Affluent travelers and couples enjoying experiential luxury hospitality",
+        act: "A lifestyle photograph of modern guests enjoying a rooftop infinity pool and private cabana lounge at a luxury resort. Warm golden hour lighting, candid and natural emotion, shallow depth of field, vibrant colors, cinematic, highly detailed.",
+        colors: ["#ED6E48", "#1D3557", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
+        tags: { Category: "Lifestyle & Experiential Imagery", Target_Channels: "Demand Gen (YouTube, Discover, Gmail), Social Ads", Strategic_Goal: "Capture high-funnel interest by depicting authentic, premium guest experiences", Campaign: "DemandGen_Social_2026" }
+      },
+      aven_retailing_upsell: {
+        demo: "Guests at the point of booking and checkout customizing their stay",
+        act: "An elegant close-up product photograph of a luxury hotel upsell: a chilled bottle of premium champagne on a silver tray with fresh strawberries and crystal flutes in a penthouse suite with soft candlelit ambiance. Soft focus background, high-end editorial food/wellbeing photography style.",
+        colors: ["#ED6E48", "#6B1D2F", "#D4AF37", "#2D2C2C", "#FFFFFF"],
+        tags: { Category: "Retailing & Upsell Assets", Target_Channels: "Booking Engine Retailing, Upsell Checkout Screens", Strategic_Goal: "Drive high-margin ancillary revenue by making add-on products look enticing", Campaign: "Booking_Engine_Upsell_2026" }
+      },
+      aven_b2b_agent_visuals: {
+        demo: "Global B2B travel agents, corporate buyers, and travel trade advisors",
+        act: "An iconic, high-impact exterior hero shot of a modern luxury hotel building during twilight. Dramatic sky, glowing interior and exterior lights, reflecting on an architectural water feature, ultra-professional commercial hospitality photography, epic scale.",
+        colors: ["#1D3557", "#ED6E48", "#2D2C2C", "#8C92AC", "#FFFFFF"],
+        tags: { Category: "B2B Agent Visuals", Target_Channels: "GDS Marketing, PromoSpots", Strategic_Goal: "Present high-impact, professional property hero shots to capture travel agents at point of sale", Campaign: "GDS_B2B_PromoSpots_2026" }
       },
       ref_photo: {
         demo: "Derived directly from reference photo subjects and appearance",
         act: "Replicate and harmonize the candid scene, lighting, setting, wardrobe, and emotional mood from the uploaded reference photo.",
         colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
         tags: { Seasonality: "Campaign 2026", Campaign: "RefPhoto_Aven", Demographic: "Matched Reference", Product: "Aven Hospitality Experience" }
-      },
-      aven_pricing: {
-        demo: "Director of Revenue (Age 32–48) in a modern luxury resort management suite",
-        act: "Reviewing real-time AI revenue optimization models, dynamic rate elasticity curves, and multi-channel booking pace on an ultra-wide curved workstation display in an executive glass-walled resort office, warm morning natural light streaming across walnut desk, pointing to automated RevPAR growth charts with a confident smile celebrating record ADR lift.",
-        colors: ["#ED6E48", "#1E1D1D", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Revenue_Intelligence_2026", Demographic: "Revenue Directors & GMs", Product: "SynXis AI Dynamic Pricing" }
-      },
-      aven_upsell: {
-        demo: "Sophisticated hotel concierge ambassador (Age 30–45) and affluent couple in a designer hotel lounge",
-        act: "Seated with guests at an elegant lounge table, demonstrating customized experiential upgrades—private sunset cabanas, penthouse suite enhancements, and farm-to-table chef tastings—on a sleek Aven retailing tablet, warm ambient lighting reflecting on polished marble, guests excitedly selecting bespoke add-ons that generate direct ancillary hotel revenue.",
-        colors: ["#ED6E48", "#2D2C2C", "#F5F1E8", "#E5DAC9", "#FFFFFF"],
-        tags: { Seasonality: "Summer/Fall 2026", Campaign: "Aven_Ancillary_Retailing_Lift", Demographic: "Concierge & Experience Leads", Product: "Aven SynXis Retailing Engine" }
-      },
-      aven_distribution: {
-        demo: "Enterprise hospitality technology leader and systems architect (Age 35–52)",
-        act: "Collaborating with colleagues in a state-of-the-art hotel operations command center, analyzing live global reservation pipelines, OTA distribution throughput, and instant direct reservation sync on multi-screen displays, floor-to-ceiling city panorama at dusk, focused energy driving seamless international distribution.",
-        colors: ["#ED6E48", "#1D3557", "#2D2C2C", "#8C92AC", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Global_Distribution_Power", Demographic: "Hospitality Tech & Distribution", Product: "SynXis Central Reservation System (CRS)" }
-      },
-      aven_direct: {
-        demo: "Tech-savvy luxury guest (Age 28–45) relaxing in a designer oceanfront suite",
-        act: "Lounging on a plush sofa in a luxury suite overlooking ocean vistas, effortlessly customizing stay amenities, room service, and private yacht excursions with one tap on a smartphone displaying Aven's sleek direct commerce app, natural golden hour sunlight illuminating linen textures, serene smile highlighting frictionless direct booking without 3rd-party commissions.",
-        colors: ["#ED6E48", "#1D3557", "#5C6B52", "#F5F1E8", "#FFFFFF"],
-        tags: { Seasonality: "Spring/Summer 2026", Campaign: "Aven_Direct_Booking_Conversion", Demographic: "High-Value Direct Bookers", Product: "Aven Direct Booking Engine" }
-      },
-      aven_roi: {
-        demo: "Hotel Managing Director and Ownership Partners (Age 38–58) in an executive boardroom",
-        act: "Presenting annual commercial performance to hotel ownership partners around a sleek conference table, large architectural digital display highlighting double-digit direct revenue growth, reduced OTA commission fees, and automated channel yield delivered by Aven, warm ambient twilight lighting overlooking skyline, confident smiles celebrating commercial success.",
-        colors: ["#ED6E48", "#2D2C2C", "#D4AF37", "#4A4A4A", "#FFFFFF"],
-        tags: { Seasonality: "Year-Round", Campaign: "Aven_Enterprise_ROI_Growth", Demographic: "Hotel Owners & General Managers", Product: "Aven Enterprise Commerce Suite" }
       }
     };
 
@@ -1846,8 +1834,8 @@
     // Demographic Persona & Target Audience Presets State & Handlers
     // -------------------------------------------------------------------------
     let personasList = [];
-    let defaultPersonaId = "aven-modern-hotelier-host";
-    let selectedPersonaId = "aven-modern-hotelier-host";
+    let defaultPersonaId = "aven-property-room-portfolios";
+    let selectedPersonaId = "aven-property-room-portfolios";
     let currentPresetTags = { Seasonality: "Autumn 2026", Campaign: "TermLife_Q3_Growth", Demographic: "50s-60s Asian", Product: "Term Life Insurance" };
     let currentPresetColors = ["#F47B20", "#07AEC7", "#FFC019", "#00353E", "#231F20"];
 
@@ -1857,7 +1845,7 @@
         if (res.ok) {
           const data = await res.json();
           personasList = data.personas || [];
-          defaultPersonaId = data.default_persona_id || "aven-modern-hotelier-host";
+          defaultPersonaId = data.default_persona_id || "aven-property-room-portfolios";
 
           if (initialLoad || !personasList.some(p => p.id === selectedPersonaId)) {
             selectedPersonaId = defaultPersonaId;
@@ -2195,7 +2183,7 @@
 
         const data = await res.json();
         personasList = data.personas || [];
-        defaultPersonaId = data.default_persona_id || "aven-modern-hotelier-host";
+        defaultPersonaId = data.default_persona_id || "aven-property-room-portfolios";
         selectedPersonaId = defaultPersonaId;
 
         applyPersonaById(defaultPersonaId, false);
