@@ -17,8 +17,8 @@ SYSTEM_PERSONAS: List[Dict[str, Any]] = [
         "name": "Property & Room Portfolios (PMTG & Travel Feeds)",
         "description": "Generate highly accurate, standardized property visuals to match dynamic search intent across Performance Max for Travel Goals (PMTG) and Search Ads.",
         "is_system": True,
-        "demographic": "High-intent travelers searching across Performance Max for Travel Goals (PMTG) & Travel Feeds",
-        "activity": "A professional architectural photograph of a luxury hotel suite with private balcony in a premier destination. Bright natural morning light, clean lines, symmetrical composition, realistic textures, high-end interior design, 8k resolution, photorealistic.",
+        "demographic": "High-intent travelers searching across Performance Max for Travel Goals (PMTG) & Travel Feeds (featuring a subtle background guest establishing scale and warmth)",
+        "activity": "A professional architectural photograph of a luxury hotel suite and sunlit terrace in a premier destination. Bright natural morning light, clean lines, symmetrical composition, realistic linen and marble textures, high-end interior design, 8k resolution. In the soft-focus background, a guest is seated comfortably by the floor-to-ceiling glass window enjoying a morning espresso, providing subtle human scale and warmth without being the primary focus of the architectural room composition.",
         "hex_colors": ["#ED6E48", "#2D2C2C", "#F5F1E8", "#4A4A4A", "#FFFFFF"],
         "tags": {
             "Category": "Property & Room Portfolios",
