@@ -15,18 +15,21 @@ from agent.recipes import recipe_manager
 from agent.personas import persona_manager
 from agent.palettes import palette_manager
 
-app = FastAPI(title="Google Cloud Media Studio Agent")
+app = FastAPI(title="Gemini Enterprise Media Studio Agent")
 agent = CloudMediaStudioAgent()
 
 # ------------------------------------------------------------------------------
-# Security Headers Middleware
+# Security Headers Middleware (Configured for Gemini Enterprise Embedding)
 # ------------------------------------------------------------------------------
 @app.middleware("http")
 async def add_security_headers(request: Request, call_next):
-    """Enforces essential security headers across all responses."""
+    """Enforces essential security headers and enables embedding inside Gemini Enterprise."""
     response = await call_next(request)
     response.headers["X-Content-Type-Options"] = "nosniff"
-    response.headers["X-Frame-Options"] = "SAMEORIGIN"
+    # Allow embedding inside Google Cloud Console, Gemini Enterprise, and Cloud Shell
+    response.headers["Content-Security-Policy"] = (
+        "frame-ancestors 'self' https://*.google.com https://*.cloud.google.com https://console.cloud.google.com https://gemini.google.com https://*.cloudshell.dev;"
+    )
     response.headers["X-XSS-Protection"] = "1; mode=block"
     response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
     

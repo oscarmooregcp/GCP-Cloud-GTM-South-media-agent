@@ -16,10 +16,12 @@ def deploy_to_agent_engine():
             "google-genai>=0.1.1",
             "google-cloud-aiplatform>=1.75.0",
             "pillow>=10.2.0",
-            "pydantic>=2.6.0"
+            "pydantic>=2.6.0",
+            "python-dotenv>=1.0.0"
         ],
-        display_name="Google Cloud Media Studio Agent",
-        description="ADK Media Generator powered by Gemini 3.6 Flash & Google GenAI for Enterprise Multi-Channel Campaigns",
+        extra_packages=["agent"],
+        display_name="Gemini Enterprise Media Studio Agent",
+        description="ADK Media Generator powered by Gemini 3.6 Flash & Google GenAI for Gemini Enterprise Multi-Channel Campaigns",
     )
 
     print(f"\n✅ Successfully deployed to GCP Agent Engine!")
