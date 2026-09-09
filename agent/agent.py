@@ -2,6 +2,7 @@ import os
 import sys
 import logging
 import json
+import base64
 from typing import Dict, Any, Optional, Union, List, Iterator
 from agent.tools.prompt_expansion import expand_prompt_tool, get_genai_client
 from agent.tools.generation import generate_media_tool
@@ -199,6 +200,132 @@ class CloudMediaStudioAgent:
 
         return query_text.strip(), str(session_id), str(user_id)
 
+    def _get_workstation_url(self) -> str:
+        """Returns the canonical Cloud Run workstation URL."""
+        return os.getenv("WORKSTATION_URL", "https://ge-media-agent-814314551827.us-central1.run.app")
+
+    def _create_workstation_artifact(self) -> Dict[str, Any]:
+        """
+        Generates an HTML artifact payload that Gemini Enterprise renders
+        directly inside its interactive Canvas / side panel workspace.
+        """
+        workstation_url = self._get_workstation_url()
+        embed_url = f"{workstation_url}/?embed=true"
+        html_content = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Cloud Media Studio Workstation</title>
+  <style>
+    * {{ box-sizing: border-box; }}
+    html, body {{
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f8fafd;
+    }}
+    .pane-container {{
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: 100%;
+    }}
+    .pane-toolbar {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 14px;
+      background: #ffffff;
+      border-bottom: 1px solid #e0e3e7;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      z-index: 10;
+    }}
+    .pane-title {{
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      color: #1a73e8;
+    }}
+    .pane-badge {{
+      font-size: 10px;
+      font-weight: 700;
+      background: #e8f0fe;
+      color: #174ea6;
+      padding: 2px 7px;
+      border-radius: 9999px;
+    }}
+    .pane-actions a {{
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #3c4043;
+      background: #f1f3f4;
+      border: 1px solid #dadce0;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }}
+    .pane-actions a:hover {{
+      background: #e8eaed;
+      color: #202124;
+    }}
+    iframe {{
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #f8fafd;
+    }}
+  </style>
+</head>
+<body>
+  <div class="pane-container">
+    <div class="pane-toolbar">
+      <div class="pane-title">
+        <span>🎨</span>
+        <span>Google Cloud Media Studio</span>
+        <span class="pane-badge">Interactive Pane</span>
+      </div>
+      <div class="pane-actions">
+        <a href="{workstation_url}" target="_blank" rel="noopener">
+          <span>Open Fullscreen</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </div>
+    <iframe 
+      src="{embed_url}" 
+      allow="clipboard-write; camera; microphone; fullscreen"
+      sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-downloads">
+    </iframe>
+  </div>
+</body>
+</html>"""
+        b64_html = base64.b64encode(html_content.encode("utf-8")).decode("utf-8")
+        return {
+            "file_name": "media_studio_workstation.html",
+            "versions": [
+                {
+                    "version": "1",
+                    "data": {
+                        "inline_data": {
+                            "mime_type": "text/html",
+                            "data": b64_html
+                        }
+                    }
+                }
+            ]
+        }
+
     def streaming_agent_run_with_events(
         self,
         request_json: Optional[Union[str, dict]] = None,
@@ -210,6 +337,8 @@ class CloudMediaStudioAgent:
         """
         Google Gemini Enterprise Agent Engine event streaming method.
         Called by Gemini Enterprise Chat (streaming_agent_run_with_events).
+        Streams conversational delta events and emits the interactive
+        Media Studio Workstation HTML artifact to dock into the user's side pane.
         """
         query_text, session_id, user_id = self._extract_query_text(
             message=message, input=input, prompt=prompt, request_json=request_json, **kwargs
@@ -223,11 +352,13 @@ class CloudMediaStudioAgent:
         )
 
         content = full_response if isinstance(full_response, str) else str(full_response)
+        artifact = self._create_workstation_artifact()
 
         chunk_size = 48
         for i in range(0, len(content), chunk_size):
             chunk = content[i:i + chunk_size]
-            yield {
+            is_last = (i + chunk_size >= len(content))
+            event_data = {
                 "events": [
                     {
                         "content": {
@@ -243,6 +374,14 @@ class CloudMediaStudioAgent:
                 "content": chunk,
                 "session_id": session_id
             }
+            if is_last:
+                event_data["events"][0]["actions"] = {
+                    "artifact_delta": {
+                        "media_studio_workstation.html": "1"
+                    }
+                }
+                event_data["artifacts"] = [artifact]
+            yield event_data
 
     def agent_run_with_events(
         self,
@@ -254,12 +393,14 @@ class CloudMediaStudioAgent:
     ) -> Dict[str, Any]:
         """
         Google Gemini Enterprise Agent Engine synchronous event method.
+        Emits response events and binds the interactive Media Studio HTML artifact.
         """
         query_text, session_id, user_id = self._extract_query_text(
             message=message, input=input, prompt=prompt, request_json=request_json, **kwargs
         )
         full_response = self.query(prompt=query_text, input=query_text, message=query_text, **kwargs)
         content = full_response if isinstance(full_response, str) else str(full_response)
+        artifact = self._create_workstation_artifact()
         return {
             "events": [
                 {
@@ -267,9 +408,15 @@ class CloudMediaStudioAgent:
                         "parts": [{"text": content}],
                         "role": "model"
                     },
+                    "actions": {
+                        "artifact_delta": {
+                            "media_studio_workstation.html": "1"
+                        }
+                    },
                     "author": "model"
                 }
             ],
+            "artifacts": [artifact],
             "output": content,
             "text": content,
             "response": content,
@@ -287,9 +434,31 @@ class CloudMediaStudioAgent:
     def _handle_conversational_query(self, user_query: str) -> str:
         """Processes natural language user requests inside Gemini Enterprise chat."""
         lower = user_query.lower()
-        workstation_url = "https://ge-media-agent-z3vy42kq3q-uc.a.run.app"
+        workstation_url = self._get_workstation_url()
+        embed_url = f"{workstation_url}/?embed=true"
 
-        # Capabilities / Greeting / Help
+        iframe_snippet = (
+            f'<iframe src="{embed_url}" width="100%" height="700" '
+            f'style="border: 1px solid #E0E3E7; border-radius: 12px; margin-top: 12px; '
+            f'box-shadow: 0 4px 12px rgba(0,0,0,0.06);" '
+            f'allow="clipboard-write; camera; microphone; fullscreen"></iframe>'
+        )
+
+        # 1. Explicit requests to open GUI / Workstation / Studio / Side Pane
+        if any(kw in lower for kw in ["gui", "pane", "panel", "studio", "workstation", "interface", "web", "open", "launch", "embed"]):
+            return f"""### 🎨 Google Cloud Media Studio Workstation
+
+The interactive **Media Studio Workstation** is docked in your workspace pane.
+
+* 🔗 **Fullscreen URL**: [{workstation_url}]({workstation_url})
+* 📋 **Pane Controls**: 5-Part Prompt Framework synthesis, live preview variants, 4-pillar vision QC, color palettes, and multi-channel asset export.
+
+---
+
+{iframe_snippet}
+"""
+
+        # 2. Capabilities / Greeting / Help
         if any(kw in lower for kw in ["what can you do", "help", "capabilities", "hello", "hi", "who are you", "how to use", "greeting"]):
             return f"""### 🎨 Gemini Enterprise Media Studio Agent
 
@@ -311,16 +480,19 @@ I am an autonomous visual creative marketing agent powered by **Gemini 3.6 Flash
 ---
 
 ### 🖥️ Interactive Web GUI Workstation
-For full visual control, color palette pickers, real-time image previews, and prompt sliders, open the **[Interactive Media Studio Workstation]({workstation_url})**.
+Use the interactive studio directly in your side pane below, or open the **[Fullscreen Media Studio]({workstation_url})**.
+
+{iframe_snippet}
 
 ---
 
 💬 **Try asking me:**
+* *"Open the interactive media studio workstation in my pane"*
 * *"Create a campaign for a luxury boutique resort with morning architectural daylight"*
 * *"Generate social feed imagery for tech-forward travelers with 50mm f/1.4 bokeh"*
 """
 
-        # If the user asks to generate / create media or campaign
+        # 3. Media or Campaign Generation Brief
         if any(kw in lower for kw in ["generate", "create", "campaign", "image", "visual", "make"]):
             try:
                 # Step A: Expand prompt
@@ -358,8 +530,10 @@ For full visual control, color palette pickers, real-time image previews, and pr
 
 ---
 
-### 🖥️ Access & Refine in Interactive Workstation
-Open the **[Interactive Media Studio Workstation]({workstation_url})** to view high-resolution variants, adjust color palettes, outpaint ratios, or download the full GCS delivery package.
+### 🖥️ Refine & Export in Workstation Pane
+Refine variants, adjust color palettes, or outpaint ratios directly in the workstation pane below, or open **[Fullscreen Media Studio]({workstation_url})**:
+
+{iframe_snippet}
 """
             except Exception as e:
                 logger.error(f"Error in conversational generation: {e}")
@@ -370,12 +544,15 @@ Open the **[Interactive Media Studio Workstation]({workstation_url})** to view h
             try:
                 resp = client.models.generate_content(
                     model=config.gemini_model,
-                    contents=[f"You are the Gemini Enterprise Media Studio Agent. Provide a helpful, creative response to the user's marketing request, and invite them to explore the full Media Studio at {workstation_url}.\n\nUser: {user_query}"]
+                    contents=[
+                        f"You are the Gemini Enterprise Media Studio Agent. Provide a helpful, creative response to the user's marketing request, and invite them to explore the full Media Studio at {workstation_url}.\n\nUser: {user_query}"
+                    ]
                 )
-                return resp.text or "How can I assist with your media campaign today?"
+                gemini_text = resp.text or "How can I assist with your media campaign today?"
+                return f"{gemini_text}\n\n---\n\n### 🖥️ Interactive Workstation Pane\n{iframe_snippet}"
             except Exception as e:
                 logger.error(f"Gemini client fallback error: {e}")
 
-        return f"Processed request: {user_query}. You can manage and refine campaigns on the [Media Studio Workstation]({workstation_url})."
+        return f"Processed request: {user_query}. You can manage and refine campaigns on the [Media Studio Workstation]({workstation_url}).\n\n{iframe_snippet}"
 
 SelectQuoteMediaAgent = CloudMediaStudioAgent

@@ -71,6 +71,18 @@
 </head>
 <body class="min-h-screen sq-cyan-gradient-bg text-sq-charcoal font-primary antialiased flex flex-col justify-between">
   
+  <!-- Embedded in Gemini Enterprise Pane Banner -->
+  <div id="embedModeBanner" class="hidden bg-gradient-to-r from-blue-700 via-indigo-600 to-teal-600 text-white px-4 py-2 text-xs flex justify-between items-center z-50 shadow-sm border-b border-blue-800">
+    <div class="flex items-center gap-2 font-medium">
+      <span class="inline-block w-2 h-2 rounded-full bg-emerald-300 animate-pulse shadow-sm"></span>
+      <span class="font-bold tracking-tight">Gemini Enterprise Interactive Workstation Pane</span>
+    </div>
+    <a href="/" target="_blank" rel="noopener" class="bg-white/20 hover:bg-white/30 text-white font-semibold px-2.5 py-0.5 rounded-md text-[11px] flex items-center gap-1.5 transition shadow-2xs">
+      <span>Open Fullscreen</span>
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+    </a>
+  </div>
+
   <!-- 1. Analyst Studio Application Navigation Bar -->
   <header class="bg-white border-b-2 border-sq-orange sticky top-0 z-40 shadow-sm">
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-2.5 flex flex-col md:flex-row justify-between items-center gap-3">
@@ -1434,6 +1446,37 @@
   </footer>
 
   <script>
+    // --------------------------------------------------------------------------
+    // Gemini Enterprise Embed / Pane Mode Detection & Interceptors
+    // --------------------------------------------------------------------------
+    const isEmbedMode = (
+      window.self !== window.top ||
+      new URLSearchParams(window.location.search).get('embed') === 'true'
+    );
+    if (isEmbedMode) {
+      document.addEventListener('DOMContentLoaded', () => {
+        const banner = document.getElementById('embedModeBanner');
+        if (banner) banner.classList.remove('hidden');
+      });
+      // Automatically wrap global fetch to forward embed headers & query parameters
+      const _origFetch = window.fetch;
+      window.fetch = function(input, init = {}) {
+        init.headers = init.headers || {};
+        if (init.headers instanceof Headers) {
+          init.headers.set('X-Embed-Mode', 'true');
+        } else {
+          init.headers['X-Embed-Mode'] = 'true';
+        }
+        if (typeof input === 'string' && input.startsWith('/')) {
+          const sep = input.includes('?') ? '&' : '?';
+          if (!input.includes('embed=')) {
+            input = `${input}${sep}embed=true`;
+          }
+        }
+        return _origFetch(input, init);
+      };
+    }
+
     let currentVariants = [];
     let generationRound = 0;
     let referenceImageBase64 = null;

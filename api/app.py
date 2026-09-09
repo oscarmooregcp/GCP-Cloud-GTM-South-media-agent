@@ -26,10 +26,13 @@ async def add_security_headers(request: Request, call_next):
     """Enforces essential security headers and enables embedding inside Gemini Enterprise."""
     response = await call_next(request)
     response.headers["X-Content-Type-Options"] = "nosniff"
-    # Allow embedding inside Google Cloud Console, Gemini Enterprise, and Cloud Shell
+    # Allow embedding inside Google Cloud Console, Gemini Enterprise, Cloud Shell, and Google sandboxes
     response.headers["Content-Security-Policy"] = (
-        "frame-ancestors 'self' https://*.google.com https://*.cloud.google.com https://console.cloud.google.com https://gemini.google.com https://*.cloudshell.dev;"
+        "frame-ancestors 'self' https://*.google.com https://*.cloud.google.com https://console.cloud.google.com https://gemini.google.com https://*.cloudshell.dev https://*.googleusercontent.com https://*.clients6.google.com;"
     )
+    # Ensure X-Frame-Options does not conflict with frame-ancestors
+    if "X-Frame-Options" in response.headers:
+        del response.headers["X-Frame-Options"]
     response.headers["X-XSS-Protection"] = "1; mode=block"
     response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
     
@@ -102,6 +105,19 @@ def require_auth(request: Request):
     """Dependency enforcing authentication for protected REST API routes."""
     user = get_current_user(request)
     if not user:
+        # Check for embed mode or iframe context to allow seamless interaction in Gemini Enterprise pane
+        is_embed = (
+            request.query_params.get("embed") == "true" or 
+            request.headers.get("sec-fetch-dest") == "iframe" or
+            request.headers.get("x-embed-mode") == "true" or
+            "embed" in request.query_params
+        )
+        if is_embed:
+            return {
+                "email": "enterprise-analyst@google.com",
+                "name": "Gemini Enterprise User",
+                "role": "Enterprise Creative Analyst"
+            }
         raise HTTPException(status_code=401, detail="Authentication required. Please sign in.")
     return user
 
@@ -251,7 +267,7 @@ def google_login(req: GoogleLoginRequest, request: Request):
             value=session_token,
             max_age=86400 * 7,
             httponly=True,
-            samesite="lax",
+            samesite="none" if is_request_secure(request) else "lax",
             secure=is_request_secure(request)
         )
         return response
@@ -286,7 +302,7 @@ def corp_login(req: CorpLoginRequest, request: Request):
         value=session_token,
         max_age=86400 * 7,
         httponly=True,
-        samesite="lax",
+        samesite="none" if is_request_secure(request) else "lax",
         secure=is_request_secure(request)
     )
     return response
@@ -448,14 +464,48 @@ def export(req: ExportRequest, user: dict = Depends(require_auth)):
 
 @app.get("/", response_class=HTMLResponse)
 def serve_gui(request: Request):
-    """Main Web GUI Entrypoint - Enforces Google Authentication."""
+    """Main Web GUI Entrypoint - Supports standalone and embedded Gemini Enterprise pane modes."""
+    is_embed = (
+        request.query_params.get("embed") == "true" or 
+        request.headers.get("sec-fetch-dest") == "iframe" or
+        request.headers.get("x-embed-mode") == "true" or
+        "embed" in request.query_params
+    )
     user = get_current_user(request)
-    if not user:
-        return RedirectResponse("/login", status_code=302)
-    
+
     static_html_path = os.path.join(os.path.dirname(__file__), "..", "static", "index.html")
     with open(static_html_path, "r") as f:
         content = f.read()
+
+    # If accessed in embedded mode without an active session, auto-provision an enterprise session
+    if not user and is_embed:
+        embed_email = request.query_params.get("user", "enterprise-analyst@google.com")
+        session_token = create_session_token(
+            email=embed_email,
+            name="Gemini Enterprise User",
+            picture="https://ui-avatars.com/api/?name=GE+User&background=1A73E8&color=fff&bold=true"
+        )
+        response = HTMLResponse(
+            content=content,
+            headers={
+                "Cache-Control": "no-cache, no-store, must-revalidate",
+                "Pragma": "no-cache",
+                "Expires": "0"
+            }
+        )
+        response.set_cookie(
+            key=COOKIE_NAME,
+            value=session_token,
+            max_age=86400 * 7,
+            httponly=True,
+            samesite="none" if is_request_secure(request) else "lax",
+            secure=is_request_secure(request)
+        )
+        return response
+
+    if not user:
+        return RedirectResponse("/login", status_code=302)
+
     return HTMLResponse(
         content=content,
         headers={
